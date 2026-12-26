@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Yuwakshan</title>
-<meta name="description" content="Yuwakshan — Physical Science student, daily updates, stories and videos.">
+<meta name="description" content="Yuwakshan — Physical Science student from Sri Lanka.">
 <meta name="keywords" content="Yuwakshan,Yuwakshan Sivakumar,Yuwakshan Sri Lanka,Physical Science,A/L 2028">
 <meta name="author" content="Yuwakshan Sivakumar">
 <meta name="robots" content="index,follow">
@@ -15,8 +15,8 @@
 <meta property="og:description" content="Welcome to Yuwakshan's official website.">
 <meta property="og:url" content="https://yuwakshan.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://yuwakshan.github.io/IMG_20260121_185335.jpg">
-<link rel="icon" href="IMG_20260121_185335.jpg" type="image/jpeg">
+<meta property="og:image" content="https://yuwakshan.github.io/Graphite%20Sketch%20Portrait%20by%20the%20Tree-1.png">
+<link rel="icon" href="Graphite Sketch Portrait by the Tree-1.png" type="image/png">
 <meta name="theme-color" content="#080a18">
 
 <style>
@@ -83,24 +83,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .social:hover{transform:translateY(-5px);border-color:#00eaff66}
 .social-icon{font-size:29px;margin-bottom:7px}
 .social-name{font-weight:bold}
-.story-row{display:flex;gap:17px;overflow-x:auto;padding:5px 2px 18px;scrollbar-width:thin;scrollbar-color:#393654 transparent}
-.story{min-width:91px;width:91px;text-align:center;cursor:pointer}
-.story-ring{width:78px;height:78px;padding:3px;border-radius:50%;margin:auto;background:linear-gradient(135deg,var(--cyan),var(--pink),var(--purple))}
-.story-ring img{width:100%;height:100%;object-fit:cover;border:3px solid #0b0d20;border-radius:50%}
-.story small{display:block;color:#c7c8d5;margin-top:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.story-label{font-size:10px;color:var(--cyan)}
-.updates,.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.update,.video{min-width:0;overflow:hidden}
-.update>img{display:block;width:100%;max-height:390px;object-fit:cover}
-.update-body,.video-body{padding:21px}
-.update-body h3,.video-body h3{font-size:21px;margin-bottom:8px;overflow-wrap:anywhere}
-.update-body p,.video-body p{color:#c1c3d1;white-space:pre-wrap;overflow-wrap:anywhere}
-.date{display:block;margin-top:11px;font-size:12px;color:#8c90a7}
-.reactions{display:flex;flex-wrap:wrap;gap:7px;margin-top:17px}
 .react{padding:6px 10px;border:1px solid var(--line);border-radius:20px;background:#ffffff09;color:white}
-.react:disabled{opacity:.65;cursor:default}
-.video iframe{width:100%;aspect-ratio:16/9;display:block;border:0;background:#000}
-.status{padding:12px 15px;margin-bottom:18px;border-radius:12px;background:#00eaff0a;border:1px solid #00eaff22;color:#bfc3d5;font-size:13px;overflow-wrap:anywhere}
 .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .contact-box{padding:25px;min-width:0}
 .contact-box h3{margin-bottom:15px}
@@ -109,18 +92,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{
 .form input::placeholder,.form textarea::placeholder{color:#81859c}
 .form textarea{min-height:120px;resize:vertical}
 .email-note{margin-top:12px;font-size:12px;color:#9296ad}
-.admin-panel{display:none}
-.admin-panel.active{display:block}
-.admin-login{max-width:480px;margin:auto;padding:25px}
-.admin-dashboard{display:none}
-.admin-dashboard.active{display:block}
-.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.admin-card{padding:23px;min-width:0}
-.admin-card h3{margin-bottom:15px}
-.admin-list{display:grid;gap:10px;margin-top:18px}
-.admin-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;background:#ffffff08;border:1px solid var(--line);border-radius:12px;overflow-wrap:anywhere}
-.admin-item span{min-width:0}
-.admin-actions{display:flex;flex-wrap:wrap;gap:6px}
 .small-btn{padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:#ffffff0b;color:white}
 .delete-btn{background:#b91c45}
 .hidden{display:none!important}
@@ -128,19 +99,12 @@ footer{text-align:center;padding:38px 20px;color:#8589a1;border-top:1px solid #f
 .footer-name{color:var(--cyan);font-weight:bold}
 .scroll-top{position:fixed;right:18px;bottom:18px;z-index:900;width:44px;height:44px;border:0;border-radius:50%;color:#fff;background:linear-gradient(135deg,#00bfe9,#7545e8);display:none}
 .scroll-top.show{display:block}
-.modal{display:none;position:fixed;z-index:3000;inset:0;padding:18px;background:#000c;align-items:center;justify-content:center}
-.modal.active{display:flex}
-.modal-box{position:relative;width:min(480px,100%);max-height:90vh;overflow:auto;padding:22px}
-.modal-box img{width:100%;max-height:65vh;object-fit:contain;border-radius:13px}
-.close{position:absolute;right:12px;top:8px;border:0;background:#101326;color:#fff;border-radius:50%;width:35px;height:35px;font-size:24px;z-index:2}
-#notice{position:fixed;z-index:5000;bottom:75px;left:50%;transform:translateX(-50%);max-width:90%;padding:12px 17px;border:1px solid var(--line);border-radius:12px;background:#15182b;color:#fff;display:none;overflow-wrap:anywhere}
-#notice.show{display:block}
 @media(max-width:850px){
  .menu-btn{display:block}
  .nav-links{display:none;position:absolute;top:65px;left:0;right:0;padding:12px;background:#101326f5;border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:stretch}
  .nav-links.open{display:flex}
  .nav-links a{padding:11px}
- .about,.contact-grid,.admin-grid{grid-template-columns:1fr}
+ .about,.contact-grid{grid-template-columns:1fr}
  .social-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media(max-width:560px){
@@ -150,9 +114,7 @@ footer{text-align:center;padding:38px 20px;color:#8589a1;border-top:1px solid #f
  .profile{width:140px;height:140px}
  .section{padding:62px 0}
  .info-grid{grid-template-columns:1fr 1fr}
- .updates,.video-grid{grid-template-columns:1fr}
- .contact-box,.admin-card{padding:18px}
- .admin-item{align-items:flex-start;flex-direction:column}
+ .contact-box{padding:18px}
 }
 @media(prefers-reduced-motion:reduce){
  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}
@@ -160,6 +122,7 @@ footer{text-align:center;padding:38px 20px;color:#8589a1;border-top:1px solid #f
 </style>
 </head>
 <body>
+
 <div id="particles" aria-hidden="true">
  <i class="spark"></i><i class="spark"></i><i class="spark"></i>
  <i class="spark"></i><i class="spark"></i><i class="spark"></i>
@@ -169,29 +132,40 @@ footer{text-align:center;padding:38px 20px;color:#8589a1;border-top:1px solid #f
  <a href="#home" class="logo">Yuwakshan</a>
  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
  <ul class="nav-links" id="navLinks">
-  <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
-  <li><a href="#social">Social</a></li><li><a href="#updates">Updates</a></li>
-  <li><a href="#videos">Videos</a></li><li><a href="#contact">Contact</a></li>
+  <li><a href="#home">Home</a></li>
+  <li><a href="#about">About</a></li>
+  <li><a href="#social">Social</a></li>
+  <li><a href="#contact">Contact</a></li>
  </ul>
 </nav>
 
 <header class="hero" id="home">
  <div class="hero-content">
-  <div class="profile"><img src="IMG_20260121_185335.jpg" alt="Yuwakshan" onerror="this.style.visibility='hidden'"></div>
+  <div class="profile">
+   <img src="Graphite Sketch Portrait by the Tree-1.png" alt="Yuwakshan">
+  </div>
   <span class="badge">✦ Welcome to my official website</span>
   <h1>Yuwakshan</h1>
   <h2>Physical Science Student <span>•</span> A/L 2028</h2>
   <p class="typing" id="typing">Sharing my world with you.</p>
-  <div class="buttons"><a class="btn primary" href="#about">Explore My Website ↗</a><a class="btn" href="#contact">Contact Me ✉</a></div>
+  <div class="buttons">
+   <a class="btn primary" href="#about">Explore My Website ↗</a>
+   <a class="btn" href="#contact">Contact Me ✉</a>
+  </div>
  </div>
 </header>
 
 <section class="section" id="about">
- <div class="section-title"><span>01 / INTRODUCTION</span><h2>About Me</h2></div>
+ <div class="section-title">
+  <span>01 / INTRODUCTION</span>
+  <h2>About Me</h2>
+ </div>
  <div class="about">
-  <div class="about-img glass"><img src="IMG_20260121_185335.jpg" alt="Yuwakshan profile photo" loading="lazy" onerror="this.style.display='none'"></div>
+  <div class="about-img glass">
+   <img src="Graphite Sketch Portrait by the Tree-1.png" alt="Yuwakshan profile photo" loading="lazy">
+  </div>
   <div>
-   <p class="about-text">Hi! I'm <b>Yuwakshan</b>, an Advanced Level Physical Science student from Sri Lanka, A/L 2028 batch. This is my online space for sharing updates, stories, projects, videos and social media.</p>
+   <p class="about-text">Hi! I'm <b>Yuwakshan</b>, an Advanced Level Physical Science student from Sri Lanka, A/L 2028 batch. Welcome to my online space. Explore my profile and connect with me through social media.</p>
    <div class="info-grid">
     <div class="info glass"><b>Education</b>Physical Science</div>
     <div class="info glass"><b>Batch</b>A/L 2028</div>
@@ -203,7 +177,10 @@ footer{text-align:center;padding:38px 20px;color:#8589a1;border-top:1px solid #f
 </section>
 
 <section class="section" id="social">
- <div class="section-title"><span>02 / CONNECT</span><h2>Social Media</h2></div>
+ <div class="section-title">
+  <span>02 / CONNECT</span>
+  <h2>Social Media</h2>
+ </div>
  <div class="social-grid">
   <a class="social glass" href="https://www.instagram.com/yuwakshan" target="_blank" rel="noopener noreferrer"><div class="social-icon">📸</div><div class="social-name">Instagram</div></a>
   <a class="social glass" href="https://wa.me/94789890427" target="_blank" rel="noopener noreferrer"><div class="social-icon">💬</div><div class="social-name">WhatsApp</div></a>
@@ -216,20 +193,11 @@ footer{text-align:center;padding:38px 20px;color:#8589a1;border-top:1px solid #f
  </div>
 </section>
 
-<section class="section" id="updates">
- <div class="section-title"><span>03 / LATEST</span><h2>Daily Updates</h2></div>
- <div id="firebaseStatus" class="status" role="status">Connecting to Firebase…</div>
- <div id="storyRow" class="story-row" aria-label="Stories and highlights"></div>
- <div id="updatesGrid" class="updates"><div class="status">Loading updates…</div></div>
-</section>
-
-<section class="section" id="videos">
- <div class="section-title"><span>04 / WATCH</span><h2>My Videos</h2></div>
- <div id="videoGrid" class="video-grid"><div class="status">Loading videos…</div></div>
-</section>
-
 <section class="section" id="contact">
- <div class="section-title"><span>05 / SAY HELLO</span><h2>Contact Me</h2></div>
+ <div class="section-title">
+  <span>05 / SAY HELLO</span>
+  <h2>Contact Me</h2>
+ </div>
  <div class="contact-grid">
   <div class="contact-box glass">
    <h3>✉ Send Me an Email</h3>
@@ -252,199 +220,54 @@ footer{text-align:center;padding:38px 20px;color:#8589a1;border-top:1px solid #f
  </div>
 </section>
 
-<section class="section admin-panel" id="admin">
- <div class="section-title"><span>PRIVATE AREA</span><h2>Admin Dashboard</h2></div>
- <div id="adminLogin" class="admin-login glass">
-  <h3>🔐 Admin Login</h3><p class="email-note">Sign in using your Firebase Authentication admin account.</p><br>
-  <form id="loginForm" class="form">
-   <input id="adminEmail" type="email" placeholder="Admin email" autocomplete="username" required>
-   <input id="adminPassword" type="password" placeholder="Password" autocomplete="current-password" required>
-   <button class="btn primary" type="submit">Login</button>
-  </form>
-  <p id="loginStatus" class="email-note" role="status"></p>
- </div>
-
- <div id="adminDashboard" class="admin-dashboard">
-  <div class="status" id="adminStatus">Signed in.</div>
-  <div class="admin-grid">
-   <div class="admin-card glass">
-    <h3>📝 Add / Edit Update</h3>
-    <form id="updateForm" class="form">
-     <input id="updateId" type="hidden">
-     <input id="updateTitle" placeholder="Update title" maxlength="100" required>
-     <textarea id="updateText" placeholder="Write your update…" maxlength="8000" required></textarea>
-     <label for="updateImage">Image file (optional)</label>
-     <input id="updateImage" type="file" accept="image/*">
-     <input id="updateImageUrl" type="url" placeholder="Or image URL (optional)">
-     <label for="updateVideo">Video file (optional)</label>
-     <input id="updateVideo" type="file" accept="video/mp4,video/webm,video/quicktime">
-     <input id="updateVideoUrl" type="url" placeholder="Or video URL (optional)">
-     <button class="btn primary" type="submit">Publish Update</button>
-     <button class="btn hidden" type="button" id="cancelUpdateEdit">Cancel Edit</button>
-    </form>
-    <p class="email-note">Large uploads may be limited by your Firebase Storage plan and rules. You can instead paste a hosted media URL.</p>
-   </div>
-
-   <div class="admin-card glass">
-    <h3>⭕ Add Story / Highlight</h3>
-    <form id="storyForm" class="form">
-     <input id="storyId" type="hidden">
-     <input id="storyTitle" placeholder="Story title" maxlength="70" required>
-     <textarea id="storyText" placeholder="Story text (optional)" maxlength="4000"></textarea>
-     <label for="storyType">Story type</label>
-     <select id="storyType"><option value="24h">24-hour story</option><option value="highlight">Permanent highlight</option></select>
-     <label for="storyImage">Image file (optional)</label>
-     <input id="storyImage" type="file" accept="image/*">
-     <input id="storyImageUrl" type="url" placeholder="Or image URL (optional)">
-     <button class="btn primary" type="submit">Publish Story</button>
-     <button class="btn hidden" type="button" id="cancelStoryEdit">Cancel Edit</button>
-    </form>
-   </div>
-
-   <div class="admin-card glass">
-    <h3>▶️ Add / Edit YouTube Video</h3>
-    <form id="videoForm" class="form">
-     <input id="videoId" type="hidden">
-     <input id="videoTitle" placeholder="Video title" maxlength="150" required>
-     <input id="videoUrl" type="url" placeholder="YouTube video URL" required>
-     <textarea id="videoDescription" placeholder="Video description" maxlength="4000"></textarea>
-     <button class="btn primary" type="submit">Publish Video</button>
-     <button class="btn hidden" type="button" id="cancelVideoEdit">Cancel Edit</button>
-    </form>
-   </div>
-  </div>
-  <div class="admin-card glass" style="margin-top:18px">
-   <h3>Manage Published Content</h3>
-   <div id="adminList" class="admin-list">Loading…</div>
-  </div>
-  <button id="logoutBtn" class="btn" style="margin-top:16px">Logout</button>
- </div>
-</section>
-
 <footer>
  <p>© <span id="year"></span> <span class="footer-name">Yuwakshan</span>. All rights reserved.</p>
  <p style="margin-top:6px">Official Website</p>
 </footer>
 
 <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
-<div id="storyModal" class="modal" role="dialog" aria-modal="true" aria-label="Story">
- <div class="modal-box glass">
-  <button class="close" id="closeModal" aria-label="Close story">×</button>
-  <img id="modalImage" alt="Story image" class="hidden">
-  <h3 id="modalTitle" style="margin-top:12px"></h3>
-  <p id="modalText" style="margin-top:8px;white-space:pre-wrap;color:#c1c3d1"></p>
- </div>
-</div>
-<div id="notice" role="status"></div>
 
-<script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.0/firebase-app.js";
-import {
- getAuth, onAuthStateChanged, signInWithEmailAndPassword, signOut,
- signInAnonymously
-} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-auth.js";
-import {
- getFirestore, collection, doc, getDoc, getDocs, addDoc, setDoc,
- updateDoc, deleteDoc, query, orderBy, where, serverTimestamp,
- runTransaction, onSnapshot
-} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-firestore.js";
-import {
- getStorage, ref, uploadBytes, getDownloadURL
-} from "https://www.gstatic.com/firebasejs/11.6.0/firebase-storage.js";
-
-/* Your supplied Firebase configuration */
-const firebaseConfig = {
- apiKey: "AIzaSyC90XsPLEWG5o9UsTomaqa9gY_3ImEfy0k",
- authDomain: "yuwakshan-website.firebaseapp.com",
- projectId: "yuwakshan-website",
- storageBucket: "yuwakshan-website.firebasestorage.app",
- messagingSenderId: "297236612304",
- appId: "1:297236612304:web:027581b89858094db5cad5",
- measurementId: "G-8L1C3QC07B"
-};
-
-/*
- IMPORTANT:
- 1. Create the admin user in Firebase Authentication.
- 2. Set ADMIN_EMAIL to that exact email.
- 3. Publish the Firestore and Storage rules described after this HTML.
-*/
-const ADMIN_EMAIL = "yuwakshans@gmail.com";
-
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
-const storage = getStorage(app);
-
+<script>
 const $ = id => document.getElementById(id);
-let currentUser = null;
-let unsubscribeUpdates = null;
-let unsubscribeVideos = null;
-let unsubscribeStories = null;
-let updates = [];
-let videos = [];
-let stories = [];
-let noticeTimer;
-
-function notice(message) {
- const el = $("notice");
- el.textContent = message;
- el.classList.add("show");
- clearTimeout(noticeTimer);
- noticeTimer = setTimeout(() => el.classList.remove("show"), 4000);
-}
-function esc(value) {
- return String(value ?? "").replace(/[&<>"']/g, c => ({
-  "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
- }[c]));
-}
-function safeUrl(value) {
- try {
-  const u = new URL(value, location.href);
-  return ["https:","http:"].includes(u.protocol) ? u.href : "";
- } catch { return ""; }
-}
-function dateText(item) {
- const d = item.createdAt?.toDate ? item.createdAt.toDate()
-  : item.createdAt ? new Date(item.createdAt) : null;
- return d && !Number.isNaN(d.getTime()) ? d.toLocaleString() : "";
-}
-function isAdmin() {
- return !!currentUser && !currentUser.isAnonymous &&
-  currentUser.email?.toLowerCase() === ADMIN_EMAIL.toLowerCase();
-}
-function showAdmin() {
- $("admin").classList.add("active");
- $("admin").scrollIntoView({behavior:"smooth"});
-}
-if (location.hash === "#admin") showAdmin();
 
 /* Mobile menu */
 $("menuBtn").addEventListener("click", () => {
  const open = $("navLinks").classList.toggle("open");
  $("menuBtn").setAttribute("aria-expanded", String(open));
 });
+
 document.querySelectorAll(".nav-links a").forEach(a => a.addEventListener("click", () => {
  $("navLinks").classList.remove("open");
  $("menuBtn").setAttribute("aria-expanded","false");
 }));
 
-/* Small animated subtitle */
-const phrases = ["Welcome to Yuwakshan.","Physical Science Student.","A/L 2028 Batch.","Updates • Stories • Videos"];
+/* Animated subtitle */
+const phrases = [
+ "Welcome to Yuwakshan.",
+ "Physical Science Student.",
+ "A/L 2028 Batch.",
+ "Explore • Connect • Discover"
+];
+
 let phraseIndex = 0;
+
 setInterval(() => {
  phraseIndex = (phraseIndex + 1) % phrases.length;
  $("typing").textContent = phrases[phraseIndex];
 }, 2600);
+
 $("year").textContent = new Date().getFullYear();
 
 /* Email form */
 $("emailForm").addEventListener("submit", e => {
  e.preventDefault();
+
  const subject = "Website message from " + $("visitorName").value.trim();
+
  const body = "Name: " + $("visitorName").value.trim() +
   "\nEmail: " + $("visitorEmail").value.trim() +
   "\n\nMessage:\n" + $("visitorMessage").value.trim();
+
  location.href = "mailto:yuwakshans@gmail.com?subject=" +
   encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 });
@@ -453,377 +276,11 @@ $("emailForm").addEventListener("submit", e => {
 window.addEventListener("scroll", () => {
  $("scrollTop").classList.toggle("show", window.scrollY > 450);
 });
-$("scrollTop").addEventListener("click", () => window.scrollTo({top:0,behavior:"smooth"}));
 
-/* Public, live Firestore data */
-function startPublicListeners() {
- if (unsubscribeUpdates) unsubscribeUpdates();
- if (unsubscribeVideos) unsubscribeVideos();
- if (unsubscribeStories) unsubscribeStories();
-
- unsubscribeUpdates = onSnapshot(
-  query(collection(db,"updates"),orderBy("createdAt","desc")),
-  snap => {
-   updates = snap.docs.map(d => ({id:d.id,...d.data()}));
-   renderUpdates();
-   if (isAdmin()) renderAdmin();
-  },
-  err => {
-   console.error(err);
-   $("updatesGrid").innerHTML = '<div class="status">Updates could not load. Check Firestore rules and setup.</div>';
-   $("firebaseStatus").textContent = "Firebase connection issue: " + err.message;
-  }
- );
- unsubscribeVideos = onSnapshot(
-  query(collection(db,"videos"),orderBy("createdAt","desc")),
-  snap => {
-   videos = snap.docs.map(d => ({id:d.id,...d.data()}));
-   renderVideos();
-   if (isAdmin()) renderAdmin();
-  },
-  err => {
-   console.error(err);
-   $("videoGrid").innerHTML = '<div class="status">Videos could not load. Check Firestore rules.</div>';
-  }
- );
- unsubscribeStories = onSnapshot(
-  query(collection(db,"stories"),orderBy("createdAt","desc")),
-  snap => {
-   stories = snap.docs.map(d => ({id:d.id,...d.data()}));
-   renderStories();
-   if (isAdmin()) renderAdmin();
-  },
-  err => {
-   console.error(err);
-   $("storyRow").innerHTML = "";
-   $("firebaseStatus").textContent = "Stories could not load. Check Firestore rules.";
-  }
- );
-}
-function renderUpdates() {
- $("firebaseStatus").textContent = "Live updates connected to Firebase.";
- if (!updates.length) {
-  $("updatesGrid").innerHTML = '<div class="contact-box glass"><p>No daily updates yet.</p></div>';
-  return;
- }
- $("updatesGrid").innerHTML = updates.map(item => {
-  const image = safeUrl(item.image);
-  const video = safeUrl(item.video);
-  return `<article class="update glass">
-   ${image ? `<img src="${esc(image)}" alt="${esc(item.title)}" loading="lazy">` : ""}
-   <div class="update-body">
-    <h3>${esc(item.title)}</h3>
-    <p>${esc(item.text)}</p>
-    ${video ? (/\.(mp4|webm|ogg)(\?|#|$)/i.test(video)
-      ? `<video controls preload="metadata" style="width:100%;margin-top:12px;border-radius:12px"><source src="${esc(video)}"></video>`
-      : `<p style="margin-top:10px"><a class="btn" href="${esc(video)}" target="_blank" rel="noopener noreferrer">▶ Open video</a></p>`) : ""}
-    <span class="date">${esc(dateText(item))}</span>
-    <div class="reactions" data-reactions="${esc(item.id)}">
-     ${["❤️","🔥","👍","😂","😮"].map(emoji =>
-      `<button class="react" data-react="${esc(item.id)}" data-emoji="${emoji}">${emoji} <span>${Number(item.reactionCounts?.[emoji]||0)}</span></button>`
-     ).join("")}
-    </div>
-   </div>
-  </article>`;
- }).join("");
- document.querySelectorAll("[data-react]").forEach(btn => btn.addEventListener("click", () => react(btn.dataset.react,btn.dataset.emoji,btn)));
-}
-function renderVideos() {
- if (!videos.length) {
-  $("videoGrid").innerHTML = '<div class="contact-box glass"><p>No videos added yet.</p></div>';
-  return;
- }
- $("videoGrid").innerHTML = videos.map(item => {
-  const id = youtubeId(item.url);
-  return `<article class="video glass">
-   ${id ? `<iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}" title="${esc(item.title)}" loading="lazy" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture;web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>` : ""}
-   <div class="video-body"><h3>${esc(item.title)}</h3><p>${esc(item.description||"")}</p></div>
-  </article>`;
- }).join("");
-}
-function renderStories() {
- const now = Date.now();
- const visible = stories.filter(s => s.type === "highlight" ||
-  !s.expiresAt || (s.expiresAt.toMillis ? s.expiresAt.toMillis() : new Date(s.expiresAt).getTime()) > now);
- if (!visible.length) {
-  $("storyRow").innerHTML = '<p class="email-note">No stories yet.</p>';
-  return;
- }
- $("storyRow").innerHTML = visible.map(s => {
-  const image = safeUrl(s.image);
-  return `<button class="story" type="button" data-story="${esc(s.id)}" style="background:none;border:0;color:inherit">
-   <span class="story-ring">${image ? `<img src="${esc(image)}" alt="" loading="lazy">` : `<span style="display:grid;place-items:center;width:100%;height:100%;border:3px solid #0b0d20;border-radius:50%;font-size:28px">✦</span>`}</span>
-   <small>${esc(s.title)}</small><span class="story-label">${s.type === "highlight" ? "HIGHLIGHT" : "24 HOURS"}</span>
-  </button>`;
- }).join("");
- document.querySelectorAll("[data-story]").forEach(btn => btn.addEventListener("click", () => openStory(btn.dataset.story)));
-}
-function openStory(id) {
- const s = stories.find(x => x.id === id);
- if (!s) return;
- const image = safeUrl(s.image);
- $("modalImage").classList.toggle("hidden",!image);
- if (image) $("modalImage").src = image;
- $("modalTitle").textContent = s.title || "";
- $("modalText").textContent = s.text || "";
- $("storyModal").classList.add("active");
-}
-$("closeModal").addEventListener("click", () => $("storyModal").classList.remove("active"));
-$("storyModal").addEventListener("click", e => {
- if (e.target === $("storyModal")) $("storyModal").classList.remove("active");
+$("scrollTop").addEventListener("click", () => {
+ window.scrollTo({top:0,behavior:"smooth"});
 });
-document.addEventListener("keydown", e => {
- if (e.key === "Escape") $("storyModal").classList.remove("active");
-});
-
-/* YouTube URL validation */
-function youtubeId(raw) {
- try {
-  const u = new URL(raw);
-  if (u.hostname === "youtu.be" || u.hostname === "www.youtu.be") {
-   const id = u.pathname.split("/").filter(Boolean)[0];
-   return /^[\w-]{11}$/.test(id||"") ? id : "";
-  }
-  if (["youtube.com","www.youtube.com","m.youtube.com","youtube-nocookie.com","www.youtube-nocookie.com"].includes(u.hostname)) {
-   const parts = u.pathname.split("/").filter(Boolean);
-   const id = u.searchParams.get("v") || (["embed","shorts","live"].includes(parts[0]) ? parts[1] : "");
-   return /^[\w-]{11}$/.test(id||"") ? id : "";
-  }
- } catch {}
- return "";
-}
-
-/*
- Each browser uses anonymous Firebase Authentication for reactions.
- The Firestore document ID is the visitor UID, allowing one reaction
- per update per signed-in visitor. A visitor can change browsers/accounts.
-*/
-async function ensureVisitorAuth() {
- if (!auth.currentUser) await signInAnonymously(auth);
- return auth.currentUser;
-}
-async function react(updateId,emoji,button) {
- if (!["❤️","🔥","👍","😂","😮"].includes(emoji)) return;
- button.disabled = true;
- try {
-  const visitor = await ensureVisitorAuth();
-  if (!visitor || visitor.isAnonymous !== true) throw new Error("Visitor authentication unavailable.");
-  const reactionRef = doc(db,"updates",updateId,"reactions",visitor.uid);
-  const updateRef = doc(db,"updates",updateId);
-  await runTransaction(db,async tx => {
-   const old = await tx.get(reactionRef);
-   if (old.exists()) throw new Error("You have already reacted to this update.");
-   const parent = await tx.get(updateRef);
-   if (!parent.exists()) throw new Error("This update no longer exists.");
-   tx.set(reactionRef,{uid:visitor.uid,emoji,createdAt:serverTimestamp()});
-   const counts = {...(parent.data().reactionCounts||{})};
-   counts[emoji] = Number(counts[emoji]||0)+1;
-   tx.update(updateRef,{reactionCounts:counts});
-  });
-  notice("Thanks for reacting " + emoji);
- } catch (e) {
-  console.error(e);
-  notice(e.message?.includes("already reacted") ? "You have already reacted to this update." : "Reaction failed. Check Firebase rules and try again.");
- } finally { button.disabled = false; }
-}
-
-/* Storage uploads */
-async function mediaUrl(file,folder) {
- if (!file) return "";
- const maxBytes = folder === "updates" ? 50*1024*1024 : 15*1024*1024;
- if (file.size > maxBytes) throw new Error("File is too large for this form.");
- const path = `${folder}/${currentUser.uid}/${Date.now()}_${file.name.replace(/[^a-zA-Z0-9._-]/g,"_")}`;
- const r = ref(storage,path);
- await uploadBytes(r,file,{contentType:file.type});
- return await getDownloadURL(r);
-}
-async function chooseMedia(fileInput,urlInput,folder) {
- const file = fileInput.files[0];
- if (file) return await mediaUrl(file,folder);
- const typed = urlInput.value.trim();
- if (typed && !safeUrl(typed)) throw new Error("Please enter a valid HTTP or HTTPS media URL.");
- return typed;
-}
-
-/* Admin login: Firebase Authentication, no hard-coded password */
-$("loginForm").addEventListener("submit",async e => {
- e.preventDefault();
- $("loginStatus").textContent = "Signing in…";
- try {
-  const credential = await signInWithEmailAndPassword(auth,$("adminEmail").value.trim(),$("adminPassword").value);
-  if (credential.user.email?.toLowerCase() !== ADMIN_EMAIL.toLowerCase()) {
-   await signOut(auth);
-   throw new Error("This account is not the configured admin email.");
-  }
-  $("loginStatus").textContent = "";
- } catch (err) {
-  console.error(err);
-  $("loginStatus").textContent = "Login failed. Check email/password, Authentication setup and admin email.";
- }
-});
-onAuthStateChanged(auth,user => {
- currentUser = user;
- const admin = isAdmin();
- $("adminLogin").classList.toggle("hidden",admin);
- $("adminDashboard").classList.toggle("active",admin);
- if (admin) {
-  $("adminStatus").textContent = "Signed in as " + user.email;
-  renderAdmin();
- } else {
-  $("adminStatus").textContent = "";
-  if (user && !user.isAnonymous) $("loginStatus").textContent = "Use the configured admin account.";
- }
-});
-$("logoutBtn").addEventListener("click",async () => {
- try { await signOut(auth); notice("Logged out."); }
- catch (e) { notice("Logout failed."); }
-});
-
-/* Form reset helpers */
-function resetUpdateForm() {
- $("updateForm").reset(); $("updateId").value = "";
- $("cancelUpdateEdit").classList.add("hidden");
-}
-function resetStoryForm() {
- $("storyForm").reset(); $("storyId").value = "";
- $("cancelStoryEdit").classList.add("hidden");
-}
-function resetVideoForm() {
- $("videoForm").reset(); $("videoId").value = "";
- $("cancelVideoEdit").classList.add("hidden");
-}
-$("cancelUpdateEdit").addEventListener("click",resetUpdateForm);
-$("cancelStoryEdit").addEventListener("click",resetStoryForm);
-$("cancelVideoEdit").addEventListener("click",resetVideoForm);
-
-/* Add or edit update */
-$("updateForm").addEventListener("submit",async e => {
- e.preventDefault();
- if (!isAdmin()) return notice("Admin login required.");
- const btn = $("updateForm").querySelector('[type="submit"]');
- btn.disabled = true; btn.textContent = "Saving…";
- try {
-  const oldId = $("updateId").value;
-  const old = oldId ? updates.find(x => x.id === oldId) : null;
-  const image = await chooseMedia($("updateImage"),$("updateImageUrl"),"updates") || old?.image || "";
-  const video = await chooseMedia($("updateVideo"),$("updateVideoUrl"),"updates") || old?.video || "";
-  const data = {
-   title:$("updateTitle").value.trim(),
-   text:$("updateText").value.trim(),
-   image,video,updatedAt:serverTimestamp()
-  };
-  if (!data.title || !data.text) throw new Error("Title and text are required.");
-  if (oldId) await updateDoc(doc(db,"updates",oldId),data);
-  else await addDoc(collection(db,"updates"),{...data,createdAt:serverTimestamp(),reactionCounts:{"❤️":0,"🔥":0,"👍":0,"😂":0,"😮":0}});
-  resetUpdateForm(); notice(oldId ? "Update edited." : "Update published.");
- } catch (err) { console.error(err); notice("Could not save update: " + err.message); }
- finally { btn.disabled=false; btn.textContent="Publish Update"; }
-});
-
-/* Add or edit story / highlight */
-$("storyForm").addEventListener("submit",async e => {
- e.preventDefault();
- if (!isAdmin()) return notice("Admin login required.");
- const btn = $("storyForm").querySelector('[type="submit"]');
- btn.disabled=true; btn.textContent="Saving…";
- try {
-  const oldId=$("storyId").value;
-  const old=oldId ? stories.find(x=>x.id===oldId) : null;
-  const image=await chooseMedia($("storyImage"),$("storyImageUrl"),"stories") || old?.image || "";
-  const type=$("storyType").value;
-  const data={
-   title:$("storyTitle").value.trim(),text:$("storyText").value.trim(),
-   type,image,updatedAt:serverTimestamp(),
-   expiresAt:type==="24h" ? new Date(Date.now()+24*60*60*1000) : null
-  };
-  if (!data.title) throw new Error("Story title is required.");
-  if (oldId) await updateDoc(doc(db,"stories",oldId),data);
-  else await addDoc(collection(db,"stories"),{...data,createdAt:serverTimestamp()});
-  resetStoryForm(); notice(oldId ? "Story edited." : "Story published.");
- } catch(err) { console.error(err); notice("Could not save story: "+err.message); }
- finally {btn.disabled=false;btn.textContent="Publish Story";}
-});
-
-/* Add or edit YouTube video */
-$("videoForm").addEventListener("submit",async e => {
- e.preventDefault();
- if (!isAdmin()) return notice("Admin login required.");
- const btn=$("videoForm").querySelector('[type="submit"]');
- btn.disabled=true;
- try {
-  const id=$("videoId").value;
-  const url=$("videoUrl").value.trim();
-  if (!youtubeId(url)) throw new Error("Enter a valid YouTube video, Shorts or youtu.be URL.");
-  const data={title:$("videoTitle").value.trim(),url,description:$("videoDescription").value.trim(),updatedAt:serverTimestamp()};
-  if(id) await updateDoc(doc(db,"videos",id),data);
-  else await addDoc(collection(db,"videos"),{...data,createdAt:serverTimestamp()});
-  resetVideoForm();notice(id?"Video edited.":"Video published.");
- } catch(err) {console.error(err);notice("Could not save video: "+err.message);}
- finally {btn.disabled=false;}
-});
-
-/* Admin edit/delete */
-function editUpdate(id) {
- const x=updates.find(v=>v.id===id);if(!x)return;
- $("updateId").value=x.id;$("updateTitle").value=x.title||"";$("updateText").value=x.text||"";
- $("updateImageUrl").value=x.image||"";$("updateVideoUrl").value=x.video||"";
- $("cancelUpdateEdit").classList.remove("hidden");
- $("updateForm").scrollIntoView({behavior:"smooth",block:"center"});
-}
-function editStory(id) {
- const x=stories.find(v=>v.id===id);if(!x)return;
- $("storyId").value=x.id;$("storyTitle").value=x.title||"";$("storyText").value=x.text||"";
- $("storyType").value=x.type||"24h";$("storyImageUrl").value=x.image||"";
- $("cancelStoryEdit").classList.remove("hidden");
- $("storyForm").scrollIntoView({behavior:"smooth",block:"center"});
-}
-function editVideo(id) {
- const x=videos.find(v=>v.id===id);if(!x)return;
- $("videoId").value=x.id;$("videoTitle").value=x.title||"";$("videoUrl").value=x.url||"";
- $("videoDescription").value=x.description||"";
- $("cancelVideoEdit").classList.remove("hidden");
- $("videoForm").scrollIntoView({behavior:"smooth",block:"center"});
-}
-async function removeContent(kind,id) {
- if(!isAdmin())return notice("Admin login required.");
- if(!confirm("Delete this "+kind+" permanently?"))return;
- try {await deleteDoc(doc(db,kind,id));notice(kind+" deleted.");}
- catch(e){console.error(e);notice("Delete failed. Check Firestore rules.");}
-}
-function renderAdmin() {
- if(!isAdmin())return;
- const all=[
-  ...updates.map(x=>({kind:"updates",id:x.id,title:x.title,edit:"update"})),
-  ...stories.map(x=>({kind:"stories",id:x.id,title:x.title,edit:"story"})),
-  ...videos.map(x=>({kind:"videos",id:x.id,title:x.title,edit:"video"}))
- ];
- if(!all.length){$("adminList").innerHTML='<p class="email-note">No published content yet.</p>';return;}
- $("adminList").innerHTML=all.map(x=>`<div class="admin-item">
-  <span>${x.kind==="updates"?"📰":x.kind==="stories"?"⭕":"▶️"} ${esc(x.title)}</span>
-  <div class="admin-actions">
-   <button class="small-btn" data-edit-kind="${x.edit}" data-edit-id="${esc(x.id)}">Edit</button>
-   <button class="small-btn delete-btn" data-delete-kind="${x.kind}" data-delete-id="${esc(x.id)}">Delete</button>
-  </div>
- </div>`).join("");
- document.querySelectorAll("[data-edit-kind]").forEach(b=>b.addEventListener("click",()=>{
-  if(b.dataset.editKind==="update")editUpdate(b.dataset.editId);
-  else if(b.dataset.editKind==="story")editStory(b.dataset.editId);
-  else editVideo(b.dataset.editId);
- }));
- document.querySelectorAll("[data-delete-kind]").forEach(b=>b.addEventListener("click",()=>removeContent(b.dataset.deleteKind,b.dataset.deleteId)));
-}
-
-/* Start the public data listeners */
-startPublicListeners();
-
-/* Sign in visitors anonymously for per-visitor reactions.
-   Admin sign-in takes precedence when the admin logs in. */
-try {
- if (!auth.currentUser) await signInAnonymously(auth);
-} catch (e) {
- console.warn("Anonymous auth not enabled; reactions will require setup.",e);
-}
 </script>
+
 </body>
 </html>
-
