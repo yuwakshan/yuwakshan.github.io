@@ -1,31 +1,25 @@
 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>Yuwakshan | Official Website</title>
-<meta name="description" content="Yuwakshan — Physical Science student from Sri Lanka.">
-<meta name="keywords" content="Yuwakshan, Sri Lanka, Physical Science, A/L 2028">
-<meta name="author" content="Yuwakshan Sivakumar">
-<meta name="robots" content="index,follow">
-<meta name="google-site-verification" content="O3h0UmiOyKvFsGiKP3uJWnzc-irtKVEqD9LneReM8RU">
-<link rel="canonical" href="https://yuwakshan.github.io/">
-<meta property="og:title" content="Yuwakshan">
-<meta property="og:description" content="Welcome to Yuwakshan's official website.">
-<meta property="og:url" content="https://yuwakshan.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://yuwakshan.github.io/Graphite%20Sketch%20Portrait%20by%20the%20Tree-1.png">
-<link rel="icon" href="Graphite Sketch Portrait by the Tree-1.png">
+
+<meta name="description" content="Welcome to Yuwakshan's official website.">
+<meta name="author" content="Yuwakshan">
 <meta name="theme-color" content="#080a18">
+
+<link rel="canonical" href="https://yuwakshan.github.io/">
+<link rel="icon" href="Graphite Sketch Portrait by the Tree-1.png">
 
 <style>
 :root {
   --bg:#080a18;
   --panel:rgba(255,255,255,.065);
   --line:rgba(255,255,255,.13);
-  --cyan:#00f0ff;
+  --cyan:#00eaff;
   --purple:#8655ff;
   --pink:#ff42c6;
   --muted:#a7abc0;
@@ -50,7 +44,7 @@ body {
   overflow-x:hidden;
 }
 
-body:before {
+body::before {
   content:"";
   position:fixed;
   inset:0;
@@ -66,33 +60,20 @@ a {
   text-decoration:none;
 }
 
-button,input,textarea {
-  font:inherit;
-}
-
 button {
+  font:inherit;
   cursor:pointer;
+  color:inherit;
 }
 
 button:focus-visible,
-a:focus-visible,
-input:focus-visible,
-textarea:focus-visible {
+a:focus-visible {
   outline:2px solid var(--cyan);
-  outline-offset:3px;
+  outline-offset:4px;
 }
 
-/* SCROLL PROGRESS */
-
-.progress-bar {
-  position:fixed;
-  top:0;
-  left:0;
-  width:0%;
-  height:3px;
-  background:linear-gradient(90deg,var(--cyan),var(--purple),var(--pink));
-  z-index:2000;
-  box-shadow:0 0 12px var(--cyan);
+img {
+  max-width:100%;
 }
 
 /* BACKGROUND PARTICLES */
@@ -107,22 +88,20 @@ textarea:focus-visible {
 
 .spark {
   position:absolute;
-  width:3px;
-  height:3px;
+  width:4px;
+  height:4px;
   border-radius:50%;
-  background:#fff;
+  background:white;
   opacity:.5;
-  animation:rise 14s linear infinite;
+  animation:rise 15s linear infinite;
 }
 
-.spark:nth-child(1){left:10%;animation-duration:11s}
-.spark:nth-child(2){left:25%;animation-duration:16s}
-.spark:nth-child(3){left:40%;animation-duration:13s}
-.spark:nth-child(4){left:58%;animation-duration:18s}
-.spark:nth-child(5){left:75%;animation-duration:12s}
+.spark:nth-child(1){left:10%;animation-duration:12s}
+.spark:nth-child(2){left:25%;animation-duration:17s}
+.spark:nth-child(3){left:40%;animation-duration:14s}
+.spark:nth-child(4){left:58%;animation-duration:19s}
+.spark:nth-child(5){left:75%;animation-duration:13s}
 .spark:nth-child(6){left:90%;animation-duration:20s}
-.spark:nth-child(7){left:17%;animation-duration:19s}
-.spark:nth-child(8){left:83%;animation-duration:15s}
 
 @keyframes rise {
   from {top:110%;opacity:0}
@@ -176,7 +155,7 @@ textarea:focus-visible {
   color:#c2c4d4;
   border-radius:11px;
   font-size:14px;
-  transition:.25s;
+  transition:.3s;
 }
 
 .nav-links a:hover,
@@ -191,7 +170,6 @@ textarea:focus-visible {
   border-radius:10px;
   padding:7px 12px;
   background:#ffffff0e;
-  color:white;
   font-size:22px;
 }
 
@@ -207,7 +185,6 @@ textarea:focus-visible {
 
 .hero-content {
   max-width:850px;
-  width:100%;
 }
 
 .profile {
@@ -217,8 +194,8 @@ textarea:focus-visible {
   padding:5px;
   border-radius:50%;
   background:conic-gradient(var(--cyan),var(--purple),var(--pink),var(--cyan));
-  box-shadow:0 0 35px #00eaff30;
-  animation:float 5s ease-in-out infinite,glow 4s ease-in-out infinite;
+  box-shadow:0 0 35px #00eaff40;
+  animation:float 5s ease-in-out infinite;
 }
 
 .profile img {
@@ -230,11 +207,7 @@ textarea:focus-visible {
 }
 
 @keyframes float {
-  50% {transform:translateY(-9px)}
-}
-
-@keyframes glow {
-  50% {box-shadow:0 0 55px #00eaff55}
+  50% {transform:translateY(-10px)}
 }
 
 .badge {
@@ -280,8 +253,6 @@ textarea:focus-visible {
   margin-top:12px;
 }
 
-/* BUTTONS */
-
 .buttons {
   display:flex;
   flex-wrap:wrap;
@@ -300,13 +271,12 @@ textarea:focus-visible {
   border:1px solid var(--line);
   background:#ffffff0c;
   color:#fff;
-  transition:transform .25s,box-shadow .25s;
+  transition:.3s;
 }
 
 .btn:hover {
   transform:translateY(-4px);
   box-shadow:0 10px 25px #0005;
-  border-color:var(--cyan);
 }
 
 .primary {
@@ -314,86 +284,7 @@ textarea:focus-visible {
   border-color:transparent;
 }
 
-/* LIVE CLOCK */
-
-.clock-section {
-  width:min(650px,calc(100% - 32px));
-  margin:-15px auto 35px;
-}
-
-.clock-card {
-  position:relative;
-  overflow:hidden;
-  padding:28px 20px;
-  text-align:center;
-  border:1px solid #00eaff35;
-  border-radius:25px;
-  background:linear-gradient(135deg,#101a31dd,#17102cdd);
-  backdrop-filter:blur(20px);
-  box-shadow:0 15px 55px #00d9ff12;
-}
-
-.clock-card:before {
-  content:"";
-  position:absolute;
-  top:-100px;
-  left:-80px;
-  width:200px;
-  height:200px;
-  background:#00eaff18;
-  filter:blur(55px);
-  border-radius:50%;
-}
-
-.clock-label {
-  color:var(--cyan);
-  font-size:12px;
-  letter-spacing:4px;
-  font-weight:bold;
-}
-
-.clock-time {
-  position:relative;
-  margin:12px 0 5px;
-  font-size:clamp(35px,8vw,60px);
-  font-weight:900;
-  letter-spacing:2px;
-  font-variant-numeric:tabular-nums;
-  background:linear-gradient(90deg,#fff,var(--cyan),#b49aff);
-  background-clip:text;
-  -webkit-background-clip:text;
-  color:transparent;
-}
-
-.clock-date {
-  color:#d2d5e5;
-  font-size:clamp(12px,2.8vw,15px);
-  letter-spacing:2px;
-  font-weight:bold;
-}
-
-.clock-zone {
-  margin-top:12px;
-  color:var(--muted);
-  font-size:12px;
-}
-
-.live-dot {
-  display:inline-block;
-  width:7px;
-  height:7px;
-  margin-right:7px;
-  border-radius:50%;
-  background:#20e99a;
-  box-shadow:0 0 10px #20e99a;
-  animation:pulse 1.5s infinite;
-}
-
-@keyframes pulse {
-  50% {opacity:.35;transform:scale(.75)}
-}
-
-/* GENERAL SECTIONS */
+/* SECTIONS */
 
 .section {
   width:min(1120px,calc(100% - 32px));
@@ -406,7 +297,7 @@ textarea:focus-visible {
   margin-bottom:36px;
 }
 
-.section-title>span {
+.section-title span {
   font-size:12px;
   letter-spacing:4px;
   color:var(--cyan);
@@ -444,11 +335,11 @@ textarea:focus-visible {
   width:100%;
   max-height:480px;
   object-fit:cover;
-  transition:transform .6s;
+  transition:transform .5s;
 }
 
 .about-img:hover img {
-  transform:scale(1.05);
+  transform:scale(1.04);
 }
 
 .about-text {
@@ -485,24 +376,39 @@ textarea:focus-visible {
 .social-grid {
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:14px;
+  gap:16px;
+}
+
+.social-card {
+  position:relative;
+  min-width:0;
+  z-index:1;
+}
+
+.social-card.is-open {
+  z-index:20;
 }
 
 .social {
-  position:relative;
+  width:100%;
+  min-height:120px;
   padding:23px 10px;
   text-align:center;
   transition:.3s;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
 }
 
 .social:hover {
-  transform:translateY(-7px);
-  border-color:#00eaff66;
-  box-shadow:0 15px 35px #00eaff12;
+  transform:translateY(-6px);
+  border-color:#00eaff88;
+  box-shadow:0 15px 35px #00d9ff12;
 }
 
 .social-icon {
-  font-size:29px;
+  font-size:30px;
   margin-bottom:7px;
 }
 
@@ -510,129 +416,121 @@ textarea:focus-visible {
   font-weight:bold;
 }
 
-.social small {
+.social-status {
   display:block;
-  color:var(--muted);
   font-size:11px;
-  margin-top:5px;
-}
-
-/* INSTAGRAM WATER BUBBLE MENU */
-
-.instagram-card {
-  position:relative;
-  z-index:2;
-  padding:0;
-  overflow:visible;
-}
-
-.instagram-card.open {
-  z-index:30;
-}
-
-.instagram-main {
-  width:100%;
-  min-height:125px;
-  padding:23px 10px;
-  display:flex;
-  flex-direction:column;
-  align-items:center;
-  justify-content:center;
-  border:0;
-  background:transparent;
-  color:white;
-  border-radius:23px;
-}
-
-.instagram-main small {
   color:var(--muted);
-  font-size:11px;
-  margin-top:5px;
+  margin-top:4px;
 }
 
-.insta-bubbles {
+/* WATER BUBBLE POPUP */
+
+.bubble-menu {
   position:absolute;
   top:calc(100% + 12px);
   left:50%;
-  transform:translateX(-50%);
-  width:245px;
-  display:flex;
-  flex-direction:column;
-  gap:10px;
-  z-index:50;
-  pointer-events:none;
+  width:min(260px,85vw);
+  transform:translate(-50%,-12px) scale(.85);
+  padding:13px;
+  border:1px solid #ffffff25;
+  border-radius:22px;
+  background:rgba(12,16,38,.96);
+  backdrop-filter:blur(22px);
+  box-shadow:0 15px 45px #0009,0 0 25px #00d9ff20;
+  opacity:0;
   visibility:hidden;
+  pointer-events:none;
+  transition:.35s cubic-bezier(.2,.8,.2,1);
 }
 
-.insta-bubble {
+.bubble-menu::before {
+  content:"";
+  position:absolute;
+  top:-7px;
+  left:50%;
+  width:14px;
+  height:14px;
+  transform:translateX(-50%) rotate(45deg);
+  background:#10152d;
+  border-left:1px solid #ffffff25;
+  border-top:1px solid #ffffff25;
+}
+
+.social-card.is-open .bubble-menu {
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+  transform:translate(-50%,0) scale(1);
+}
+
+.bubble-link,
+.bubble-status {
+  position:relative;
   display:flex;
   align-items:center;
   gap:10px;
-  padding:12px;
-  border:1px solid #00eaff55;
-  border-radius:35px;
-  background:rgba(13,18,42,.97);
-  backdrop-filter:blur(15px);
-  box-shadow:0 8px 25px #00d9ff20;
-  opacity:0;
-  transform:translateY(-18px) scale(.65);
-  transition:opacity .4s ease,transform .5s cubic-bezier(.2,.8,.2,1);
+  width:100%;
+  padding:11px 12px;
+  margin:5px 0;
+  border-radius:30px;
+  border:1px solid #ffffff12;
+  background:linear-gradient(120deg,#ffffff12,#ffffff04);
+  color:white;
+  font-size:13px;
+  text-align:left;
+  transition:.3s;
+  animation:bubbleIn .45s both;
 }
 
-.insta-bubble span {
-  font-size:22px;
-}
-
-.insta-bubble b {
-  font-size:12px;
-  white-space:nowrap;
-}
-
-.insta-bubble small {
-  color:var(--muted);
-  font-size:10px;
-  margin-left:auto;
-}
-
-.insta-bubbles.open {
-  visibility:visible;
-  pointer-events:auto;
-}
-
-.insta-bubbles.open .insta-bubble {
-  opacity:1;
-  transform:translateY(0) scale(1);
-}
-
-.insta-bubbles.open .insta-bubble:nth-child(1) {
-  transition-delay:.05s;
-}
-
-.insta-bubbles.open .insta-bubble:nth-child(2) {
-  transition-delay:.15s;
-}
-
-.insta-bubbles.open .insta-bubble:nth-child(3) {
-  transition-delay:.25s;
-}
-
-.insta-bubble:hover {
-  border-color:var(--cyan);
-  box-shadow:0 0 20px #00eaff35;
+.bubble-link:hover {
+  background:linear-gradient(120deg,#00bfe933,#8655ff44);
   transform:scale(1.04);
+  border-color:#00eaff66;
 }
 
-/* FUTURE CARDS */
-
-.future-card {
-  opacity:.65;
+.bubble-status {
+  color:#bfc4d8;
   cursor:default;
 }
 
-.future-card:hover {
-  transform:translateY(-3px);
-  border-color:var(--line);
-  box-shadow:0 18px 55px #0002;
+.bubble-status strong {
+  color:var(--cyan);
+}
+
+.bubble-link:nth-child(2),
+.bubble-status:nth-child(2) {
+  animation-delay:.06s;
+}
+
+.bubble-link:nth-child(3),
+.bubble-status:nth-child(3) {
+  animation-delay:.12s;
+}
+
+@keyframes bubbleIn {
+  from {opacity:0;transform:translateY(12px) scale(.8)}
+  to {opacity:1;transform:translateY(0) scale(1)}
+}
+
+.bubble-icon {
+  width:30px;
+  height:30px;
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  border-radius:50%;
+  background:linear-gradient(135deg,#00c8e8,#8155ff);
+  box-shadow:0 0 13px #00d9ff40;
+}
+
+.bubble-close {
+  display:block;
+  width:100%;
+  border:0;
+  background:transparent;
+  color:#8d93ad;
+  font-size:11px;
+  padding:7px;
 }
 
 /* CONTACT */
@@ -649,39 +547,132 @@ textarea:focus-visible {
 }
 
 .contact-box h3 {
-  margin-bottom:15px;
+  margin-bottom:12px;
 }
 
-.form {
+.contact-description {
+  color:#aeb2c7;
+  font-size:14px;
+  margin-bottom:17px;
+}
+
+.contact-options {
   display:grid;
   gap:12px;
 }
 
-.form input,
-.form textarea {
+.contact-option {
+  position:relative;
+}
+
+.contact-trigger {
   width:100%;
-  min-width:0;
-  padding:13px;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-align:left;
+  padding:14px;
+  border-radius:15px;
   border:1px solid var(--line);
-  border-radius:12px;
-  background:#0d1023;
-  color:#fff;
+  background:#ffffff09;
+  transition:.3s;
 }
 
-.form input::placeholder,
-.form textarea::placeholder {
-  color:#81859c;
+.contact-trigger:hover {
+  border-color:var(--cyan);
+  transform:translateY(-3px);
 }
 
-.form textarea {
-  min-height:120px;
-  resize:vertical;
+.contact-trigger .bubble-icon {
+  width:38px;
+  height:38px;
 }
 
-.email-note {
-  margin-top:12px;
+.contact-trigger small {
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.contact-trigger strong {
+  display:block;
+  font-size:14px;
+}
+
+.contact-option.is-open .bubble-menu {
+  position:relative;
+  top:auto;
+  left:auto;
+  width:100%;
+  transform:translateY(0) scale(1);
+  margin-top:8px;
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+}
+
+.contact-option:not(.is-open) .bubble-menu {
+  display:none;
+}
+
+.contact-option .bubble-menu::before {
+  display:none;
+}
+
+.contact-option .bubble-link {
+  overflow-wrap:anywhere;
+}
+
+.other-contact {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:14px;
+  border:1px solid var(--line);
+  border-radius:15px;
+  background:#ffffff09;
+  transition:.3s;
+}
+
+.other-contact:hover {
+  transform:translateY(-3px);
+  border-color:var(--cyan);
+}
+
+.other-contact .bubble-icon {
+  width:38px;
+  height:38px;
+}
+
+.other-contact small {
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+}
+
+/* CLOCK */
+
+.clock-box {
+  text-align:center;
+  padding:22px;
+  margin-top:25px;
+}
+
+.clock-time {
+  font-size:clamp(27px,6vw,44px);
+  font-weight:800;
+  letter-spacing:2px;
+  background:linear-gradient(90deg,var(--cyan),#fff,var(--pink));
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.clock-date {
   font-size:12px;
-  color:#9296ad;
+  letter-spacing:2px;
+  color:#aeb2c7;
+  margin-top:5px;
 }
 
 /* FOOTER */
@@ -698,8 +689,6 @@ footer {
   font-weight:bold;
 }
 
-/* SCROLL TO TOP */
-
 .scroll-top {
   position:fixed;
   right:18px;
@@ -711,26 +700,19 @@ footer {
   border-radius:50%;
   color:#fff;
   background:linear-gradient(135deg,#00bfe9,#7545e8);
-  display:grid;
-  place-items:center;
-  opacity:0;
-  visibility:hidden;
-  transform:translateY(15px);
-  transition:.3s;
-  box-shadow:0 5px 20px #00d9ff35;
+  display:none;
+  box-shadow:0 5px 20px #00d9ff30;
 }
 
 .scroll-top.show {
-  opacity:1;
-  visibility:visible;
-  transform:translateY(0);
+  display:block;
 }
 
 /* SCROLL REVEAL */
 
 .reveal {
   opacity:0;
-  transform:translateY(35px);
+  transform:translateY(30px);
   transition:opacity .8s ease,transform .8s ease;
 }
 
@@ -808,31 +790,16 @@ footer {
   .contact-box {
     padding:18px;
   }
-
-  .insta-bubbles {
-    width:210px;
-  }
-
-  .clock-card {
-    padding:23px 12px;
-  }
 }
-
-/* REDUCED MOTION ACCESSIBILITY */
 
 @media(prefers-reduced-motion:reduce) {
   *,
-  *:before,
-  *:after {
+  *::before,
+  *::after {
     animation-duration:.01ms!important;
     animation-iteration-count:1!important;
     scroll-behavior:auto!important;
     transition:none!important;
-  }
-
-  .reveal {
-    opacity:1;
-    transform:none;
   }
 }
 </style>
@@ -840,11 +807,7 @@ footer {
 
 <body>
 
-<div class="progress-bar" id="progressBar"></div>
-
 <div id="particles" aria-hidden="true">
-  <i class="spark"></i>
-  <i class="spark"></i>
   <i class="spark"></i>
   <i class="spark"></i>
   <i class="spark"></i>
@@ -856,6 +819,7 @@ footer {
 <!-- NAVIGATION -->
 
 <nav class="navbar">
+
   <a href="#home" class="logo">Yuwakshan</a>
 
   <button class="menu-btn" id="menuBtn"
@@ -867,16 +831,18 @@ footer {
     <li><a href="#social">Social</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
+
 </nav>
 
 <!-- HERO -->
 
 <header class="hero" id="home">
+
   <div class="hero-content">
 
     <div class="profile">
       <img src="Graphite Sketch Portrait by the Tree-1.png"
-        alt="Yuwakshan">
+        alt="Yuwakshan profile">
     </div>
 
     <span class="badge">✦ Welcome to my official website</span>
@@ -894,49 +860,33 @@ footer {
       <a class="btn" href="#contact">Contact Me ✉</a>
     </div>
 
+    <div class="clock-box glass">
+      <div class="clock-time" id="clockTime">00:00:00 AM</div>
+      <div class="clock-date" id="clockDate">LOADING DATE</div>
+      <div class="clock-date">SRI LANKA STANDARD TIME</div>
+    </div>
+
   </div>
+
 </header>
-
-<!-- SRI LANKA LIVE CLOCK -->
-
-<section class="clock-section reveal">
-  <div class="clock-card">
-
-    <div class="clock-label">🇱🇰 SRI LANKA LIVE TIME</div>
-
-    <div class="clock-time" id="liveTime">
-      12:00:00 AM
-    </div>
-
-    <div class="clock-date" id="liveDate">
-      MONDAY | JANUARY | 01 | 2026
-    </div>
-
-    <div class="clock-zone">
-      <span class="live-dot"></span>
-      LIVE • ASIA/COLOMBO • UTC +05:30
-    </div>
-
-  </div>
-</section>
 
 <!-- ABOUT -->
 
-<section class="section" id="about">
+<section class="section reveal" id="about">
 
-  <div class="section-title reveal">
+  <div class="section-title">
     <span>01 / INTRODUCTION</span>
     <h2>About Me</h2>
   </div>
 
   <div class="about">
 
-    <div class="about-img glass reveal">
+    <div class="about-img glass">
       <img src="Graphite Sketch Portrait by the Tree-1.png"
         alt="Yuwakshan profile photo" loading="lazy">
     </div>
 
-    <div class="reveal">
+    <div>
 
       <p class="about-text">
         Hi! I'm <b>Yuwakshan</b>, an Advanced Level Physical Science
@@ -967,135 +917,153 @@ footer {
         </div>
 
       </div>
+
     </div>
+
   </div>
 </section>
 
 <!-- SOCIAL MEDIA -->
 
-<section class="section" id="social">
+<section class="section reveal" id="social">
 
-  <div class="section-title reveal">
+  <div class="section-title">
     <span>02 / CONNECT</span>
     <h2>Social Media</h2>
   </div>
 
   <div class="social-grid">
 
-    <!-- INSTAGRAM MAIN CARD -->
+    <!-- INSTAGRAM -->
 
-    <div class="social glass instagram-card reveal" id="instagramCard">
+    <div class="social-card" data-popup>
 
-      <button class="instagram-main" id="instagramBtn"
-        aria-expanded="false">
-
-        <div class="social-icon">📸</div>
-        <div class="social-name">Instagram</div>
-        <small>Explore Accounts ↓</small>
-
+      <button class="social glass social-trigger" aria-expanded="false">
+        <span class="social-icon">📸</span>
+        <span class="social-name">Instagram</span>
+        <span class="social-status">3 Accounts • Tap to view</span>
       </button>
 
-      <div class="insta-bubbles" id="instaBubbles">
+      <div class="bubble-menu">
 
-        <a class="insta-bubble"
+        <a class="bubble-link"
           href="https://www.instagram.com/yuwakshan?lqvp=MTFhaTZoYTNidTc0MA=="
           target="_blank" rel="noopener noreferrer">
-
-          <span>📸</span>
-          <b>Instagram</b>
-          <small>@yuwakshan</small>
-
+          <span class="bubble-icon">📸</span>
+          Personal Instagram
         </a>
 
-        <a class="insta-bubble"
+        <a class="bubble-link"
           href="https://www.instagram.com/s.yuwakshan?lqvp=MXgyaHZmbzVtYjJpcA=="
           target="_blank" rel="noopener noreferrer">
-
-          <span>✨</span>
-          <b>Official</b>
-          <small>@s.yuwakshan</small>
-
+          <span class="bubble-icon">⭐</span>
+          Official Instagram
         </a>
 
-        <a class="insta-bubble"
+        <a class="bubble-link"
           href="https://www.instagram.com/unioncodex?fqnt=MWF6OTRkNnM4Zjlydw=="
           target="_blank" rel="noopener noreferrer">
-
-          <span>💻</span>
-          <b>Company</b>
-          <small>@unioncodex</small>
-
+          <span class="bubble-icon">💼</span>
+          Company Instagram
         </a>
+
+        <button class="bubble-close" type="button">Close ×</button>
 
       </div>
     </div>
 
     <!-- WHATSAPP -->
 
-    <a class="social glass reveal"
+    <a class="social glass"
       href="https://wa.me/94789890427"
       target="_blank" rel="noopener noreferrer">
 
-      <div class="social-icon">💬</div>
-      <div class="social-name">WhatsApp</div>
-      <small>Connect with me</small>
+      <span class="social-icon">💬</span>
+      <span class="social-name">WhatsApp</span>
 
     </a>
 
     <!-- TELEGRAM -->
 
-    <a class="social glass reveal"
+    <a class="social glass"
       href="https://t.me/Yuwakshan"
       target="_blank" rel="noopener noreferrer">
 
-      <div class="social-icon">✈️</div>
-      <div class="social-name">Telegram</div>
-      <small>Message me</small>
+      <span class="social-icon">✈️</span>
+      <span class="social-name">Telegram</span>
 
     </a>
 
+    <!-- FACEBOOK -->
+
+    <div class="social-card" data-popup>
+
+      <button class="social glass social-trigger" aria-expanded="false">
+        <span class="social-icon">👥</span>
+        <span class="social-name">Facebook</span>
+        <span class="social-status">Tap to view</span>
+      </button>
+
+      <div class="bubble-menu">
+
+        <div class="bubble-status">
+          <span class="bubble-icon">🔔</span>
+          <span>
+            <strong>Update in Future</strong><br>
+            Coming soon!
+          </span>
+        </div>
+
+        <button class="bubble-close" type="button">Close ×</button>
+
+      </div>
+    </div>
+
     <!-- X -->
 
-    <a class="social glass reveal"
+    <a class="social glass"
       href="https://x.com/Yuwakshan"
       target="_blank" rel="noopener noreferrer">
 
-      <div class="social-icon">𝕏</div>
-      <div class="social-name">X</div>
-      <small>Follow me</small>
+      <span class="social-icon">𝕏</span>
+      <span class="social-name">X</span>
 
     </a>
 
     <!-- TIKTOK -->
 
-    <a class="social glass reveal"
+    <a class="social glass"
       href="https://www.tiktok.com/@universe0318?_r=1&_t=ZS-9CdM5ZojdrA"
       target="_blank" rel="noopener noreferrer">
 
-      <div class="social-icon">🎵</div>
-      <div class="social-name">TikTok</div>
-      <small>Watch videos</small>
+      <span class="social-icon">🎵</span>
+      <span class="social-name">TikTok</span>
 
     </a>
 
-    <!-- FACEBOOK FUTURE -->
+    <!-- YOUTUBE -->
 
-    <div class="social glass future-card reveal">
+    <div class="social-card" data-popup>
 
-      <div class="social-icon">👥</div>
-      <div class="social-name">Facebook</div>
-      <small>Update in Future</small>
+      <button class="social glass social-trigger" aria-expanded="false">
+        <span class="social-icon">▶️</span>
+        <span class="social-name">YouTube</span>
+        <span class="social-status">Tap to view</span>
+      </button>
 
-    </div>
+      <div class="bubble-menu">
 
-    <!-- YOUTUBE FUTURE -->
+        <div class="bubble-status">
+          <span class="bubble-icon">🔔</span>
+          <span>
+            <strong>Update in Future</strong><br>
+            Coming soon!
+          </span>
+        </div>
 
-    <div class="social glass future-card reveal">
+        <button class="bubble-close" type="button">Close ×</button>
 
-      <div class="social-icon">▶️</div>
-      <div class="social-name">YouTube</div>
-      <small>Update in Future</small>
-
+      </div>
     </div>
 
   </div>
@@ -1103,76 +1071,145 @@ footer {
 
 <!-- CONTACT -->
 
-<section class="section" id="contact">
+<section class="section reveal" id="contact">
 
-  <div class="section-title reveal">
+  <div class="section-title">
     <span>03 / SAY HELLO</span>
     <h2>Contact Me</h2>
+    <p style="color:#a7abc0;margin-top:10px">
+      Choose your preferred way to contact me.
+    </p>
   </div>
 
   <div class="contact-grid">
 
-    <div class="contact-box glass reveal">
+    <!-- EMAIL OPTIONS -->
 
-      <h3>✉ Send Me an Email</h3>
+    <div class="contact-box glass">
 
-      <form id="emailForm" class="form">
+      <h3>✉ Email Contact</h3>
 
-        <input id="visitorName"
-          type="text"
-          placeholder="Your Name"
-          maxlength="60"
-          required>
-
-        <input id="visitorEmail"
-          type="email"
-          placeholder="Your Email"
-          maxlength="150"
-          required>
-
-        <textarea id="visitorMessage"
-          placeholder="Write your message…"
-          maxlength="1000"
-          required></textarea>
-
-        <button class="btn primary" type="submit">
-          ✉ Prepare Email
-        </button>
-
-      </form>
-
-      <p class="email-note">
-        Your email app opens with the message ready.
-        You must press Send in your email app.
+      <p class="contact-description">
+        Select an email option below.
       </p>
 
+      <div class="contact-options">
+
+        <!-- PERSONAL EMAIL -->
+
+        <div class="contact-option" data-popup>
+
+          <button class="contact-trigger" aria-expanded="false">
+
+            <span class="bubble-icon">👤</span>
+
+            <span>
+              <strong>Personal Email</strong>
+              <small>Send an email to my personal address</small>
+            </span>
+
+          </button>
+
+          <div class="bubble-menu">
+
+            <a class="bubble-link"
+              href="mailto:s.yuwakshans@gmail.com">
+
+              <span class="bubble-icon">✉</span>
+
+              <span>
+                <strong>Personal Email</strong><br>
+                s.yuwakshans@gmail.com
+              </span>
+
+            </a>
+
+            <button class="bubble-close" type="button">
+              Close ×
+            </button>
+
+          </div>
+        </div>
+
+        <!-- COMPANY EMAIL -->
+
+        <div class="contact-option" data-popup>
+
+          <button class="contact-trigger" aria-expanded="false">
+
+            <span class="bubble-icon">💼</span>
+
+            <span>
+              <strong>Company Email</strong>
+              <small>Official company contact</small>
+            </span>
+
+          </button>
+
+          <div class="bubble-menu">
+
+            <div class="bubble-status">
+
+              <span class="bubble-icon">🔔</span>
+
+              <span>
+                <strong>Update in Future</strong><br>
+                Company email coming soon!
+              </span>
+
+            </div>
+
+            <button class="bubble-close" type="button">
+              Close ×
+            </button>
+
+          </div>
+        </div>
+
+      </div>
     </div>
 
-    <div class="contact-box glass reveal">
+    <!-- OTHER CONTACT OPTIONS -->
 
-      <h3>Connect With Me</h3>
+    <div class="contact-box glass">
 
-      <div class="buttons" style="justify-content:flex-start">
+      <h3>🌐 Other Ways to Connect</h3>
 
-        <a class="btn"
+      <p class="contact-description">
+        You can also reach me through these platforms.
+      </p>
+
+      <div class="contact-options">
+
+        <a class="other-contact"
           href="https://wa.me/94789890427"
           target="_blank" rel="noopener noreferrer">
-          💬 WhatsApp
+
+          <span class="bubble-icon">💬</span>
+
+          <span>
+            <strong>WhatsApp</strong>
+            <small>Chat with me on WhatsApp</small>
+          </span>
+
         </a>
 
-        <a class="btn" href="mailto:yuwakshans@gmail.com">
-          ✉ Email
-        </a>
-
-        <a class="btn"
+        <a class="other-contact"
           href="https://t.me/Yuwakshan"
           target="_blank" rel="noopener noreferrer">
-          ✈ Telegram
+
+          <span class="bubble-icon">✈️</span>
+
+          <span>
+            <strong>Telegram</strong>
+            <small>Connect through Telegram</small>
+          </span>
+
         </a>
 
       </div>
-
     </div>
+
   </div>
 </section>
 
@@ -1188,16 +1225,13 @@ footer {
 
   <p style="margin-top:6px">Official Website</p>
 
-  <p style="margin-top:10px;font-size:11px">
-    Designed with creativity ✦
-  </p>
-
 </footer>
 
 <button class="scroll-top" id="scrollTop"
   aria-label="Scroll to top">↑</button>
 
 <script>
+
 const $ = id => document.getElementById(id);
 
 /* MOBILE MENU */
@@ -1206,9 +1240,8 @@ $("menuBtn").addEventListener("click", () => {
 
   const open = $("navLinks").classList.toggle("open");
 
-  $("menuBtn").setAttribute("aria-expanded",String(open));
+  $("menuBtn").setAttribute("aria-expanded", String(open));
 
-  $("menuBtn").textContent = open ? "✕" : "☰";
 });
 
 document.querySelectorAll(".nav-links a").forEach(link => {
@@ -1217,9 +1250,7 @@ document.querySelectorAll(".nav-links a").forEach(link => {
 
     $("navLinks").classList.remove("open");
 
-    $("menuBtn").setAttribute("aria-expanded","false");
-
-    $("menuBtn").textContent = "☰";
+    $("menuBtn").setAttribute("aria-expanded", "false");
 
   });
 
@@ -1231,8 +1262,7 @@ const phrases = [
   "Welcome to Yuwakshan.",
   "Physical Science Student.",
   "A/L 2028 Batch.",
-  "Explore • Connect • Discover",
-  "Sharing my world with you."
+  "Explore • Connect • Discover"
 ];
 
 let phraseIndex = 0;
@@ -1243,144 +1273,142 @@ setInterval(() => {
 
   $("typing").textContent = phrases[phraseIndex];
 
-},2600);
+}, 2600);
 
-/* SRI LANKA LIVE CLOCK AND DATE */
+/* WATER BUBBLE POPUPS */
+
+const popupCards = document.querySelectorAll("[data-popup]");
+
+function closeAllPopups(except = null) {
+
+  popupCards.forEach(card => {
+
+    if (card === except) return;
+
+    card.classList.remove("is-open");
+
+    const trigger = card.querySelector(
+      ".social-trigger, .contact-trigger"
+    );
+
+    if (trigger) {
+      trigger.setAttribute("aria-expanded", "false");
+    }
+
+  });
+
+}
+
+popupCards.forEach(card => {
+
+  const trigger = card.querySelector(
+    ".social-trigger, .contact-trigger"
+  );
+
+  const closeButton = card.querySelector(".bubble-close");
+
+  trigger.addEventListener("click", () => {
+
+    const willOpen = !card.classList.contains("is-open");
+
+    closeAllPopups(card);
+
+    card.classList.toggle("is-open", willOpen);
+
+    trigger.setAttribute("aria-expanded", String(willOpen));
+
+  });
+
+  closeButton.addEventListener("click", () => {
+
+    card.classList.remove("is-open");
+
+    trigger.setAttribute("aria-expanded", "false");
+
+  });
+
+});
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.addEventListener("click", event => {
+
+  if (!event.target.closest("[data-popup]")) {
+    closeAllPopups();
+  }
+
+});
+
+/* ESCAPE TO CLOSE */
+
+document.addEventListener("keydown", event => {
+
+  if (event.key === "Escape") {
+    closeAllPopups();
+  }
+
+});
+
+/* SRI LANKA LIVE CLOCK */
 
 function updateSriLankaClock() {
 
   const now = new Date();
 
-  const timeParts = new Intl.DateTimeFormat("en-US",{
+  const time = new Intl.DateTimeFormat("en-US", {
+
     timeZone:"Asia/Colombo",
     hour:"2-digit",
     minute:"2-digit",
     second:"2-digit",
     hour12:true
+
   }).format(now);
 
-  const dateParts = new Intl.DateTimeFormat("en-US",{
+  const parts = new Intl.DateTimeFormat("en-US", {
+
     timeZone:"Asia/Colombo",
     weekday:"long",
     month:"long",
     day:"2-digit",
     year:"numeric"
+
   }).formatToParts(now);
 
   const getPart = type =>
-    dateParts.find(part => part.type === type)?.value || "";
+    parts.find(part => part.type === type)?.value || "";
 
-  const weekday = getPart("weekday").toUpperCase();
-  const month = getPart("month").toUpperCase();
-  const day = getPart("day");
-  const year = getPart("year");
+  const date =
+    `${getPart("weekday").toUpperCase()} | ` +
+    `${getPart("month").toUpperCase()} | ` +
+    `${getPart("day")} | ${getPart("year")}`;
 
-  $("liveTime").textContent = timeParts;
+  $("clockTime").textContent = time;
 
-  $("liveDate").textContent =
-    `${weekday} | ${month} | ${day} | ${year}`;
+  $("clockDate").textContent = date;
 
-  $("year").textContent = year;
 }
 
 updateSriLankaClock();
 
-setInterval(updateSriLankaClock,1000);
+setInterval(updateSriLankaClock, 1000);
 
-/* INSTAGRAM WATER BUBBLE MENU */
+/* CURRENT YEAR */
 
-const instaBtn = $("instagramBtn");
-const instaBubbles = $("instaBubbles");
-const instaCard = $("instagramCard");
-
-instaBtn.addEventListener("click",() => {
-
-  const isOpen = instaBubbles.classList.toggle("open");
-
-  instaCard.classList.toggle("open",isOpen);
-
-  instaBtn.setAttribute("aria-expanded",String(isOpen));
-
-});
-
-document.addEventListener("click",event => {
-
-  if (!event.target.closest("#instagramCard")) {
-
-    instaBubbles.classList.remove("open");
-
-    instaCard.classList.remove("open");
-
-    instaBtn.setAttribute("aria-expanded","false");
-
-  }
-
-});
-
-/* CLOSE INSTAGRAM MENU WITH ESCAPE */
-
-document.addEventListener("keydown",event => {
-
-  if (event.key === "Escape") {
-
-    instaBubbles.classList.remove("open");
-
-    instaCard.classList.remove("open");
-
-    instaBtn.setAttribute("aria-expanded","false");
-
-  }
-
-});
-
-/* SCROLL REVEAL ANIMATION */
-
-const revealObserver = new IntersectionObserver((entries) => {
-
-  entries.forEach(entry => {
-
-    if (entry.isIntersecting) {
-
-      entry.target.classList.add("visible");
-
-      revealObserver.unobserve(entry.target);
-
-    }
-
-  });
-
-},{
-  threshold:0.12
-});
-
-document.querySelectorAll(".reveal").forEach(element => {
-
-  revealObserver.observe(element);
-
-});
-
-/* SCROLL PROGRESS + TOP BUTTON */
-
-window.addEventListener("scroll",() => {
-
-  const scrollTop = window.scrollY;
-
-  const documentHeight =
-    document.documentElement.scrollHeight - window.innerHeight;
-
-  const progress = documentHeight > 0
-    ? (scrollTop / documentHeight) * 100
-    : 0;
-
-  $("progressBar").style.width = progress + "%";
-
-  $("scrollTop").classList.toggle("show",scrollTop > 450);
-
-});
+$("year").textContent = new Date().getFullYear();
 
 /* SCROLL TO TOP */
 
-$("scrollTop").addEventListener("click",() => {
+window.addEventListener("scroll", () => {
+
+  $("scrollTop").classList.toggle(
+    "show",
+    window.scrollY > 450
+  );
+
+});
+
+$("scrollTop").addEventListener("click", () => {
 
   window.scrollTo({
     top:0,
@@ -1389,73 +1417,84 @@ $("scrollTop").addEventListener("click",() => {
 
 });
 
+/* SCROLL REVEAL */
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+  const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+
+        entry.target.classList.add("visible");
+
+        observer.unobserve(entry.target);
+
+      }
+
+    });
+
+  }, {
+    threshold:0.12
+  });
+
+  revealElements.forEach(element => {
+    observer.observe(element);
+  });
+
+} else {
+
+  revealElements.forEach(element => {
+    element.classList.add("visible");
+  });
+
+}
+
 /* ACTIVE NAVIGATION */
 
-const pageSections = document.querySelectorAll(
-  "header[id],section[id]"
+const sections = document.querySelectorAll(
+  "header[id], section[id]"
 );
 
 const navLinks = document.querySelectorAll(".nav-links a");
 
-const activeObserver = new IntersectionObserver(entries => {
+if ("IntersectionObserver" in window) {
 
-  entries.forEach(entry => {
+  const sectionObserver = new IntersectionObserver(entries => {
 
-    if (entry.isIntersecting) {
+    entries.forEach(entry => {
 
-      navLinks.forEach(link => {
+      if (entry.isIntersecting) {
 
-        link.classList.toggle(
-          "active",
-          link.getAttribute("href") === "#" + entry.target.id
-        );
+        navLinks.forEach(link => {
 
-      });
+          link.classList.toggle(
+            "active",
+            link.getAttribute("href") === "#" + entry.target.id
+          );
 
-    }
+        });
 
+      }
+
+    });
+
+  }, {
+    rootMargin:"-35% 0px -55% 0px"
   });
 
-},{
-  rootMargin:"-35% 0px -55% 0px"
-});
+  sections.forEach(section => {
+    sectionObserver.observe(section);
+  });
 
-pageSections.forEach(section => {
-
-  activeObserver.observe(section);
-
-});
-
-/* EMAIL FORM */
-
-$("emailForm").addEventListener("submit",event => {
-
-  event.preventDefault();
-
-  const name = $("visitorName").value.trim();
-
-  const email = $("visitorEmail").value.trim();
-
-  const message = $("visitorMessage").value.trim();
-
-  const subject = "Website message from " + name;
-
-  const body =
-    "Name: " + name +
-    "\nEmail: " + email +
-    "\n\nMessage:\n" + message;
-
-  const mailto =
-    "mailto:yuwakshans@gmail.com?subject=" +
-    encodeURIComponent(subject) +
-    "&body=" +
-    encodeURIComponent(body);
-
-  window.location.href = mailto;
-
-});
+}
 
 </script>
 
 </body>
 </html>
+
+
