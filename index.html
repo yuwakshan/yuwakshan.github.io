@@ -1,12 +1,13 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Yuwakshan</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuwakshan | Official Website</title>
 <meta name="description" content="Yuwakshan — Physical Science student from Sri Lanka.">
-<meta name="keywords" content="Yuwakshan,Yuwakshan Sivakumar,Yuwakshan Sri Lanka,Physical Science,A/L 2028">
+<meta name="keywords" content="Yuwakshan, Sri Lanka, Physical Science, A/L 2028">
 <meta name="author" content="Yuwakshan Sivakumar">
 <meta name="robots" content="index,follow">
 <meta name="google-site-verification" content="O3h0UmiOyKvFsGiKP3uJWnzc-irtKVEqD9LneReM8RU">
@@ -16,270 +17,1444 @@
 <meta property="og:url" content="https://yuwakshan.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://yuwakshan.github.io/Graphite%20Sketch%20Portrait%20by%20the%20Tree-1.png">
-<link rel="icon" href="Graphite Sketch Portrait by the Tree-1.png" type="image/png">
+<link rel="icon" href="Graphite Sketch Portrait by the Tree-1.png">
 <meta name="theme-color" content="#080a18">
 
 <style>
 :root {
-  --bg:#080a18; --panel:rgba(255,255,255,.065);
-  --line:rgba(255,255,255,.13); --cyan:#00f0ff;
-  --purple:#8655ff; --pink:#ff42c6; --muted:#a7abc0;
+  --bg:#080a18;
+  --panel:rgba(255,255,255,.065);
+  --line:rgba(255,255,255,.13);
+  --cyan:#00f0ff;
+  --purple:#8655ff;
+  --pink:#ff42c6;
+  --muted:#a7abc0;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{font-family:Arial,Helvetica,sans-serif;background:var(--bg);color:#fff;line-height:1.6;overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;z-index:-3;background:radial-gradient(ellipse at 10% 10%,#00d9ff20,transparent 35%),radial-gradient(ellipse at 90% 25%,#8b35ff25,transparent 35%),radial-gradient(ellipse at 50% 100%,#ff00b518,transparent 40%)}
-a{color:inherit;text-decoration:none}
-button,input,textarea,select{font:inherit}
-button,a{ -webkit-tap-highlight-color:transparent }
-button{cursor:pointer}
-img,video{max-width:100%}
-button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--cyan);outline-offset:3px}
-#particles{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
-.spark{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;opacity:.5;animation:rise 14s linear infinite}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:#fff;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+body:before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-3;
+  background:
+    radial-gradient(ellipse at 10% 10%,#00d9ff20,transparent 35%),
+    radial-gradient(ellipse at 90% 25%,#8b35ff25,transparent 35%),
+    radial-gradient(ellipse at 50% 100%,#ff00b518,transparent 40%);
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+button,input,textarea {
+  font:inherit;
+}
+
+button {
+  cursor:pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline:2px solid var(--cyan);
+  outline-offset:3px;
+}
+
+/* SCROLL PROGRESS */
+
+.progress-bar {
+  position:fixed;
+  top:0;
+  left:0;
+  width:0%;
+  height:3px;
+  background:linear-gradient(90deg,var(--cyan),var(--purple),var(--pink));
+  z-index:2000;
+  box-shadow:0 0 12px var(--cyan);
+}
+
+/* BACKGROUND PARTICLES */
+
+#particles {
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  z-index:-1;
+}
+
+.spark {
+  position:absolute;
+  width:3px;
+  height:3px;
+  border-radius:50%;
+  background:#fff;
+  opacity:.5;
+  animation:rise 14s linear infinite;
+}
+
 .spark:nth-child(1){left:10%;animation-duration:11s}
 .spark:nth-child(2){left:25%;animation-duration:16s}
 .spark:nth-child(3){left:40%;animation-duration:13s}
 .spark:nth-child(4){left:58%;animation-duration:18s}
 .spark:nth-child(5){left:75%;animation-duration:12s}
 .spark:nth-child(6){left:90%;animation-duration:20s}
-@keyframes rise{from{top:110%;opacity:0}20%{opacity:.7}80%{opacity:.7}to{top:-5%;opacity:0}}
-.navbar{position:fixed;z-index:1000;top:14px;left:50%;transform:translateX(-50%);width:min(1200px,calc(100% - 26px));display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 18px;background:#101326dc;border:1px solid var(--line);border-radius:20px;backdrop-filter:blur(22px);box-shadow:0 15px 45px #0005}
-.logo{font-size:21px;font-weight:900;letter-spacing:1.5px;white-space:nowrap;background:linear-gradient(90deg,var(--cyan),#a38aff,var(--pink));background-clip:text;-webkit-background-clip:text;color:transparent}
-.nav-links{list-style:none;display:flex;align-items:center;gap:4px}
-.nav-links a{display:block;padding:9px 11px;color:#c2c4d4;border-radius:11px;font-size:14px;transition:.25s}
-.nav-links a:hover{background:#ffffff13;color:#fff}
-.menu-btn{display:none;border:1px solid var(--line);border-radius:10px;padding:7px 12px;background:#ffffff0e;color:white;font-size:22px}
-.hero{min-height:100vh;display:grid;place-items:center;text-align:center;padding:145px 20px 75px}
-.hero-content{max-width:850px}
-.profile{width:166px;height:166px;margin:0 auto 25px;padding:5px;border-radius:50%;background:conic-gradient(var(--cyan),var(--purple),var(--pink),var(--cyan));box-shadow:0 0 35px #00eaff30;animation:float 5s ease-in-out infinite}
-.profile img{width:100%;height:100%;object-fit:cover;border:5px solid #0b0d20;border-radius:50%}
-@keyframes float{50%{transform:translateY(-9px)}}
-.badge{display:inline-block;padding:7px 15px;margin-bottom:13px;border:1px solid var(--line);border-radius:30px;background:#ffffff09;color:#c8ccdc;font-size:13px}
-.hero h1{font-size:clamp(48px,10vw,100px);line-height:1.12;letter-spacing:-3px;font-weight:900;background:linear-gradient(100deg,#fff,var(--cyan),#b49aff,#fff);background-size:250%;background-clip:text;-webkit-background-clip:text;color:transparent;animation:shine 6s linear infinite}
-@keyframes shine{to{background-position:250%}}
-.hero h2{font-size:clamp(18px,3.8vw,30px);margin-top:18px}
-.hero h2 span{color:var(--cyan)}
-.typing{min-height:30px;color:var(--muted);margin-top:12px}
-.buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:25px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border-radius:13px;border:1px solid var(--line);background:#ffffff0c;color:#fff;transition:transform .25s,box-shadow .25s}
-.btn:hover{transform:translateY(-3px);box-shadow:0 10px 25px #0005}
-.primary{background:linear-gradient(135deg,#00aeea,#7047ed);border-color:transparent}
-.section{width:min(1120px,calc(100% - 32px));margin:auto;padding:80px 0}
-.section-title{text-align:center;margin-bottom:36px}
-.section-title>span{font-size:12px;letter-spacing:4px;color:var(--cyan)}
-.section-title h2{font-size:clamp(31px,5vw,49px);line-height:1.2;margin-top:6px}
-.glass{background:var(--panel);border:1px solid var(--line);border-radius:23px;backdrop-filter:blur(17px);box-shadow:0 18px 55px #0002}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
-.about-img{overflow:hidden}
-.about-img img{display:block;width:100%;max-height:480px;object-fit:cover;transition:transform .5s}
-.about-img:hover img{transform:scale(1.035)}
-.about-text{color:#c0c2d0;font-size:16px;line-height:1.9}
-.info-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
-.info{padding:17px}
-.info b{display:block;color:var(--cyan);margin-bottom:3px}
-.social-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.social{padding:23px 10px;text-align:center;transition:.25s}
-.social:hover{transform:translateY(-5px);border-color:#00eaff66}
-.social-icon{font-size:29px;margin-bottom:7px}
-.social-name{font-weight:bold}
-.react{padding:6px 10px;border:1px solid var(--line);border-radius:20px;background:#ffffff09;color:white}
-.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.contact-box{padding:25px;min-width:0}
-.contact-box h3{margin-bottom:15px}
-.form{display:grid;gap:12px}
-.form input,.form textarea,.form select{width:100%;min-width:0;padding:13px;border:1px solid var(--line);border-radius:12px;background:#0d1023;color:#fff}
-.form input::placeholder,.form textarea::placeholder{color:#81859c}
-.form textarea{min-height:120px;resize:vertical}
-.email-note{margin-top:12px;font-size:12px;color:#9296ad}
-.small-btn{padding:7px 10px;border:1px solid var(--line);border-radius:9px;background:#ffffff0b;color:white}
-.delete-btn{background:#b91c45}
-.hidden{display:none!important}
-footer{text-align:center;padding:38px 20px;color:#8589a1;border-top:1px solid #ffffff12}
-.footer-name{color:var(--cyan);font-weight:bold}
-.scroll-top{position:fixed;right:18px;bottom:18px;z-index:900;width:44px;height:44px;border:0;border-radius:50%;color:#fff;background:linear-gradient(135deg,#00bfe9,#7545e8);display:none}
-.scroll-top.show{display:block}
-@media(max-width:850px){
- .menu-btn{display:block}
- .nav-links{display:none;position:absolute;top:65px;left:0;right:0;padding:12px;background:#101326f5;border:1px solid var(--line);border-radius:16px;flex-direction:column;align-items:stretch}
- .nav-links.open{display:flex}
- .nav-links a{padding:11px}
- .about,.contact-grid{grid-template-columns:1fr}
- .social-grid{grid-template-columns:repeat(2,1fr)}
+.spark:nth-child(7){left:17%;animation-duration:19s}
+.spark:nth-child(8){left:83%;animation-duration:15s}
+
+@keyframes rise {
+  from {top:110%;opacity:0}
+  20% {opacity:.7}
+  80% {opacity:.7}
+  to {top:-5%;opacity:0}
 }
-@media(max-width:560px){
- .navbar{padding:10px 13px}
- .logo{font-size:18px;letter-spacing:1px}
- .hero h1{letter-spacing:-2px}
- .profile{width:140px;height:140px}
- .section{padding:62px 0}
- .info-grid{grid-template-columns:1fr 1fr}
- .contact-box{padding:18px}
+
+/* NAVIGATION */
+
+.navbar {
+  position:fixed;
+  z-index:1000;
+  top:14px;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(1200px,calc(100% - 26px));
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  padding:12px 18px;
+  background:#101326dc;
+  border:1px solid var(--line);
+  border-radius:20px;
+  backdrop-filter:blur(22px);
+  box-shadow:0 15px 45px #0005;
 }
-@media(prefers-reduced-motion:reduce){
- *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}
+
+.logo {
+  font-size:21px;
+  font-weight:900;
+  letter-spacing:1.5px;
+  white-space:nowrap;
+  background:linear-gradient(90deg,var(--cyan),#a38aff,var(--pink));
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.nav-links {
+  list-style:none;
+  display:flex;
+  align-items:center;
+  gap:4px;
+}
+
+.nav-links a {
+  display:block;
+  padding:9px 11px;
+  color:#c2c4d4;
+  border-radius:11px;
+  font-size:14px;
+  transition:.25s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background:#ffffff13;
+  color:var(--cyan);
+}
+
+.menu-btn {
+  display:none;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:7px 12px;
+  background:#ffffff0e;
+  color:white;
+  font-size:22px;
+}
+
+/* HERO */
+
+.hero {
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:145px 20px 75px;
+}
+
+.hero-content {
+  max-width:850px;
+  width:100%;
+}
+
+.profile {
+  width:166px;
+  height:166px;
+  margin:0 auto 25px;
+  padding:5px;
+  border-radius:50%;
+  background:conic-gradient(var(--cyan),var(--purple),var(--pink),var(--cyan));
+  box-shadow:0 0 35px #00eaff30;
+  animation:float 5s ease-in-out infinite,glow 4s ease-in-out infinite;
+}
+
+.profile img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border:5px solid #0b0d20;
+  border-radius:50%;
+}
+
+@keyframes float {
+  50% {transform:translateY(-9px)}
+}
+
+@keyframes glow {
+  50% {box-shadow:0 0 55px #00eaff55}
+}
+
+.badge {
+  display:inline-block;
+  padding:7px 15px;
+  margin-bottom:13px;
+  border:1px solid var(--line);
+  border-radius:30px;
+  background:#ffffff09;
+  color:#c8ccdc;
+  font-size:13px;
+}
+
+.hero h1 {
+  font-size:clamp(48px,10vw,100px);
+  line-height:1.12;
+  letter-spacing:-3px;
+  font-weight:900;
+  background:linear-gradient(100deg,#fff,var(--cyan),#b49aff,#fff);
+  background-size:250%;
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  animation:shine 6s linear infinite;
+}
+
+@keyframes shine {
+  to {background-position:250%}
+}
+
+.hero h2 {
+  font-size:clamp(18px,3.8vw,30px);
+  margin-top:18px;
+}
+
+.hero h2 span {
+  color:var(--cyan);
+}
+
+.typing {
+  min-height:30px;
+  color:var(--muted);
+  margin-top:12px;
+}
+
+/* BUTTONS */
+
+.buttons {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin-top:25px;
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:11px 18px;
+  border-radius:13px;
+  border:1px solid var(--line);
+  background:#ffffff0c;
+  color:#fff;
+  transition:transform .25s,box-shadow .25s;
+}
+
+.btn:hover {
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px #0005;
+  border-color:var(--cyan);
+}
+
+.primary {
+  background:linear-gradient(135deg,#00aeea,#7047ed);
+  border-color:transparent;
+}
+
+/* LIVE CLOCK */
+
+.clock-section {
+  width:min(650px,calc(100% - 32px));
+  margin:-15px auto 35px;
+}
+
+.clock-card {
+  position:relative;
+  overflow:hidden;
+  padding:28px 20px;
+  text-align:center;
+  border:1px solid #00eaff35;
+  border-radius:25px;
+  background:linear-gradient(135deg,#101a31dd,#17102cdd);
+  backdrop-filter:blur(20px);
+  box-shadow:0 15px 55px #00d9ff12;
+}
+
+.clock-card:before {
+  content:"";
+  position:absolute;
+  top:-100px;
+  left:-80px;
+  width:200px;
+  height:200px;
+  background:#00eaff18;
+  filter:blur(55px);
+  border-radius:50%;
+}
+
+.clock-label {
+  color:var(--cyan);
+  font-size:12px;
+  letter-spacing:4px;
+  font-weight:bold;
+}
+
+.clock-time {
+  position:relative;
+  margin:12px 0 5px;
+  font-size:clamp(35px,8vw,60px);
+  font-weight:900;
+  letter-spacing:2px;
+  font-variant-numeric:tabular-nums;
+  background:linear-gradient(90deg,#fff,var(--cyan),#b49aff);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.clock-date {
+  color:#d2d5e5;
+  font-size:clamp(12px,2.8vw,15px);
+  letter-spacing:2px;
+  font-weight:bold;
+}
+
+.clock-zone {
+  margin-top:12px;
+  color:var(--muted);
+  font-size:12px;
+}
+
+.live-dot {
+  display:inline-block;
+  width:7px;
+  height:7px;
+  margin-right:7px;
+  border-radius:50%;
+  background:#20e99a;
+  box-shadow:0 0 10px #20e99a;
+  animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  50% {opacity:.35;transform:scale(.75)}
+}
+
+/* GENERAL SECTIONS */
+
+.section {
+  width:min(1120px,calc(100% - 32px));
+  margin:auto;
+  padding:80px 0;
+}
+
+.section-title {
+  text-align:center;
+  margin-bottom:36px;
+}
+
+.section-title>span {
+  font-size:12px;
+  letter-spacing:4px;
+  color:var(--cyan);
+}
+
+.section-title h2 {
+  font-size:clamp(31px,5vw,49px);
+  line-height:1.2;
+  margin-top:6px;
+}
+
+.glass {
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:23px;
+  backdrop-filter:blur(17px);
+  box-shadow:0 18px 55px #0002;
+}
+
+/* ABOUT */
+
+.about {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:38px;
+  align-items:center;
+}
+
+.about-img {
+  overflow:hidden;
+}
+
+.about-img img {
+  display:block;
+  width:100%;
+  max-height:480px;
+  object-fit:cover;
+  transition:transform .6s;
+}
+
+.about-img:hover img {
+  transform:scale(1.05);
+}
+
+.about-text {
+  color:#c0c2d0;
+  font-size:16px;
+  line-height:1.9;
+}
+
+.info-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:20px;
+}
+
+.info {
+  padding:17px;
+  transition:.3s;
+}
+
+.info:hover {
+  transform:translateY(-5px);
+  border-color:#00eaff66;
+}
+
+.info b {
+  display:block;
+  color:var(--cyan);
+  margin-bottom:3px;
+}
+
+/* SOCIAL MEDIA */
+
+.social-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:14px;
+}
+
+.social {
+  position:relative;
+  padding:23px 10px;
+  text-align:center;
+  transition:.3s;
+}
+
+.social:hover {
+  transform:translateY(-7px);
+  border-color:#00eaff66;
+  box-shadow:0 15px 35px #00eaff12;
+}
+
+.social-icon {
+  font-size:29px;
+  margin-bottom:7px;
+}
+
+.social-name {
+  font-weight:bold;
+}
+
+.social small {
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+  margin-top:5px;
+}
+
+/* INSTAGRAM WATER BUBBLE MENU */
+
+.instagram-card {
+  position:relative;
+  z-index:2;
+  padding:0;
+  overflow:visible;
+}
+
+.instagram-card.open {
+  z-index:30;
+}
+
+.instagram-main {
+  width:100%;
+  min-height:125px;
+  padding:23px 10px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  border:0;
+  background:transparent;
+  color:white;
+  border-radius:23px;
+}
+
+.instagram-main small {
+  color:var(--muted);
+  font-size:11px;
+  margin-top:5px;
+}
+
+.insta-bubbles {
+  position:absolute;
+  top:calc(100% + 12px);
+  left:50%;
+  transform:translateX(-50%);
+  width:245px;
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+  z-index:50;
+  pointer-events:none;
+  visibility:hidden;
+}
+
+.insta-bubble {
+  display:flex;
+  align-items:center;
+  gap:10px;
+  padding:12px;
+  border:1px solid #00eaff55;
+  border-radius:35px;
+  background:rgba(13,18,42,.97);
+  backdrop-filter:blur(15px);
+  box-shadow:0 8px 25px #00d9ff20;
+  opacity:0;
+  transform:translateY(-18px) scale(.65);
+  transition:opacity .4s ease,transform .5s cubic-bezier(.2,.8,.2,1);
+}
+
+.insta-bubble span {
+  font-size:22px;
+}
+
+.insta-bubble b {
+  font-size:12px;
+  white-space:nowrap;
+}
+
+.insta-bubble small {
+  color:var(--muted);
+  font-size:10px;
+  margin-left:auto;
+}
+
+.insta-bubbles.open {
+  visibility:visible;
+  pointer-events:auto;
+}
+
+.insta-bubbles.open .insta-bubble {
+  opacity:1;
+  transform:translateY(0) scale(1);
+}
+
+.insta-bubbles.open .insta-bubble:nth-child(1) {
+  transition-delay:.05s;
+}
+
+.insta-bubbles.open .insta-bubble:nth-child(2) {
+  transition-delay:.15s;
+}
+
+.insta-bubbles.open .insta-bubble:nth-child(3) {
+  transition-delay:.25s;
+}
+
+.insta-bubble:hover {
+  border-color:var(--cyan);
+  box-shadow:0 0 20px #00eaff35;
+  transform:scale(1.04);
+}
+
+/* FUTURE CARDS */
+
+.future-card {
+  opacity:.65;
+  cursor:default;
+}
+
+.future-card:hover {
+  transform:translateY(-3px);
+  border-color:var(--line);
+  box-shadow:0 18px 55px #0002;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.contact-box {
+  padding:25px;
+  min-width:0;
+}
+
+.contact-box h3 {
+  margin-bottom:15px;
+}
+
+.form {
+  display:grid;
+  gap:12px;
+}
+
+.form input,
+.form textarea {
+  width:100%;
+  min-width:0;
+  padding:13px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:#0d1023;
+  color:#fff;
+}
+
+.form input::placeholder,
+.form textarea::placeholder {
+  color:#81859c;
+}
+
+.form textarea {
+  min-height:120px;
+  resize:vertical;
+}
+
+.email-note {
+  margin-top:12px;
+  font-size:12px;
+  color:#9296ad;
+}
+
+/* FOOTER */
+
+footer {
+  text-align:center;
+  padding:38px 20px;
+  color:#8589a1;
+  border-top:1px solid #ffffff12;
+}
+
+.footer-name {
+  color:var(--cyan);
+  font-weight:bold;
+}
+
+/* SCROLL TO TOP */
+
+.scroll-top {
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:900;
+  width:44px;
+  height:44px;
+  border:0;
+  border-radius:50%;
+  color:#fff;
+  background:linear-gradient(135deg,#00bfe9,#7545e8);
+  display:grid;
+  place-items:center;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(15px);
+  transition:.3s;
+  box-shadow:0 5px 20px #00d9ff35;
+}
+
+.scroll-top.show {
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+  opacity:0;
+  transform:translateY(35px);
+  transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.visible {
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .menu-btn {
+    display:block;
+  }
+
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:65px;
+    left:0;
+    right:0;
+    padding:12px;
+    background:#101326f5;
+    border:1px solid var(--line);
+    border-radius:16px;
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .nav-links.open {
+    display:flex;
+  }
+
+  .nav-links a {
+    padding:11px;
+  }
+
+  .about,
+  .contact-grid {
+    grid-template-columns:1fr;
+  }
+
+  .social-grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:560px) {
+  .navbar {
+    padding:10px 13px;
+  }
+
+  .logo {
+    font-size:18px;
+    letter-spacing:1px;
+  }
+
+  .hero h1 {
+    letter-spacing:-2px;
+  }
+
+  .profile {
+    width:140px;
+    height:140px;
+  }
+
+  .section {
+    padding:62px 0;
+  }
+
+  .info-grid {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .contact-box {
+    padding:18px;
+  }
+
+  .insta-bubbles {
+    width:210px;
+  }
+
+  .clock-card {
+    padding:23px 12px;
+  }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *:before,
+  *:after {
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    scroll-behavior:auto!important;
+    transition:none!important;
+  }
+
+  .reveal {
+    opacity:1;
+    transform:none;
+  }
 }
 </style>
 </head>
+
 <body>
 
+<div class="progress-bar" id="progressBar"></div>
+
 <div id="particles" aria-hidden="true">
- <i class="spark"></i><i class="spark"></i><i class="spark"></i>
- <i class="spark"></i><i class="spark"></i><i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
 </div>
 
+<!-- NAVIGATION -->
+
 <nav class="navbar">
- <a href="#home" class="logo">Yuwakshan</a>
- <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
- <ul class="nav-links" id="navLinks">
-  <li><a href="#home">Home</a></li>
-  <li><a href="#about">About</a></li>
-  <li><a href="#social">Social</a></li>
-  <li><a href="#contact">Contact</a></li>
- </ul>
+  <a href="#home" class="logo">Yuwakshan</a>
+
+  <button class="menu-btn" id="menuBtn"
+    aria-label="Open menu" aria-expanded="false">☰</button>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#social">Social</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
 </nav>
 
+<!-- HERO -->
+
 <header class="hero" id="home">
- <div class="hero-content">
-  <div class="profile">
-   <img src="Graphite Sketch Portrait by the Tree-1.png" alt="Yuwakshan">
+  <div class="hero-content">
+
+    <div class="profile">
+      <img src="Graphite Sketch Portrait by the Tree-1.png"
+        alt="Yuwakshan">
+    </div>
+
+    <span class="badge">✦ Welcome to my official website</span>
+
+    <h1>Yuwakshan</h1>
+
+    <h2>Physical Science Student <span>•</span> A/L 2028</h2>
+
+    <p class="typing" id="typing">
+      Sharing my world with you.
+    </p>
+
+    <div class="buttons">
+      <a class="btn primary" href="#about">Explore My Website ↗</a>
+      <a class="btn" href="#contact">Contact Me ✉</a>
+    </div>
+
   </div>
-  <span class="badge">✦ Welcome to my official website</span>
-  <h1>Yuwakshan</h1>
-  <h2>Physical Science Student <span>•</span> A/L 2028</h2>
-  <p class="typing" id="typing">Sharing my world with you.</p>
-  <div class="buttons">
-   <a class="btn primary" href="#about">Explore My Website ↗</a>
-   <a class="btn" href="#contact">Contact Me ✉</a>
-  </div>
- </div>
 </header>
 
-<section class="section" id="about">
- <div class="section-title">
-  <span>01 / INTRODUCTION</span>
-  <h2>About Me</h2>
- </div>
- <div class="about">
-  <div class="about-img glass">
-   <img src="Graphite Sketch Portrait by the Tree-1.png" alt="Yuwakshan profile photo" loading="lazy">
+<!-- SRI LANKA LIVE CLOCK -->
+
+<section class="clock-section reveal">
+  <div class="clock-card">
+
+    <div class="clock-label">🇱🇰 SRI LANKA LIVE TIME</div>
+
+    <div class="clock-time" id="liveTime">
+      12:00:00 AM
+    </div>
+
+    <div class="clock-date" id="liveDate">
+      MONDAY | JANUARY | 01 | 2026
+    </div>
+
+    <div class="clock-zone">
+      <span class="live-dot"></span>
+      LIVE • ASIA/COLOMBO • UTC +05:30
+    </div>
+
   </div>
-  <div>
-   <p class="about-text">Hi! I'm <b>Yuwakshan</b>, an Advanced Level Physical Science student from Sri Lanka, A/L 2028 batch. Welcome to my online space. Explore my profile and connect with me through social media.</p>
-   <div class="info-grid">
-    <div class="info glass"><b>Education</b>Physical Science</div>
-    <div class="info glass"><b>Batch</b>A/L 2028</div>
-    <div class="info glass"><b>Country</b>Sri Lanka</div>
-    <div class="info glass"><b>Name</b>Yuwakshan</div>
-   </div>
-  </div>
- </div>
 </section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+
+  <div class="section-title reveal">
+    <span>01 / INTRODUCTION</span>
+    <h2>About Me</h2>
+  </div>
+
+  <div class="about">
+
+    <div class="about-img glass reveal">
+      <img src="Graphite Sketch Portrait by the Tree-1.png"
+        alt="Yuwakshan profile photo" loading="lazy">
+    </div>
+
+    <div class="reveal">
+
+      <p class="about-text">
+        Hi! I'm <b>Yuwakshan</b>, an Advanced Level Physical Science
+        student from Sri Lanka, A/L 2028 batch. Welcome to my online
+        space. Explore my profile and connect with me through social media.
+      </p>
+
+      <div class="info-grid">
+
+        <div class="info glass">
+          <b>Education</b>
+          Physical Science
+        </div>
+
+        <div class="info glass">
+          <b>Batch</b>
+          A/L 2028
+        </div>
+
+        <div class="info glass">
+          <b>Country</b>
+          Sri Lanka
+        </div>
+
+        <div class="info glass">
+          <b>Name</b>
+          Yuwakshan
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL MEDIA -->
 
 <section class="section" id="social">
- <div class="section-title">
-  <span>02 / CONNECT</span>
-  <h2>Social Media</h2>
- </div>
- <div class="social-grid">
-  <a class="social glass" href="https://www.instagram.com/yuwakshan" target="_blank" rel="noopener noreferrer"><div class="social-icon">📸</div><div class="social-name">Instagram</div></a>
-  <a class="social glass" href="https://wa.me/94789890427" target="_blank" rel="noopener noreferrer"><div class="social-icon">💬</div><div class="social-name">WhatsApp</div></a>
-  <a class="social glass" href="https://t.me/Yuwakshan" target="_blank" rel="noopener noreferrer"><div class="social-icon">✈️</div><div class="social-name">Telegram</div></a>
-  <a class="social glass" href="https://www.facebook.com/share/1DUMgbSXtg/Fb" target="_blank" rel="noopener noreferrer"><div class="social-icon">👥</div><div class="social-name">Facebook</div></a>
-  <a class="social glass" href="https://x.com/Yuwakshan" target="_blank" rel="noopener noreferrer"><div class="social-icon">𝕏</div><div class="social-name">X</div></a>
-  <a class="social glass" href="https://www.tiktok.com/@universe0318" target="_blank" rel="noopener noreferrer"><div class="social-icon">🎵</div><div class="social-name">TikTok</div></a>
-  <a class="social glass" href="https://www.youtube.com/@withmyuniverse-m3p" target="_blank" rel="noopener noreferrer"><div class="social-icon">▶️</div><div class="social-name">YouTube</div></a>
-  <a class="social glass" href="https://github.com/Yuwakshan" target="_blank" rel="noopener noreferrer"><div class="social-icon">💻</div><div class="social-name">GitHub</div></a>
- </div>
+
+  <div class="section-title reveal">
+    <span>02 / CONNECT</span>
+    <h2>Social Media</h2>
+  </div>
+
+  <div class="social-grid">
+
+    <!-- INSTAGRAM MAIN CARD -->
+
+    <div class="social glass instagram-card reveal" id="instagramCard">
+
+      <button class="instagram-main" id="instagramBtn"
+        aria-expanded="false">
+
+        <div class="social-icon">📸</div>
+        <div class="social-name">Instagram</div>
+        <small>Explore Accounts ↓</small>
+
+      </button>
+
+      <div class="insta-bubbles" id="instaBubbles">
+
+        <a class="insta-bubble"
+          href="https://www.instagram.com/yuwakshan?lqvp=MTFhaTZoYTNidTc0MA=="
+          target="_blank" rel="noopener noreferrer">
+
+          <span>📸</span>
+          <b>Instagram</b>
+          <small>@yuwakshan</small>
+
+        </a>
+
+        <a class="insta-bubble"
+          href="https://www.instagram.com/s.yuwakshan?lqvp=MXgyaHZmbzVtYjJpcA=="
+          target="_blank" rel="noopener noreferrer">
+
+          <span>✨</span>
+          <b>Official</b>
+          <small>@s.yuwakshan</small>
+
+        </a>
+
+        <a class="insta-bubble"
+          href="https://www.instagram.com/unioncodex?fqnt=MWF6OTRkNnM4Zjlydw=="
+          target="_blank" rel="noopener noreferrer">
+
+          <span>💻</span>
+          <b>Company</b>
+          <small>@unioncodex</small>
+
+        </a>
+
+      </div>
+    </div>
+
+    <!-- WHATSAPP -->
+
+    <a class="social glass reveal"
+      href="https://wa.me/94789890427"
+      target="_blank" rel="noopener noreferrer">
+
+      <div class="social-icon">💬</div>
+      <div class="social-name">WhatsApp</div>
+      <small>Connect with me</small>
+
+    </a>
+
+    <!-- TELEGRAM -->
+
+    <a class="social glass reveal"
+      href="https://t.me/Yuwakshan"
+      target="_blank" rel="noopener noreferrer">
+
+      <div class="social-icon">✈️</div>
+      <div class="social-name">Telegram</div>
+      <small>Message me</small>
+
+    </a>
+
+    <!-- X -->
+
+    <a class="social glass reveal"
+      href="https://x.com/Yuwakshan"
+      target="_blank" rel="noopener noreferrer">
+
+      <div class="social-icon">𝕏</div>
+      <div class="social-name">X</div>
+      <small>Follow me</small>
+
+    </a>
+
+    <!-- TIKTOK -->
+
+    <a class="social glass reveal"
+      href="https://www.tiktok.com/@universe0318?_r=1&_t=ZS-9CdM5ZojdrA"
+      target="_blank" rel="noopener noreferrer">
+
+      <div class="social-icon">🎵</div>
+      <div class="social-name">TikTok</div>
+      <small>Watch videos</small>
+
+    </a>
+
+    <!-- FACEBOOK FUTURE -->
+
+    <div class="social glass future-card reveal">
+
+      <div class="social-icon">👥</div>
+      <div class="social-name">Facebook</div>
+      <small>Update in Future</small>
+
+    </div>
+
+    <!-- YOUTUBE FUTURE -->
+
+    <div class="social glass future-card reveal">
+
+      <div class="social-icon">▶️</div>
+      <div class="social-name">YouTube</div>
+      <small>Update in Future</small>
+
+    </div>
+
+  </div>
 </section>
+
+<!-- CONTACT -->
 
 <section class="section" id="contact">
- <div class="section-title">
-  <span>05 / SAY HELLO</span>
-  <h2>Contact Me</h2>
- </div>
- <div class="contact-grid">
-  <div class="contact-box glass">
-   <h3>✉ Send Me an Email</h3>
-   <form id="emailForm" class="form">
-    <input id="visitorName" type="text" placeholder="Your Name" maxlength="60" required>
-    <input id="visitorEmail" type="email" placeholder="Your Email" maxlength="150" required>
-    <textarea id="visitorMessage" placeholder="Write your message…" maxlength="1000" required></textarea>
-    <button class="btn primary" type="submit">✉ Prepare Email</button>
-   </form>
-   <p class="email-note">Your email app opens with the message ready. You must press Send in your email app.</p>
+
+  <div class="section-title reveal">
+    <span>03 / SAY HELLO</span>
+    <h2>Contact Me</h2>
   </div>
-  <div class="contact-box glass">
-   <h3>Connect With Me</h3>
-   <div class="buttons" style="justify-content:flex-start">
-    <a class="btn" href="https://wa.me/94789890427" target="_blank" rel="noopener noreferrer">💬 WhatsApp</a>
-    <a class="btn" href="mailto:yuwakshans@gmail.com">✉ Email</a>
-    <a class="btn" href="https://t.me/Yuwakshan" target="_blank" rel="noopener noreferrer">✈ Telegram</a>
-   </div>
+
+  <div class="contact-grid">
+
+    <div class="contact-box glass reveal">
+
+      <h3>✉ Send Me an Email</h3>
+
+      <form id="emailForm" class="form">
+
+        <input id="visitorName"
+          type="text"
+          placeholder="Your Name"
+          maxlength="60"
+          required>
+
+        <input id="visitorEmail"
+          type="email"
+          placeholder="Your Email"
+          maxlength="150"
+          required>
+
+        <textarea id="visitorMessage"
+          placeholder="Write your message…"
+          maxlength="1000"
+          required></textarea>
+
+        <button class="btn primary" type="submit">
+          ✉ Prepare Email
+        </button>
+
+      </form>
+
+      <p class="email-note">
+        Your email app opens with the message ready.
+        You must press Send in your email app.
+      </p>
+
+    </div>
+
+    <div class="contact-box glass reveal">
+
+      <h3>Connect With Me</h3>
+
+      <div class="buttons" style="justify-content:flex-start">
+
+        <a class="btn"
+          href="https://wa.me/94789890427"
+          target="_blank" rel="noopener noreferrer">
+          💬 WhatsApp
+        </a>
+
+        <a class="btn" href="mailto:yuwakshans@gmail.com">
+          ✉ Email
+        </a>
+
+        <a class="btn"
+          href="https://t.me/Yuwakshan"
+          target="_blank" rel="noopener noreferrer">
+          ✈ Telegram
+        </a>
+
+      </div>
+
+    </div>
   </div>
- </div>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
- <p>© <span id="year"></span> <span class="footer-name">Yuwakshan</span>. All rights reserved.</p>
- <p style="margin-top:6px">Official Website</p>
+
+  <p>
+    © <span id="year"></span>
+    <span class="footer-name">Yuwakshan</span>.
+    All rights reserved.
+  </p>
+
+  <p style="margin-top:6px">Official Website</p>
+
+  <p style="margin-top:10px;font-size:11px">
+    Designed with creativity ✦
+  </p>
+
 </footer>
 
-<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">↑</button>
+<button class="scroll-top" id="scrollTop"
+  aria-label="Scroll to top">↑</button>
 
 <script>
 const $ = id => document.getElementById(id);
 
-/* Mobile menu */
+/* MOBILE MENU */
+
 $("menuBtn").addEventListener("click", () => {
- const open = $("navLinks").classList.toggle("open");
- $("menuBtn").setAttribute("aria-expanded", String(open));
+
+  const open = $("navLinks").classList.toggle("open");
+
+  $("menuBtn").setAttribute("aria-expanded",String(open));
+
+  $("menuBtn").textContent = open ? "✕" : "☰";
 });
 
-document.querySelectorAll(".nav-links a").forEach(a => a.addEventListener("click", () => {
- $("navLinks").classList.remove("open");
- $("menuBtn").setAttribute("aria-expanded","false");
-}));
+document.querySelectorAll(".nav-links a").forEach(link => {
 
-/* Animated subtitle */
+  link.addEventListener("click", () => {
+
+    $("navLinks").classList.remove("open");
+
+    $("menuBtn").setAttribute("aria-expanded","false");
+
+    $("menuBtn").textContent = "☰";
+
+  });
+
+});
+
+/* ANIMATED SUBTITLE */
+
 const phrases = [
- "Welcome to Yuwakshan.",
- "Physical Science Student.",
- "A/L 2028 Batch.",
- "Explore • Connect • Discover"
+  "Welcome to Yuwakshan.",
+  "Physical Science Student.",
+  "A/L 2028 Batch.",
+  "Explore • Connect • Discover",
+  "Sharing my world with you."
 ];
 
 let phraseIndex = 0;
 
 setInterval(() => {
- phraseIndex = (phraseIndex + 1) % phrases.length;
- $("typing").textContent = phrases[phraseIndex];
-}, 2600);
 
-$("year").textContent = new Date().getFullYear();
+  phraseIndex = (phraseIndex + 1) % phrases.length;
 
-/* Email form */
-$("emailForm").addEventListener("submit", e => {
- e.preventDefault();
+  $("typing").textContent = phrases[phraseIndex];
 
- const subject = "Website message from " + $("visitorName").value.trim();
+},2600);
 
- const body = "Name: " + $("visitorName").value.trim() +
-  "\nEmail: " + $("visitorEmail").value.trim() +
-  "\n\nMessage:\n" + $("visitorMessage").value.trim();
+/* SRI LANKA LIVE CLOCK AND DATE */
 
- location.href = "mailto:yuwakshans@gmail.com?subject=" +
-  encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+function updateSriLankaClock() {
+
+  const now = new Date();
+
+  const timeParts = new Intl.DateTimeFormat("en-US",{
+    timeZone:"Asia/Colombo",
+    hour:"2-digit",
+    minute:"2-digit",
+    second:"2-digit",
+    hour12:true
+  }).format(now);
+
+  const dateParts = new Intl.DateTimeFormat("en-US",{
+    timeZone:"Asia/Colombo",
+    weekday:"long",
+    month:"long",
+    day:"2-digit",
+    year:"numeric"
+  }).formatToParts(now);
+
+  const getPart = type =>
+    dateParts.find(part => part.type === type)?.value || "";
+
+  const weekday = getPart("weekday").toUpperCase();
+  const month = getPart("month").toUpperCase();
+  const day = getPart("day");
+  const year = getPart("year");
+
+  $("liveTime").textContent = timeParts;
+
+  $("liveDate").textContent =
+    `${weekday} | ${month} | ${day} | ${year}`;
+
+  $("year").textContent = year;
+}
+
+updateSriLankaClock();
+
+setInterval(updateSriLankaClock,1000);
+
+/* INSTAGRAM WATER BUBBLE MENU */
+
+const instaBtn = $("instagramBtn");
+const instaBubbles = $("instaBubbles");
+const instaCard = $("instagramCard");
+
+instaBtn.addEventListener("click",() => {
+
+  const isOpen = instaBubbles.classList.toggle("open");
+
+  instaCard.classList.toggle("open",isOpen);
+
+  instaBtn.setAttribute("aria-expanded",String(isOpen));
+
 });
 
-/* Scroll-to-top */
-window.addEventListener("scroll", () => {
- $("scrollTop").classList.toggle("show", window.scrollY > 450);
+document.addEventListener("click",event => {
+
+  if (!event.target.closest("#instagramCard")) {
+
+    instaBubbles.classList.remove("open");
+
+    instaCard.classList.remove("open");
+
+    instaBtn.setAttribute("aria-expanded","false");
+
+  }
+
 });
 
-$("scrollTop").addEventListener("click", () => {
- window.scrollTo({top:0,behavior:"smooth"});
+/* CLOSE INSTAGRAM MENU WITH ESCAPE */
+
+document.addEventListener("keydown",event => {
+
+  if (event.key === "Escape") {
+
+    instaBubbles.classList.remove("open");
+
+    instaCard.classList.remove("open");
+
+    instaBtn.setAttribute("aria-expanded","false");
+
+  }
+
 });
+
+/* SCROLL REVEAL ANIMATION */
+
+const revealObserver = new IntersectionObserver((entries) => {
+
+  entries.forEach(entry => {
+
+    if (entry.isIntersecting) {
+
+      entry.target.classList.add("visible");
+
+      revealObserver.unobserve(entry.target);
+
+    }
+
+  });
+
+},{
+  threshold:0.12
+});
+
+document.querySelectorAll(".reveal").forEach(element => {
+
+  revealObserver.observe(element);
+
+});
+
+/* SCROLL PROGRESS + TOP BUTTON */
+
+window.addEventListener("scroll",() => {
+
+  const scrollTop = window.scrollY;
+
+  const documentHeight =
+    document.documentElement.scrollHeight - window.innerHeight;
+
+  const progress = documentHeight > 0
+    ? (scrollTop / documentHeight) * 100
+    : 0;
+
+  $("progressBar").style.width = progress + "%";
+
+  $("scrollTop").classList.toggle("show",scrollTop > 450);
+
+});
+
+/* SCROLL TO TOP */
+
+$("scrollTop").addEventListener("click",() => {
+
+  window.scrollTo({
+    top:0,
+    behavior:"smooth"
+  });
+
+});
+
+/* ACTIVE NAVIGATION */
+
+const pageSections = document.querySelectorAll(
+  "header[id],section[id]"
+);
+
+const navLinks = document.querySelectorAll(".nav-links a");
+
+const activeObserver = new IntersectionObserver(entries => {
+
+  entries.forEach(entry => {
+
+    if (entry.isIntersecting) {
+
+      navLinks.forEach(link => {
+
+        link.classList.toggle(
+          "active",
+          link.getAttribute("href") === "#" + entry.target.id
+        );
+
+      });
+
+    }
+
+  });
+
+},{
+  rootMargin:"-35% 0px -55% 0px"
+});
+
+pageSections.forEach(section => {
+
+  activeObserver.observe(section);
+
+});
+
+/* EMAIL FORM */
+
+$("emailForm").addEventListener("submit",event => {
+
+  event.preventDefault();
+
+  const name = $("visitorName").value.trim();
+
+  const email = $("visitorEmail").value.trim();
+
+  const message = $("visitorMessage").value.trim();
+
+  const subject = "Website message from " + name;
+
+  const body =
+    "Name: " + name +
+    "\nEmail: " + email +
+    "\n\nMessage:\n" + message;
+
+  const mailto =
+    "mailto:yuwakshans@gmail.com?subject=" +
+    encodeURIComponent(subject) +
+    "&body=" +
+    encodeURIComponent(body);
+
+  window.location.href = mailto;
+
+});
+
 </script>
 
 </body>
