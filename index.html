@@ -1,1 +1,1918 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Yuwakshan | Official Website</title>
+
+<meta name="description" content="Welcome to Yuwakshan's official website.">
+<meta name="author" content="Yuwakshan">
+<meta name="theme-color" content="#080a18">
+
+<link rel="canonical" href="https://yuwakshan.github.io/">
+<link rel="icon" href="Graphite Sketch Portrait by the Tree-1.png">
+
+<style>
+:root {
+  --bg:#080a18;
+  --panel:rgba(255,255,255,.065);
+  --line:rgba(255,255,255,.13);
+  --cyan:#00eaff;
+  --purple:#8655ff;
+  --pink:#ff42c6;
+  --muted:#a7abc0;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html {
+  scroll-behavior:smooth;
+  scroll-padding-top:100px;
+}
+
+body {
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:#fff;
+  line-height:1.6;
+  overflow-x:hidden;
+}
+
+body::before {
+  content:"";
+  position:fixed;
+  inset:0;
+  z-index:-3;
+  background:
+    radial-gradient(ellipse at 10% 10%,#00d9ff20,transparent 35%),
+    radial-gradient(ellipse at 90% 25%,#8b35ff25,transparent 35%),
+    radial-gradient(ellipse at 50% 100%,#ff00b518,transparent 40%);
+}
+
+a {
+  color:inherit;
+  text-decoration:none;
+}
+
+button {
+  font:inherit;
+  cursor:pointer;
+  color:inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline:2px solid var(--cyan);
+  outline-offset:4px;
+}
+
+img {
+  max-width:100%;
+}
+
+/* BACKGROUND PARTICLES */
+
+#particles {
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  pointer-events:none;
+  z-index:-1;
+}
+
+.spark {
+  position:absolute;
+  width:4px;
+  height:4px;
+  border-radius:50%;
+  background:white;
+  opacity:.5;
+  animation:rise 15s linear infinite;
+}
+
+.spark:nth-child(1){left:10%;animation-duration:12s}
+.spark:nth-child(2){left:25%;animation-duration:17s}
+.spark:nth-child(3){left:40%;animation-duration:14s}
+.spark:nth-child(4){left:58%;animation-duration:19s}
+.spark:nth-child(5){left:75%;animation-duration:13s}
+.spark:nth-child(6){left:90%;animation-duration:20s}
+
+@keyframes rise {
+  from {top:110%;opacity:0}
+  20% {opacity:.7}
+  80% {opacity:.7}
+  to {top:-5%;opacity:0}
+}
+
+/* NAVIGATION */
+
+.navbar {
+  position:fixed;
+  z-index:1000;
+  top:14px;
+  left:50%;
+  transform:translateX(-50%);
+  width:min(1200px,calc(100% - 26px));
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  padding:12px 18px;
+  background:#101326dc;
+  border:1px solid var(--line);
+  border-radius:20px;
+  backdrop-filter:blur(22px);
+  box-shadow:0 15px 45px #0005;
+}
+
+.logo {
+  font-size:21px;
+  font-weight:900;
+  letter-spacing:1.5px;
+  white-space:nowrap;
+  background:linear-gradient(90deg,var(--cyan),#a38aff,var(--pink));
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+/* LIVE SRI LANKA CLOCK IN THE TOP BAR */
+.nav-live-clock{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:1px;margin-left:auto;margin-right:12px;padding:4px 13px;
+  border-left:1px solid #ffffff18;border-right:1px solid #ffffff18;
+  white-space:nowrap;line-height:1.25;
+}
+.nav-live-time{color:#eafaff;font-size:14px;font-weight:800;letter-spacing:.7px;font-variant-numeric:tabular-nums}
+.nav-live-date{color:#929bb5;font-size:9px;letter-spacing:1.15px;font-weight:700}
+
+.nav-links {
+  list-style:none;
+  display:flex;
+  align-items:center;
+  gap:4px;
+}
+
+.nav-links a {
+  display:block;
+  padding:9px 11px;
+  color:#c2c4d4;
+  border-radius:11px;
+  font-size:14px;
+  transition:.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background:#ffffff13;
+  color:var(--cyan);
+}
+
+.menu-btn {
+  display:none;
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:7px 12px;
+  background:#ffffff0e;
+  font-size:22px;
+}
+
+/* HERO */
+
+.hero {
+  min-height:100vh;
+  display:grid;
+  place-items:center;
+  text-align:center;
+  padding:145px 20px 75px;
+}
+
+.hero-content {
+  max-width:850px;
+}
+
+.profile {
+  width:166px;
+  height:166px;
+  margin:0 auto 25px;
+  padding:5px;
+  border-radius:50%;
+  background:conic-gradient(var(--cyan),var(--purple),var(--pink),var(--cyan));
+  box-shadow:0 0 35px #00eaff40;
+  animation:float 5s ease-in-out infinite;
+}
+
+.profile img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border:5px solid #0b0d20;
+  border-radius:50%;
+}
+
+@keyframes float {
+  50% {transform:translateY(-10px)}
+}
+
+.badge {
+  display:inline-block;
+  padding:7px 15px;
+  margin-bottom:13px;
+  border:1px solid var(--line);
+  border-radius:30px;
+  background:#ffffff09;
+  color:#c8ccdc;
+  font-size:13px;
+}
+
+.hero h1 {
+  font-size:clamp(48px,10vw,100px);
+  line-height:1.12;
+  letter-spacing:-3px;
+  font-weight:900;
+  background:linear-gradient(100deg,#fff,var(--cyan),#b49aff,#fff);
+  background-size:250%;
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  animation:shine 6s linear infinite;
+}
+
+@keyframes shine {
+  to {background-position:250%}
+}
+
+.hero h2 {
+  font-size:clamp(18px,3.8vw,30px);
+  margin-top:18px;
+}
+
+.hero h2 span {
+  color:var(--cyan);
+}
+
+.typing {
+  min-height:30px;
+  color:var(--muted);
+  margin-top:12px;
+}
+
+.buttons {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  margin-top:25px;
+}
+
+.btn {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:11px 18px;
+  border-radius:13px;
+  border:1px solid var(--line);
+  background:#ffffff0c;
+  color:#fff;
+  transition:.3s;
+}
+
+.btn:hover {
+  transform:translateY(-4px);
+  box-shadow:0 10px 25px #0005;
+}
+
+.primary {
+  background:linear-gradient(135deg,#00aeea,#7047ed);
+  border-color:transparent;
+}
+
+/* SECTIONS */
+
+.section {
+  width:min(1120px,calc(100% - 32px));
+  margin:auto;
+  padding:80px 0;
+}
+
+.section-title {
+  text-align:center;
+  margin-bottom:36px;
+}
+
+.section-title span {
+  font-size:12px;
+  letter-spacing:4px;
+  color:var(--cyan);
+}
+
+.section-title h2 {
+  font-size:clamp(31px,5vw,49px);
+  line-height:1.2;
+  margin-top:6px;
+}
+
+.glass {
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:23px;
+  backdrop-filter:blur(17px);
+  box-shadow:0 18px 55px #0002;
+}
+
+/* ABOUT */
+
+.about {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:38px;
+  align-items:center;
+}
+
+.about-img {
+  overflow:hidden;
+}
+
+.about-img img {
+  display:block;
+  width:100%;
+  max-height:480px;
+  object-fit:cover;
+  transition:transform .5s;
+}
+
+.about-img:hover img {
+  transform:scale(1.04);
+}
+
+.about-text {
+  color:#c0c2d0;
+  font-size:16px;
+  line-height:1.9;
+}
+
+.info-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  margin-top:20px;
+}
+
+.info {
+  padding:17px;
+  transition:.3s;
+}
+
+.info:hover {
+  transform:translateY(-5px);
+  border-color:#00eaff66;
+}
+
+.info b {
+  display:block;
+  color:var(--cyan);
+  margin-bottom:3px;
+}
+
+/* SOCIAL MEDIA */
+
+.social-grid {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+
+.social-card {
+  position:relative;
+  min-width:0;
+  z-index:1;
+}
+
+.social-card.is-open {
+  z-index:20;
+}
+
+.social {
+  width:100%;
+  min-height:120px;
+  padding:23px 10px;
+  text-align:center;
+  transition:.3s;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+}
+
+.social:hover {
+  transform:translateY(-6px);
+  border-color:#00eaff88;
+  box-shadow:0 15px 35px #00d9ff12;
+}
+
+.social-icon {
+  width:34px;
+  height:34px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:7px;
+}
+
+.social-icon svg {
+  width:100%;
+  height:100%;
+  display:block;
+  fill:currentColor;
+}
+
+.social-name {
+  font-weight:bold;
+}
+
+.social-status {
+  display:block;
+  font-size:11px;
+  color:var(--muted);
+  margin-top:4px;
+}
+
+/* WATER BUBBLE POPUP */
+
+.bubble-menu {
+  position:absolute;
+  top:calc(100% + 12px);
+  left:50%;
+  width:min(260px,85vw);
+  transform:translate(-50%,-12px) scale(.85);
+  padding:13px;
+  border:1px solid #ffffff25;
+  border-radius:22px;
+  background:rgba(12,16,38,.96);
+  backdrop-filter:blur(22px);
+  box-shadow:0 15px 45px #0009,0 0 25px #00d9ff20;
+  opacity:0;
+  visibility:hidden;
+  pointer-events:none;
+  transition:.35s cubic-bezier(.2,.8,.2,1);
+}
+
+.bubble-menu::before {
+  content:"";
+  position:absolute;
+  top:-7px;
+  left:50%;
+  width:14px;
+  height:14px;
+  transform:translateX(-50%) rotate(45deg);
+  background:#10152d;
+  border-left:1px solid #ffffff25;
+  border-top:1px solid #ffffff25;
+}
+
+.social-card.is-open .bubble-menu {
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+  transform:translate(-50%,0) scale(1);
+}
+
+.bubble-link,
+.bubble-status {
+  position:relative;
+  display:flex;
+  align-items:center;
+  gap:10px;
+  width:100%;
+  padding:11px 12px;
+  margin:5px 0;
+  border-radius:30px;
+  border:1px solid #ffffff12;
+  background:linear-gradient(120deg,#ffffff12,#ffffff04);
+  color:white;
+  font-size:13px;
+  text-align:left;
+  transition:.3s;
+  animation:bubbleIn .45s both;
+}
+
+.bubble-link:hover {
+  background:linear-gradient(120deg,#00bfe933,#8655ff44);
+  transform:scale(1.04);
+  border-color:#00eaff66;
+}
+
+.bubble-status {
+  color:#bfc4d8;
+  cursor:default;
+}
+
+.bubble-status strong {
+  color:var(--cyan);
+}
+
+.bubble-link:nth-child(2),
+.bubble-status:nth-child(2) {
+  animation-delay:.06s;
+}
+
+.bubble-link:nth-child(3),
+.bubble-status:nth-child(3) {
+  animation-delay:.12s;
+}
+
+@keyframes bubbleIn {
+  from {opacity:0;transform:translateY(12px) scale(.8)}
+  to {opacity:1;transform:translateY(0) scale(1)}
+}
+
+.bubble-icon {
+  width:30px;
+  height:30px;
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  border-radius:50%;
+  background:linear-gradient(135deg,#00c8e8,#8155ff);
+  box-shadow:0 0 13px #00d9ff40;
+}
+
+.bubble-close {
+  display:block;
+  width:100%;
+  border:0;
+  background:transparent;
+  color:#8d93ad;
+  font-size:11px;
+  padding:7px;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+
+.contact-box {
+  padding:25px;
+  min-width:0;
+}
+
+.contact-box h3 {
+  margin-bottom:12px;
+}
+
+.contact-description {
+  color:#aeb2c7;
+  font-size:14px;
+  margin-bottom:17px;
+}
+
+.contact-options {
+  display:grid;
+  gap:12px;
+}
+
+.contact-option {
+  position:relative;
+}
+
+.contact-trigger {
+  width:100%;
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-align:left;
+  padding:14px;
+  border-radius:15px;
+  border:1px solid var(--line);
+  background:#ffffff09;
+  transition:.3s;
+}
+
+.contact-trigger:hover {
+  border-color:var(--cyan);
+  transform:translateY(-3px);
+}
+
+.contact-trigger .bubble-icon {
+  width:38px;
+  height:38px;
+}
+
+.contact-trigger small {
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+}
+
+.contact-trigger strong {
+  display:block;
+  font-size:14px;
+}
+
+.contact-option.is-open .bubble-menu {
+  position:relative;
+  top:auto;
+  left:auto;
+  width:100%;
+  transform:translateY(0) scale(1);
+  margin-top:8px;
+  opacity:1;
+  visibility:visible;
+  pointer-events:auto;
+}
+
+.contact-option:not(.is-open) .bubble-menu {
+  display:none;
+}
+
+.contact-option .bubble-menu::before {
+  display:none;
+}
+
+.contact-option .bubble-link {
+  overflow-wrap:anywhere;
+}
+
+.other-contact {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  padding:14px;
+  border:1px solid var(--line);
+  border-radius:15px;
+  background:#ffffff09;
+  transition:.3s;
+}
+
+.other-contact:hover {
+  transform:translateY(-3px);
+  border-color:var(--cyan);
+}
+
+.other-contact .bubble-icon {
+  width:38px;
+  height:38px;
+}
+
+.other-contact small {
+  display:block;
+  color:var(--muted);
+  font-size:11px;
+}
+
+/* CLOCK — the live clock is displayed only in the navigation bar */
+
+.clock-box {
+  text-align:center;
+  padding:22px;
+  margin-top:25px;
+}
+
+.clock-time {
+  font-size:clamp(27px,6vw,44px);
+  font-weight:800;
+  letter-spacing:2px;
+  background:linear-gradient(90deg,var(--cyan),#fff,var(--pink));
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+}
+
+.clock-date {
+  font-size:12px;
+  letter-spacing:2px;
+  color:#aeb2c7;
+  margin-top:5px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align:center;
+  padding:38px 20px;
+  color:#8589a1;
+  border-top:1px solid #ffffff12;
+}
+
+.footer-name {
+  color:var(--cyan);
+  font-weight:bold;
+}
+
+.scroll-top {
+  position:fixed;
+  right:18px;
+  bottom:18px;
+  z-index:900;
+  width:44px;
+  height:44px;
+  border:0;
+  border-radius:50%;
+  color:#fff;
+  background:linear-gradient(135deg,#00bfe9,#7545e8);
+  display:none;
+  box-shadow:0 5px 20px #00d9ff30;
+}
+
+.scroll-top.show {
+  display:block;
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+  opacity:0;
+  transform:translateY(30px);
+  transition:opacity .8s ease,transform .8s ease;
+}
+
+.reveal.visible {
+  opacity:1;
+  transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:850px) {
+  .menu-btn {
+    display:block;
+  }
+
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:65px;
+    left:0;
+    right:0;
+    padding:12px;
+    background:#101326f5;
+    border:1px solid var(--line);
+    border-radius:16px;
+    flex-direction:column;
+    align-items:stretch;
+  }
+
+  .nav-links.open {
+    display:flex;
+  }
+
+  .nav-links a {
+    padding:11px;
+  }
+
+  .about,
+  .contact-grid {
+    grid-template-columns:1fr;
+  }
+
+  .social-grid {
+    grid-template-columns:repeat(2,1fr);
+  }
+}
+
+@media(max-width:560px) {
+  .navbar {
+    padding:10px 13px;
+  }
+
+  .logo {
+    font-size:18px;
+    letter-spacing:1px;
+  }
+
+  .hero h1 {
+    letter-spacing:-2px;
+  }
+
+  .profile {
+    width:140px;
+    height:140px;
+  }
+
+  .section {
+    padding:62px 0;
+  }
+
+  .info-grid {
+    grid-template-columns:1fr 1fr;
+  }
+
+  .contact-box {
+    padding:18px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    scroll-behavior:auto!important;
+    transition:none!important;
+  }
+}
+
+
+/* ================= UNION AI CHAT ================= */
+#unionAIButton{
+  position:fixed;right:20px;bottom:78px;z-index:1100;
+  display:flex;align-items:center;gap:9px;padding:13px 18px;
+  border:1px solid #ffffff35;border-radius:999px;color:#fff;
+  font-weight:800;background:linear-gradient(135deg,#00bfe9,#7545e8);
+  box-shadow:0 8px 30px #00d9ff45;transition:.25s;
+}
+#unionAIButton:hover{transform:translateY(-4px);box-shadow:0 12px 35px #00d9ff65}
+#unionAIButton .union-ai-dot{width:9px;height:9px;border-radius:50%;background:#8dffce;box-shadow:0 0 10px #8dffce}
+#unionAIWindow{
+  position:fixed;right:20px;bottom:140px;z-index:1101;
+  width:min(370px,calc(100vw - 28px));height:min(540px,calc(100vh - 175px));
+  display:none;flex-direction:column;overflow:hidden;
+  border:1px solid #ffffff28;border-radius:22px;
+  background:rgba(10,14,34,.97);backdrop-filter:blur(22px);
+  box-shadow:0 20px 65px #0009,0 0 30px #00d9ff18;
+}
+#unionAIWindow.open{display:flex;animation:unionPop .22s ease-out}
+@keyframes unionPop{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.union-ai-head{display:flex;align-items:center;justify-content:space-between;padding:15px 16px;border-bottom:1px solid #ffffff18;background:linear-gradient(110deg,#00bfe91c,#8655ff22)}
+.union-ai-brand{display:flex;align-items:center;gap:10px}
+.union-ai-logo{width:38px;height:38px;display:grid;place-items:center;border-radius:13px;background:linear-gradient(135deg,#00c8e8,#8155ff);font-weight:900}
+.union-ai-brand strong{display:block;font-size:15px}
+.union-ai-brand small{display:block;color:#9ca7bd;font-size:11px}
+.union-ai-actions{display:flex;gap:7px}
+.union-ai-actions button{width:31px;height:31px;border:1px solid #ffffff20;border-radius:9px;background:#ffffff0c;color:#cbd2e5}
+#unionAIMessages{flex:1;overflow-y:auto;padding:15px;display:flex;flex-direction:column;gap:12px;scroll-behavior:smooth}
+.union-msg{max-width:88%;padding:10px 13px;border-radius:15px;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.union-msg.bot{align-self:flex-start;background:#ffffff10;border:1px solid #ffffff12;color:#e8ecf7;border-bottom-left-radius:5px}
+.union-msg.user{align-self:flex-end;background:linear-gradient(135deg,#087fae,#6546bd);color:#fff;border-bottom-right-radius:5px}
+.union-ai-suggestions{display:flex;flex-wrap:wrap;gap:7px;padding:0 14px 12px}
+.union-ai-suggestions button{font-size:11px;padding:7px 10px;border:1px solid #ffffff20;border-radius:20px;background:#ffffff08;color:#cbd2e5}
+.union-ai-suggestions button:hover{border-color:#00eaff;color:#00eaff}
+.union-ai-input-area{display:flex;gap:8px;padding:12px;border-top:1px solid #ffffff18;background:#090d20}
+#unionAIInput{min-width:0;flex:1;padding:11px 13px;border:1px solid #ffffff20;border-radius:13px;outline:none;background:#ffffff0b;color:#fff;font:inherit;font-size:13px}
+#unionAIInput:focus{border-color:#00d9ff88}
+#unionAISend{width:42px;border:0;border-radius:13px;background:linear-gradient(135deg,#00bfe9,#7545e8);color:#fff;font-size:18px;font-weight:bold}
+#unionAISend:disabled{opacity:.5;cursor:not-allowed}
+.union-ai-note{text-align:center;padding:0 10px 9px;color:#77819b;font-size:10px}
+.union-ai-head{min-height:68px}
+.union-ai-brand small{display:flex;align-items:center;gap:5px}
+.union-ai-brand small:before{content:"";width:6px;height:6px;border-radius:50%;background:#8dffce;box-shadow:0 0 8px #8dffce}
+.union-msg-wrap{display:flex;flex-direction:column;max-width:90%;gap:4px}
+.union-msg-wrap.user-wrap{align-self:flex-end;align-items:flex-end}
+.union-msg-wrap.bot-wrap{align-self:flex-start;align-items:flex-start}
+.union-msg-wrap .union-msg{max-width:100%}
+.union-msg-meta{display:flex;align-items:center;gap:8px;padding:0 4px;color:#77819b;font-size:9px}
+.union-copy{border:0;background:transparent;color:#7f9bb5;font-size:9px;padding:0;cursor:pointer}
+.union-copy:hover{color:var(--cyan)}
+.union-typing{display:flex;align-items:center;gap:5px;width:max-content;padding:12px 14px;border:1px solid #ffffff12;border-radius:14px;background:#ffffff10}
+.union-typing i{width:5px;height:5px;border-radius:50%;background:#9daac4;animation:unionDots 1s infinite ease-in-out}
+.union-typing i:nth-child(2){animation-delay:.15s}.union-typing i:nth-child(3){animation-delay:.3s}
+@keyframes unionDots{0%,60%,100%{transform:translateY(0);opacity:.45}30%{transform:translateY(-4px);opacity:1}}
+.union-ai-suggestions{padding-top:2px}
+.union-ai-suggestions button{transition:.2s}
+.union-ai-topline{padding:7px 14px 0;color:#7f8ba7;font-size:10px}
+#unionAIInput{transition:border-color .2s,box-shadow .2s}
+#unionAIInput:focus{box-shadow:0 0 0 3px #00d9ff12}
+#unionAISend{flex-shrink:0;transition:transform .2s,filter .2s}
+#unionAISend:hover{transform:translateY(-2px);filter:brightness(1.15)}
+@media(max-width:560px){
+  #unionAIButton{right:14px;bottom:76px;padding:12px 15px}
+  #unionAIWindow{right:10px;bottom:135px;width:calc(100vw - 20px);height:min(520px,calc(100vh - 160px))}
+}
+
+
+/* FINAL RESPONSIVE AND INTERACTION POLISH */
+.navbar { min-height:62px; }
+.nav-live-clock { flex-shrink:0; }
+.social, .contact-trigger, .other-contact { -webkit-tap-highlight-color:transparent; }
+.social:focus-visible, .contact-trigger:focus-visible, .bubble-close:focus-visible {
+  outline:2px solid var(--cyan); outline-offset:3px;
+}
+.bubble-menu { z-index:30; }
+footer p:first-child { color:#aeb4ca; letter-spacing:.2px; }
+footer .footer-name { text-shadow:0 0 14px #00eaff55; }
+#unionAIButton { animation:unionFloat 3.8s ease-in-out infinite; }
+@keyframes unionFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
+#unionAIButton:hover { animation-play-state:paused; }
+@media(max-width:850px) {
+  .navbar { gap:8px; }
+  .nav-live-clock { margin-left:auto; margin-right:4px; padding:3px 8px; }
+  .nav-live-time { font-size:12px; }
+  .nav-live-date { font-size:8px; letter-spacing:.65px; }
+}
+@media(max-width:420px) {
+  .navbar { width:calc(100% - 16px); padding:9px 10px; }
+  .logo { font-size:16px; }
+  .nav-live-clock { padding:2px 6px; }
+  .nav-live-time { font-size:11px; letter-spacing:0; }
+  .nav-live-date { max-width:120px; overflow:hidden; text-overflow:ellipsis; }
+  .menu-btn { padding:6px 9px; font-size:19px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  #unionAIButton { animation:none; }
+}
+
+</style>
+</head>
+
+<body>
+
+<div id="particles" aria-hidden="true">
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+  <i class="spark"></i>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+  <a href="#home" class="logo">Yuwakshan</a>
+
+  <div class="nav-live-clock" aria-label="Live Sri Lanka date and time">
+    <span class="nav-live-time" id="navClockTime">--:--:-- --</span>
+    <span class="nav-live-date" id="navClockDate">SRI LANKA TIME</span>
+  </div>
+
+  <button class="menu-btn" id="menuBtn"
+    aria-label="Open menu" aria-expanded="false">☰</button>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#social">Social</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+
+</nav>
+
+<!-- HERO -->
+
+<header class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="profile">
+      <img src="Graphite Sketch Portrait by the Tree-1.png"
+        alt="Yuwakshan profile">
+    </div>
+
+    <span class="badge">✦ Welcome to my official website</span>
+
+    <h1>Yuwakshan</h1>
+
+    <h2>Physical Science Student <span>•</span> A/L 2028</h2>
+
+    <p class="typing" id="typing">
+      Sharing my world with you.
+    </p>
+
+    <div class="buttons">
+      <a class="btn primary" href="#about">Explore My Website ↗</a>
+      <a class="btn" href="#contact">Contact Me ✉</a>
+    </div>
+      <div class="clock-date" id="clockDate">LOADING DATE</div>
+      <div class="clock-date">SRI LANKA STANDARD TIME</div>
+    </div>
+
+  </div>
+
+</header>
+
+<!-- ABOUT -->
+
+<section class="section reveal" id="about">
+
+  <div class="section-title">
+    <span>01 / INTRODUCTION</span>
+    <h2>About Me</h2>
+  </div>
+
+  <div class="about">
+
+    <div class="about-img glass">
+      <img src="Graphite Sketch Portrait by the Tree-1.png"
+        alt="Yuwakshan profile photo" loading="lazy">
+    </div>
+
+    <div>
+
+      <p class="about-text">
+        Hi! I'm <b>Yuwakshan</b>, an Advanced Level Physical Science
+        student from Sri Lanka, A/L 2028 batch. Welcome to my online
+        space. Explore my profile and connect with me through social media.
+      </p>
+
+      <div class="info-grid">
+
+        <div class="info glass">
+          <b>Education</b>
+          Physical Science
+        </div>
+
+        <div class="info glass">
+          <b>Batch</b>
+          A/L 2028
+        </div>
+
+        <div class="info glass">
+          <b>Country</b>
+          Sri Lanka
+        </div>
+
+        <div class="info glass">
+          <b>Name</b>
+          Yuwakshan
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- SOCIAL MEDIA -->
+
+<section class="section reveal" id="social">
+
+  <div class="section-title">
+    <span>02 / CONNECT</span>
+    <h2>Social Media</h2>
+  </div>
+
+  <div class="social-grid">
+
+    <!-- INSTAGRAM -->
+
+    <div class="social-card" data-popup>
+
+      <button class="social glass social-trigger" aria-expanded="false">
+        <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2.5h10A4.5 4.5 0 0 1 21.5 7v10a4.5 4.5 0 0 1-4.5 4.5H7A4.5 4.5 0 0 1 2.5 17V7A4.5 4.5 0 0 1 7 2.5Zm0 2A2.5 2.5 0 0 0 4.5 7v10A2.5 2.5 0 0 0 7 19.5h10a2.5 2.5 0 0 0 2.5-2.5V7A2.5 2.5 0 0 0 17 4.5H7Zm5 2A5.5 5.5 0 1 1 12 17.5 5.5 5.5 0 0 1 12 6.5Zm0 2A3.5 3.5 0 1 0 12 15.5 3.5 3.5 0 0 0 12 8.5Zm5.8-3.1a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6Z"/></svg></span>
+        <span class="social-name">Instagram</span>
+        <span class="social-status">3 Accounts • Tap to view</span>
+      </button>
+
+      <div class="bubble-menu">
+
+        <a class="bubble-link"
+          href="https://www.instagram.com/yuwakshan?lqvp=MTFhaTZoYTNidTc0MA=="
+          target="_blank" rel="noopener noreferrer">
+          <span class="bubble-icon">📸</span>
+          Personal Instagram
+        </a>
+
+        <a class="bubble-link"
+          href="https://www.instagram.com/s.yuwakshan?lqvp=MXgyaHZmbzVtYjJpcA=="
+          target="_blank" rel="noopener noreferrer">
+          <span class="bubble-icon">⭐</span>
+          Official Instagram
+        </a>
+
+        <a class="bubble-link"
+          href="https://www.instagram.com/unioncodex?fqnt=MWF6OTRkNnM4Zjlydw=="
+          target="_blank" rel="noopener noreferrer">
+          <span class="bubble-icon">💼</span>
+          Company Instagram
+        </a>
+
+        <button class="bubble-close" type="button">Close ×</button>
+
+      </div>
+    </div>
+
+    <!-- WHATSAPP -->
+
+    <a class="social glass"
+      href="https://wa.me/94789890427"
+      target="_blank" rel="noopener noreferrer">
+
+      <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2A9.7 9.7 0 0 0 3.7 17l-1.1 4 4.1-1.1A9.8 9.8 0 1 0 12 2.2Zm0 17.5a7.7 7.7 0 0 1-3.9-1.1l-.3-.2-2.4.6.6-2.3-.2-.3A7.8 7.8 0 1 1 12 19.7Zm4.3-5.8c-.2-.1-1.3-.7-1.5-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-.9-.3-1.8-1.1-.7-.6-1.1-1.3-1.2-1.5-.1-.2 0-.3.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.3c.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.6 2.7.6.4-.1 1.3-.5 1.5-1 .2-.5.2-.9.1-1-.1-.2-.3-.2-.5-.3Z"/></svg></span>
+      <span class="social-name">WhatsApp</span>
+
+    </a>
+
+    <!-- TELEGRAM -->
+
+    <a class="social glass"
+      href="https://t.me/Yuwakshan"
+      target="_blank" rel="noopener noreferrer">
+
+      <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.8 3.2 18.5 20c-.2 1.2-.9 1.5-1.8.9l-5-3.7-2.4 2.3c-.3.3-.5.5-1 .5l.4-5.1 9.3-8.4c.4-.4-.1-.6-.6-.3L6 13.4 1.1 11.9c-1.1-.3-1.1-1 .2-1.5L20 3.1c.9-.3 1.9.2 1.8.1Z"/></svg></span>
+      <span class="social-name">Telegram</span>
+
+    </a>
+
+    <!-- FACEBOOK -->
+
+    <div class="social-card" data-popup>
+
+      <button class="social glass social-trigger" aria-expanded="false">
+        <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-1.8c0-2-2.1-3.7-4.8-3.7s-4.8 1.7-4.8 3.7V21H2v-1.8c0-2.4 1.8-4.5 4.3-5.3a4.7 4.7 0 1 1 4.8 0c1.4.4 2.5 1.2 3.3 2.2.9-.7 2-1.1 3.3-1.1 2.5 0 4.5 1.6 4.5 3.7V21h-2.1v-2.3c0-.9-1-1.7-2.4-1.7s-2.4.8-2.4 1.7V21h-1.8ZM8.7 5.1a2.7 2.7 0 1 0 0 5.4 2.7 2.7 0 0 0 0-5.4Zm8.1.5a3.9 3.9 0 0 1 0 7.8c-.5 0-1-.1-1.4-.3a6.6 6.6 0 0 0 0-7.2c.4-.2.9-.3 1.4-.3Z"/></svg></span>
+        <span class="social-name">Facebook</span>
+        <span class="social-status">Tap to view</span>
+      </button>
+
+      <div class="bubble-menu">
+
+        <div class="bubble-status">
+          <span class="bubble-icon">🔔</span>
+          <span>
+            <strong>Update in Future</strong><br>
+            Coming soon!
+          </span>
+        </div>
+
+        <button class="bubble-close" type="button">Close ×</button>
+
+      </div>
+    </div>
+
+    <!-- X -->
+
+    <a class="social glass"
+      href="https://x.com/Yuwakshan"
+      target="_blank" rel="noopener noreferrer">
+
+      <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.6 22H2.4l7.3-8.4L1.8 2h6.5l4.5 6.8L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg></span>
+      <span class="social-name">X</span>
+
+    </a>
+
+    <!-- TIKTOK -->
+
+    <a class="social glass"
+      href="https://www.tiktok.com/@universe0318?_r=1&_t=ZS-9CdM5ZojdrA"
+      target="_blank" rel="noopener noreferrer">
+
+      <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 2v13.2a4.2 4.2 0 1 1-2-3.6V7.1c-2.2 1.1-4.6 1.6-7 1.5v8.6a4.2 4.2 0 1 1-2-3.6V4.8c4.1.2 7.7-.7 11-2.8Z"/></svg></span>
+      <span class="social-name">TikTok</span>
+
+    </a>
+
+    <!-- YOUTUBE -->
+
+    <div class="social-card" data-popup>
+
+      <button class="social glass social-trigger" aria-expanded="false">
+        <span class="social-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.2 3.6-6.2 3.6Z"/></svg></span>
+        <span class="social-name">YouTube</span>
+        <span class="social-status">Tap to view</span>
+      </button>
+
+      <div class="bubble-menu">
+
+        <div class="bubble-status">
+          <span class="bubble-icon">🔔</span>
+          <span>
+            <strong>Update in Future</strong><br>
+            Coming soon!
+          </span>
+        </div>
+
+        <button class="bubble-close" type="button">Close ×</button>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section reveal" id="contact">
+
+  <div class="section-title">
+    <span>03 / SAY HELLO</span>
+    <h2>Contact Me</h2>
+    <p style="color:#a7abc0;margin-top:10px">
+      Choose your preferred way to contact me.
+    </p>
+  </div>
+
+  <div class="contact-grid">
+
+    <!-- EMAIL OPTIONS -->
+
+    <div class="contact-box glass">
+
+      <h3>✉ Email Contact</h3>
+
+      <p class="contact-description">
+        Select an email option below.
+      </p>
+
+      <div class="contact-options">
+
+        <!-- PERSONAL EMAIL -->
+
+        <div class="contact-option" data-popup>
+
+          <button class="contact-trigger" aria-expanded="false">
+
+            <span class="bubble-icon">👤</span>
+
+            <span>
+              <strong>Personal Email</strong>
+              <small>Send an email to my personal address</small>
+            </span>
+
+          </button>
+
+          <div class="bubble-menu">
+
+            <a class="bubble-link"
+              href="mailto:s.yuwakshans@gmail.com">
+
+              <span class="bubble-icon">✉</span>
+
+              <span>
+                <strong>Personal Email</strong><br>
+                s.yuwakshans@gmail.com
+              </span>
+
+            </a>
+
+            <button class="bubble-close" type="button">
+              Close ×
+            </button>
+
+          </div>
+        </div>
+
+        <!-- COMPANY EMAIL -->
+
+        <div class="contact-option" data-popup>
+
+          <button class="contact-trigger" aria-expanded="false">
+
+            <span class="bubble-icon">💼</span>
+
+            <span>
+              <strong>Company Email</strong>
+              <small>Official company contact</small>
+            </span>
+
+          </button>
+
+          <div class="bubble-menu">
+
+            <div class="bubble-status">
+
+              <span class="bubble-icon">🔔</span>
+
+              <span>
+                <strong>Update in Future</strong><br>
+                Company email coming soon!
+              </span>
+
+            </div>
+
+            <button class="bubble-close" type="button">
+              Close ×
+            </button>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- OTHER CONTACT OPTIONS -->
+
+    <div class="contact-box glass">
+
+      <h3>🌐 Other Ways to Connect</h3>
+
+      <p class="contact-description">
+        You can also reach me through these platforms.
+      </p>
+
+      <div class="contact-options">
+
+        <a class="other-contact"
+          href="https://wa.me/94789890427"
+          target="_blank" rel="noopener noreferrer">
+
+          <span class="bubble-icon">💬</span>
+
+          <span>
+            <strong>WhatsApp</strong>
+            <small>Chat with me on WhatsApp</small>
+          </span>
+
+        </a>
+
+        <a class="other-contact"
+          href="https://t.me/Yuwakshan"
+          target="_blank" rel="noopener noreferrer">
+
+          <span class="bubble-icon">✈️</span>
+
+          <span>
+            <strong>Telegram</strong>
+            <small>Connect through Telegram</small>
+          </span>
+
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+  <p>© 2026 <span class="footer-name">Yuwakshan</span>. All rights reserved by UNION CODE X</p>
+  <p style="margin-top:6px">Official Website</p>
+</footer>
+
+
+<!-- UNION AI FLOATING CHAT -->
+<button id="unionAIButton" type="button" aria-label="Open UNION AI chat" aria-expanded="false">
+  <span class="union-ai-dot"></span> UNION AI <span aria-hidden="true">✦</span>
+</button>
+
+<section id="unionAIWindow" aria-label="UNION AI chat" aria-hidden="true">
+  <div class="union-ai-head">
+    <div class="union-ai-brand">
+      <div class="union-ai-logo">U</div>
+      <div><strong>UNION AI</strong><small>English assistant · Version 3</small></div>
+    </div>
+    <div class="union-ai-actions">
+      <button id="unionAINew" type="button" title="Start a new chat" aria-label="Start a new chat">↻</button>
+      <button id="unionAIClose" type="button" title="Close chat" aria-label="Close chat">×</button>
+    </div>
+  </div>
+  <div class="union-ai-topline">Ask about Yuwakshan, this website, or its social links.</div>
+  <div id="unionAIMessages" aria-live="polite" aria-relevant="additions text"></div>
+  <div class="union-ai-suggestions">
+    <button type="button" data-union-prompt="Tell me about Yuwakshan">About Yuwakshan</button>
+    <button type="button" data-union-prompt="What can you do?">Capabilities</button>
+    <button type="button" data-union-prompt="Show me the social media links">Social links</button>
+    <button type="button" data-union-prompt="How can I contact Yuwakshan?">Contact</button>
+  </div>
+  <form class="union-ai-input-area" id="unionAIForm">
+    <input id="unionAIInput" type="text" placeholder="Ask UNION AI in English..." autocomplete="off" maxlength="600" aria-label="Message UNION AI">
+    <button id="unionAISend" type="submit" aria-label="Send message">➤</button>
+  </form>
+  <div class="union-ai-note">Test assistant · Replies are generated from built-in website information.</div>
+</section>
+
+<button class="scroll-top" id="scrollTop"
+  aria-label="Scroll to top">↑</button>
+
+<script>
+
+const $ = id => document.getElementById(id);
+
+/* MOBILE MENU */
+
+$("menuBtn").addEventListener("click", () => {
+
+  const open = $("navLinks").classList.toggle("open");
+
+  $("menuBtn").setAttribute("aria-expanded", String(open));
+
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+
+  link.addEventListener("click", () => {
+
+    $("navLinks").classList.remove("open");
+
+    $("menuBtn").setAttribute("aria-expanded", "false");
+
+  });
+
+});
+
+/* ANIMATED SUBTITLE */
+
+const phrases = [
+  "Welcome to Yuwakshan.",
+  "Physical Science Student.",
+  "A/L 2028 Batch.",
+  "Explore • Connect • Discover"
+];
+
+let phraseIndex = 0;
+
+setInterval(() => {
+
+  phraseIndex = (phraseIndex + 1) % phrases.length;
+
+  $("typing").textContent = phrases[phraseIndex];
+
+}, 2600);
+
+/* WATER BUBBLE POPUPS */
+
+const popupCards = document.querySelectorAll("[data-popup]");
+
+function closeAllPopups(except = null) {
+
+  popupCards.forEach(card => {
+
+    if (card === except) return;
+
+    card.classList.remove("is-open");
+
+    const trigger = card.querySelector(
+      ".social-trigger, .contact-trigger"
+    );
+
+    if (trigger) {
+      trigger.setAttribute("aria-expanded", "false");
+    }
+
+  });
+
+}
+
+popupCards.forEach(card => {
+
+  const trigger = card.querySelector(
+    ".social-trigger, .contact-trigger"
+  );
+
+  const closeButton = card.querySelector(".bubble-close");
+
+  trigger.addEventListener("click", () => {
+
+    const willOpen = !card.classList.contains("is-open");
+
+    closeAllPopups(card);
+
+    card.classList.toggle("is-open", willOpen);
+
+    trigger.setAttribute("aria-expanded", String(willOpen));
+
+  });
+
+  closeButton.addEventListener("click", () => {
+
+    card.classList.remove("is-open");
+
+    trigger.setAttribute("aria-expanded", "false");
+
+  });
+
+});
+
+/* CLICK OUTSIDE TO CLOSE */
+
+document.addEventListener("click", event => {
+
+  if (!event.target.closest("[data-popup]")) {
+    closeAllPopups();
+  }
+
+});
+
+/* ESCAPE TO CLOSE */
+
+document.addEventListener("keydown", event => {
+
+  if (event.key === "Escape") {
+    closeAllPopups();
+  }
+
+});
+
+/* SRI LANKA LIVE CLOCK */
+
+function updateSriLankaClock() {
+
+  const now = new Date();
+
+  const time = new Intl.DateTimeFormat("en-US", {
+
+    timeZone:"Asia/Colombo",
+    hour:"2-digit",
+    minute:"2-digit",
+    second:"2-digit",
+    hour12:true
+
+  }).format(now);
+
+  const parts = new Intl.DateTimeFormat("en-US", {
+
+    timeZone:"Asia/Colombo",
+    weekday:"long",
+    month:"long",
+    day:"2-digit",
+    year:"numeric"
+
+  }).formatToParts(now);
+
+  const getPart = type =>
+    parts.find(part => part.type === type)?.value || "";
+
+  const date =
+    `${getPart("weekday").toUpperCase()} | ` +
+    `${getPart("month").toUpperCase()} | ` +
+    `${getPart("day")} | ${getPart("year")}`;
+
+  if ($("navClockTime")) $("navClockTime").textContent = time;
+  if ($("navClockDate")) $("navClockDate").textContent = date;
+
+}
+
+updateSriLankaClock();
+
+setInterval(updateSriLankaClock, 1000);
+
+/* CURRENT YEAR */
+
+$("year").textContent = new Date().getFullYear();
+
+/* SCROLL TO TOP */
+
+window.addEventListener("scroll", () => {
+
+  $("scrollTop").classList.toggle(
+    "show",
+    window.scrollY > 450
+  );
+
+});
+
+$("scrollTop").addEventListener("click", () => {
+
+  window.scrollTo({
+    top:0,
+    behavior:"smooth"
+  });
+
+});
+
+/* SCROLL REVEAL */
+
+const revealElements = document.querySelectorAll(".reveal");
+
+if ("IntersectionObserver" in window) {
+
+  const observer = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+
+        entry.target.classList.add("visible");
+
+        observer.unobserve(entry.target);
+
+      }
+
+    });
+
+  }, {
+    threshold:0.12
+  });
+
+  revealElements.forEach(element => {
+    observer.observe(element);
+  });
+
+} else {
+
+  revealElements.forEach(element => {
+    element.classList.add("visible");
+  });
+
+}
+
+/* ACTIVE NAVIGATION */
+
+const sections = document.querySelectorAll(
+  "header[id], section[id]"
+);
+
+const navLinks = document.querySelectorAll(".nav-links a");
+
+if ("IntersectionObserver" in window) {
+
+  const sectionObserver = new IntersectionObserver(entries => {
+
+    entries.forEach(entry => {
+
+      if (entry.isIntersecting) {
+
+        navLinks.forEach(link => {
+
+          link.classList.toggle(
+            "active",
+            link.getAttribute("href") === "#" + entry.target.id
+          );
+
+        });
+
+      }
+
+    });
+
+  }, {
+    rootMargin:"-35% 0px -55% 0px"
+  });
+
+  sections.forEach(section => {
+    sectionObserver.observe(section);
+  });
+
+}
+
+
+
+/* ================= UNION AI VERSION 3 — SMART OFFLINE TEST ================= */
+const unionButton = $("unionAIButton");
+const unionWindow = $("unionAIWindow");
+const unionMessages = $("unionAIMessages");
+const unionInput = $("unionAIInput");
+const unionForm = $("unionAIForm");
+let unionReplyTimer = null;
+let unionHistory = [];
+let unionConversationContext = { topic: null, lastQuestion: "", lastAnswer: "" };
+
+function toggleUnionChat(open){
+  const isOpen = typeof open === "boolean" ? open : !unionWindow.classList.contains("open");
+  unionWindow.classList.toggle("open", isOpen);
+  unionWindow.setAttribute("aria-hidden", String(!isOpen));
+  unionButton.setAttribute("aria-expanded", String(isOpen));
+  if(isOpen) setTimeout(() => unionInput.focus(), 120);
+}
+unionButton.addEventListener("click", () => toggleUnionChat());
+$("unionAIClose").addEventListener("click", () => toggleUnionChat(false));
+
+function currentSriLankaTime(){
+  return new Intl.DateTimeFormat("en-US", {
+    timeZone:"Asia/Colombo", hour:"2-digit", minute:"2-digit", second:"2-digit", hour12:true
+  }).format(new Date());
+}
+function addUnionMessage(message, who){
+  const wrap = document.createElement("div");
+  wrap.className = "union-msg-wrap " + (who === "user" ? "user-wrap" : "bot-wrap");
+  const bubble = document.createElement("div");
+  bubble.className = "union-msg " + who;
+  bubble.textContent = message;
+  wrap.appendChild(bubble);
+  const meta = document.createElement("div");
+  meta.className = "union-msg-meta";
+  const time = document.createElement("span");
+  time.textContent = currentSriLankaTime();
+  meta.appendChild(time);
+  if(who === "bot"){
+    const copy = document.createElement("button");
+    copy.className = "union-copy";
+    copy.type = "button";
+    copy.textContent = "Copy reply";
+    copy.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(message);
+        copy.textContent = "Copied";
+        setTimeout(() => copy.textContent = "Copy reply", 1300);
+      } catch(error) { copy.textContent = "Select text to copy"; }
+    });
+    meta.appendChild(copy);
+  }
+  wrap.appendChild(meta);
+  unionMessages.appendChild(wrap);
+  unionMessages.scrollTop = unionMessages.scrollHeight;
+  return wrap;
+}
+function showUnionTyping(){
+  const typing = document.createElement("div");
+  typing.id = "unionAITyping";
+  typing.className = "union-typing";
+  typing.setAttribute("aria-label","UNION AI is thinking");
+  typing.innerHTML = "<i></i><i></i><i></i>";
+  unionMessages.appendChild(typing);
+  unionMessages.scrollTop = unionMessages.scrollHeight;
+}
+function hideUnionTyping(){ const node = $("unionAITyping"); if(node) node.remove(); }
+
+function unionNormalize(value){
+  return String(value || "").toLowerCase()
+    .replace(/[’']/g, "")
+    .replace(/[^a-z0-9+*/().:%\s?-]/g, " ")
+    .replace(/\s+/g, " ").trim();
+}
+function unionHas(q, list){ return list.some(term => q.includes(term)); }
+function unionStarts(q, list){ return list.some(term => q.startsWith(term)); }
+
+const UNION_KNOWLEDGE = {
+  profile: "Yuwakshan is introduced on this website as a Physical Science student from Sri Lanka in the A/L 2028 batch.",
+  website: "This is Yuwakshan's official personal website. Its main sections are Home, About, Social Media and Contact. The Home section includes a profile introduction and a live Sri Lanka clock.",
+  contact: "Published contact links:\n\nWhatsApp: https://wa.me/94789890427\nPersonal email: s.yuwakshans@gmail.com\nTelegram: https://t.me/Yuwakshan",
+  instagram: "Instagram accounts listed on the website:\n\nPersonal: https://www.instagram.com/yuwakshan\nOfficial: https://www.instagram.com/s.yuwakshan\nCompany: https://www.instagram.com/unioncodex",
+  social: "Social links listed on the website:\n\nInstagram – Personal: https://www.instagram.com/yuwakshan\nInstagram – Official: https://www.instagram.com/s.yuwakshan\nInstagram – Company: https://www.instagram.com/unioncodex\nWhatsApp: https://wa.me/94789890427\nTelegram: https://t.me/Yuwakshan\nX: https://x.com/Yuwakshan\nTikTok: https://www.tiktok.com/@universe0318\nFacebook and YouTube are marked as coming soon."
+};
+
+// Safe calculator: parses arithmetic only; never runs user-supplied JavaScript.
+function unionCalculate(source){
+  const input = source.replace(/\s+/g, "");
+  if(!input || !/^[0-9.+*/()%\-]+$/.test(input)) return null;
+  let i = 0;
+  function factor(){
+    if(input[i] === "+"){ i++; return factor(); }
+    if(input[i] === "-"){ i++; return -factor(); }
+    if(input[i] === "("){
+      i++; const value = expr();
+      if(input[i] !== ")") throw Error("bracket");
+      i++; return value;
+    }
+    const match = input.slice(i).match(/^(?:\d+\.?\d*|\.\d+)/);
+    if(!match) throw Error("number");
+    i += match[0].length;
+    return Number(match[0]);
+  }
+  function term(){
+    let value = factor();
+    while(["*","/","%"].includes(input[i])){
+      const op = input[i++], next = factor();
+      if((op === "/" || op === "%") && next === 0) throw Error("zero");
+      value = op === "*" ? value * next : op === "/" ? value / next : value % next;
+    }
+    return value;
+  }
+  function expr(){
+    let value = term();
+    while(input[i] === "+" || input[i] === "-"){
+      const op = input[i++], next = term();
+      value = op === "+" ? value + next : value - next;
+    }
+    return value;
+  }
+  try {
+    const result = expr();
+    return i === input.length && Number.isFinite(result) ? Number(result.toFixed(8)) : null;
+  } catch(error) { return null; }
+}
+
+const UNION_FACTS = [
+  {keys:["photosynthesis","photosynthesis meaning"], answer:"Photosynthesis is the process by which green plants use light energy to make glucose from carbon dioxide and water. Oxygen is released as a by-product. In simple form:\n\nCarbon dioxide + water + light energy → glucose + oxygen\n\nChlorophyll helps absorb the light energy."},
+  {keys:["newton first law","first law of motion","law of inertia"], answer:"Newton's First Law says that an object remains at rest, or continues moving at constant velocity in a straight line, unless acted on by a net external force. This tendency to resist a change in motion is called inertia."},
+  {keys:["newton second law","second law of motion"], answer:"Newton's Second Law links net force, mass and acceleration:\n\nF = ma\n\nNet force = mass × acceleration. For a fixed mass, a larger net force produces a larger acceleration."},
+  {keys:["newton third law","third law of motion"], answer:"Newton's Third Law says that forces occur in pairs: if object A exerts a force on object B, object B simultaneously exerts an equal-magnitude force in the opposite direction on object A. The pair acts on two different objects."},
+  {keys:["gravity","gravitational force"], answer:"Gravity is the attractive interaction between objects with mass. Near Earth's surface it gives freely falling objects an acceleration of about 9.8 m/s², ignoring air resistance."},
+  {keys:["atom","atomic structure"], answer:"An atom has a small central nucleus containing protons and neutrons, with electrons occupying regions around the nucleus. Protons have positive charge, electrons negative charge, and neutrons no electric charge."},
+  {keys:["acid and base","acids and bases","what is an acid","what is a base"], answer:"In the Brønsted–Lowry model, an acid donates a proton (H⁺), while a base accepts a proton. In water, pH below 7 is acidic, pH 7 is neutral, and pH above 7 is basic at about room temperature."},
+  {keys:["speed and velocity","difference between speed and velocity"], answer:"Speed is the rate of distance travelled and has magnitude only. Velocity is the rate of change of displacement and includes direction. Average speed = total distance ÷ total time."},
+  {keys:["kinetic energy","potential energy"], answer:"Kinetic energy is energy due to motion: KE = ½mv². Gravitational potential energy near Earth's surface is often written as GPE = mgh, relative to a chosen reference level."},
+  {keys:["electric current","current in physics"], answer:"Electric current is the rate of flow of electric charge. Its SI unit is the ampere (A). For a steady current, I = Q/t, where Q is charge and t is time."},
+  {keys:["ohms law","ohm law"], answer:"Ohm's Law states that, for an ohmic conductor at constant physical conditions, voltage is proportional to current: V = IR. V is voltage, I is current and R is resistance."},
+  {keys:["water formula","chemical formula of water"], answer:"The chemical formula of water is H₂O. Each water molecule contains two hydrogen atoms bonded to one oxygen atom."},
+  {keys:["solar system","planets"], answer:"The eight planets in order from the Sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."},
+  {keys:["capital of sri lanka"], answer:"Sri Jayawardenepura Kotte is the legislative capital of Sri Lanka. Colombo is the country's major commercial centre."},
+  {keys:["capital of netherlands"], answer:"Amsterdam is the capital of the Netherlands. The Dutch government and parliament are based in The Hague."}
+];
+
+function unionExplainMath(q){
+  const m = q.match(/(?:solve|calculate|what is|work out)?\s*(-?\d+(?:\.\d+)?\s*[+\-*/%]\s*-?\d+(?:\.\d+)?(?:\s*[+\-*/%]\s*-?\d+(?:\.\d+)?)*)\s*\??$/);
+  if(!m) return null;
+  const result = unionCalculate(m[1]);
+  if(result === null) return null;
+  return `Let's work it out:\n\n${m[1]} = ${result}\n\nAnswer: ${result}\n\nThis test calculator follows the usual order of operations: brackets, multiplication/division, then addition/subtraction.`;
+}
+
+function getUnionReply(raw){
+  const q = unionNormalize(raw);
+  const original = raw.trim();
+  const mathAnswer = unionExplainMath(q);
+  if(mathAnswer) return mathAnswer;
+
+  const shortFollowup = q.length < 45 && unionConversationContext.topic;
+  if(shortFollowup && unionHas(q,["tell me more","more details","explain more","why","how so","continue"])){
+    const topic = unionConversationContext.topic;
+    if(topic === "profile") return UNION_KNOWLEDGE.profile + "\n\nThe website also lists the education field as Physical Science and the batch as A/L 2028.";
+    if(topic === "website") return UNION_KNOWLEDGE.website + "\n\nUse the navigation bar to move between the sections.";
+    if(topic === "social") return UNION_KNOWLEDGE.social;
+    if(topic === "science") return "I can explain a science topic in a simple way, give a definition, or show a basic formula. Please name the exact topic so I don't guess what you mean.";
+  }
+
+  if(unionHas(q,["hello","hi","hey","good morning","good afternoon","good evening"]))
+    return "Hello! Welcome to UNION AI. I can chat, explain selected school-level topics, help with simple writing, solve basic calculations and guide you around Yuwakshan's website. What would you like to explore?";
+  if(unionHas(q,["how are you","how is it going"]))
+    return "I'm running normally and ready to help. What would you like to talk about?";
+  if(unionHas(q,["who are you","your name","what are you","are you an ai","are you a bot"]))
+    return "I'm UNION AI, the assistant built into Yuwakshan's website. Version 3 has improved topic matching, a small knowledge base, conversation context, writing helpers and a calculator. I'm still an offline test program, not a live large language model.";
+  if(unionHas(q,["what can you do","your abilities","capabilities","features","help me","help"]))
+    return "Here's what I can do in this Version 3 test:\n\n1. Website guide – answer about Yuwakshan, sections and published links.\n2. Knowledge answers – explain selected Physics, Chemistry, Biology and general knowledge topics.\n3. Study support – give definitions, formulas and short explanations.\n4. Calculator – solve supported arithmetic expressions.\n5. Writing help – draft short messages, captions and simple paragraphs.\n6. Conversation – remember the recent topic for some follow-up questions.\n\nLimit: I use a fixed local knowledge base and programmed rules. I cannot independently learn, browse the web or answer every new question like ChatGPT.";
+  if(unionHas(q,["yuwakshan","about me","about him","profile","who is he","who is yuwakshan"])){
+    unionConversationContext.topic = "profile";
+    return UNION_KNOWLEDGE.profile + "\n\nWould you like to know about education, social media or contact details?";
+  }
+  if(unionHas(q,["website","this site","this page","homepage","webpage"])){
+    unionConversationContext.topic = "website";
+    return UNION_KNOWLEDGE.website;
+  }
+  if(unionHas(q,["contact","whatsapp","email address","phone number","reach him","get in touch"])){
+    unionConversationContext.topic = "contact";
+    return UNION_KNOWLEDGE.contact;
+  }
+  if(unionHas(q,["instagram","insta"])){ unionConversationContext.topic="social"; return UNION_KNOWLEDGE.instagram; }
+  if(unionHas(q,["social media","all links","social links","platforms","accounts"])){ unionConversationContext.topic="social"; return UNION_KNOWLEDGE.social; }
+  if(unionHas(q,["facebook","fb"])) return "The Facebook card is present in the Social Media section, but the website currently marks it as coming soon. I don't have a confirmed Facebook URL.";
+  if(unionHas(q,["telegram"])) return "Telegram profile: https://t.me/Yuwakshan";
+  if(unionHas(q,["youtube"])) return "The YouTube card is present in the Social Media section, but its link is marked as coming soon.";
+  if(unionHas(q,["tiktok"])) return "TikTok profile: https://www.tiktok.com/@universe0318";
+  if(unionHas(q,["twitter","x.com","x profile"])) return "X profile: https://x.com/Yuwakshan";
+  if(unionHas(q,["time","clock","date","timezone","time zone"])) return `The website clock uses Sri Lanka Standard Time (Asia/Colombo).\n\nCurrent Sri Lanka time: ${currentSriLankaTime()}`;
+  if(unionHas(q,["education","study","student","a l 2028","al 2028","batch"])) return "The website lists Yuwakshan as a Physical Science student from Sri Lanka in the A/L 2028 batch. It does not publish a detailed timetable or exam results.";
+  if(unionHas(q,["who made you","who created you","who built you"])) return "I'm the UNION AI test assistant integrated into Yuwakshan's website. This demo is built with front-end HTML, CSS and JavaScript.";
+  if(unionHas(q,["thank you","thanks","appreciate"])) return "You're welcome! Feel free to ask another question.";
+  if(unionHas(q,["bye","goodbye","see you","talk later"])) return "Thanks for trying UNION AI. Have a great day!";
+  if(unionHas(q,["joke","make me laugh"])) return "Why did the developer go broke? Because they used up all their cache!";
+
+  for(const item of UNION_FACTS){
+    if(item.keys.some(key => q.includes(key))){
+      unionConversationContext.topic = "science";
+      return item.answer + "\n\nWould you like a simpler explanation or an example?";
+    }
+  }
+
+  if(unionHas(q,["define ","definition of ","meaning of "])){
+    const subject = original.replace(/^(please )?(define|what is the meaning of|meaning of|definition of)\s*/i,"").replace(/[?!.]+$/,"").trim();
+    if(subject) return `I can try to explain "${subject}", but this exact term is not in my offline knowledge list yet. If you share the subject or a little context, I can give a more focused test explanation.`;
+  }
+  if(unionHas(q,["write a","draft a","make a caption","write me","create a message"])){
+    if(unionHas(q,["birthday"])) return "Happy Birthday! Wishing you a wonderful year filled with happiness, good health, new opportunities and success. Have an amazing day!";
+    if(unionHas(q,["thank you","thanks"])) return "Thank you for your support. I truly appreciate your time, kindness and encouragement.";
+    if(unionHas(q,["welcome"])) return "Welcome! We're glad to have you here. Feel free to explore and connect with us.";
+    return "I can help draft a short message. Tell me who it is for and the main point you want to communicate, and I'll shape it into a clear draft.";
+  }
+  if(unionHas(q,["translate","translation"])) return "I can only handle a few programmed English responses in this offline test. For a reliable translation, provide the exact text and target language; this demo may still have limited coverage.";
+  if(unionHas(q,["what is new","new update","version 3","updated"])) return "Version 3 adds broader topic matching, selected school-level knowledge, clearer step-by-step arithmetic explanations, short writing templates, follow-up context and more transparent fallback answers. It remains an offline rules-based demo.";
+  if(unionHas(q,["open home","go home","home section"])) return "Select Home in the navigation bar to return to the top of the website.";
+  if(unionHas(q,["open about","about section"])) return "Select About in the navigation bar to view Yuwakshan's profile information.";
+  if(unionHas(q,["open social","social section"])) return "Select Social in the navigation bar to view the listed social platforms.";
+  if(unionHas(q,["open contact","contact section"])) return "Select Contact in the navigation bar to view the published contact options.";
+
+  return "I don't have a verified answer for that question in my current offline knowledge base. I don't want to invent facts.\n\nTry asking about Yuwakshan's website, a listed social link, a basic calculation, or a supported school-level topic such as Newton's laws, photosynthesis, atoms, Ohm's Law or kinetic energy.\n\nFor open-ended ChatGPT-level thinking and up-to-date knowledge, this demo would need a secure AI backend.";
+}
+
+function sendUnionMessage(message){
+  const cleanMessage = message.trim();
+  if(!cleanMessage) return;
+  addUnionMessage(cleanMessage,"user");
+  unionHistory.push({role:"user",content:cleanMessage});
+  unionInput.value = "";
+  $("unionAISend").disabled = true;
+  showUnionTyping();
+  if(unionReplyTimer) clearTimeout(unionReplyTimer);
+  unionReplyTimer = setTimeout(() => {
+    hideUnionTyping();
+    const reply = getUnionReply(cleanMessage);
+    addUnionMessage(reply,"bot");
+    unionHistory.push({role:"assistant",content:reply});
+    unionHistory = unionHistory.slice(-16);
+    unionConversationContext.lastQuestion = cleanMessage;
+    unionConversationContext.lastAnswer = reply;
+    $("unionAISend").disabled = false;
+    if(unionWindow.classList.contains("open")) unionInput.focus();
+  }, 500 + Math.min(cleanMessage.length * 4, 700));
+}
+unionForm.addEventListener("submit", event => {
+  event.preventDefault();
+  sendUnionMessage(unionInput.value);
+});
+document.querySelectorAll("[data-union-prompt]").forEach(button => {
+  button.addEventListener("click", () => sendUnionMessage(button.dataset.unionPrompt));
+});
+$("unionAINew").addEventListener("click", () => {
+  if(unionReplyTimer) clearTimeout(unionReplyTimer);
+  unionReplyTimer = null;
+  hideUnionTyping();
+  $("unionAISend").disabled = false;
+  unionMessages.innerHTML = "";
+  unionHistory = [];
+  unionConversationContext = { topic:null, lastQuestion:"", lastAnswer:"" };
+  addUnionMessage("New chat started. Hello! What would you like to explore?","bot");
+  unionInput.focus();
+});
+addUnionMessage("Hello! I'm UNION AI — Version 3. I can help with website information, selected school-level topics, simple writing and calculations. I'm an offline test assistant, so I'll be clear when I don't know something. What can I help you with?","bot");
+document.addEventListener("keydown", event => {
+  if(event.key === "Escape" && unionWindow.classList.contains("open")) toggleUnionChat(false);
+});
+
+</script>
+
+</body>
+</html>
