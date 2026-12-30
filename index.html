@@ -671,7 +671,7 @@ img {
   font-size:11px;
 }
 
-/* CLOCK — the live clock is displayed only in the navigation bar */
+/* CLOCK */
 
 .clock-box {
   text-align:center;
@@ -892,41 +892,89 @@ footer {
 }
 
 
-/* FINAL RESPONSIVE AND INTERACTION POLISH */
-.navbar { min-height:62px; }
-.nav-live-clock { flex-shrink:0; }
-.social, .contact-trigger, .other-contact { -webkit-tap-highlight-color:transparent; }
-.social:focus-visible, .contact-trigger:focus-visible, .bubble-close:focus-visible {
-  outline:2px solid var(--cyan); outline-offset:3px;
+/* ================= VERSION 4 VISUAL POLISH ================= */
+:root{--surface-strong:rgba(15,20,43,.88);--glow:0 18px 55px rgba(0,0,0,.28)}
+body{background-attachment:fixed}
+.navbar{backdrop-filter:blur(22px) saturate(145%);box-shadow:0 12px 40px #0002}
+.logo{letter-spacing:1.4px;text-shadow:0 0 18px #00d9ff55}
+.nav-live-clock{padding:7px 13px;border:1px solid #ffffff16;border-radius:13px;background:linear-gradient(120deg,#00d9ff0d,#a855f70d)}
+.nav-live-time{font-variant-numeric:tabular-nums;letter-spacing:.7px}
+.hero{min-height:100vh;display:grid;place-items:center;padding-top:115px;padding-bottom:70px}
+.hero-content{width:min(900px,100%);margin:auto}
+.profile{filter:drop-shadow(0 0 22px #00d9ff30)}
+.profile img{transition:transform .45s ease,filter .45s ease}
+.profile:hover img{transform:scale(1.035);filter:saturate(1.15)}
+.section{scroll-margin-top:105px}
+.section-title h2{letter-spacing:-.7px}
+.glass,.social,.info{backdrop-filter:blur(18px);box-shadow:var(--glow)}
+.social-card,.info,.about-img{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.social-card:hover,.info:hover,.about-img:hover{transform:translateY(-4px);border-color:#00eaff65;box-shadow:0 15px 40px #00d9ff12}
+.btn{transition:transform .2s ease,box-shadow .2s ease,background .2s ease}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 26px #00d9ff22}
+#unionAIWindow{width:min(420px,calc(100vw - 28px));height:min(640px,calc(100vh - 155px));border-radius:25px;background:rgba(8,12,30,.97);box-shadow:0 25px 85px #000b,0 0 38px #00d9ff18}
+.union-ai-head{padding:16px 17px}
+.union-ai-logo{box-shadow:0 0 22px #00c8e855}
+.union-ai-topline{padding:9px 15px;color:#aab5cd;font-size:11px;border-bottom:1px solid #ffffff0d}
+.union-ai-language{display:flex;align-items:center;gap:8px;padding:8px 14px;border-bottom:1px solid #ffffff0d;background:#ffffff05}
+.union-ai-language label{font-size:11px;color:#aab5cd;white-space:nowrap}
+#unionAILanguage{min-width:0;flex:1;padding:7px 9px;border:1px solid #ffffff20;border-radius:9px;background:#111a33;color:#edf4ff;font:inherit;font-size:12px;outline:none}
+#unionAILanguage:focus{border-color:var(--cyan)}
+.union-msg-wrap{display:flex;flex-direction:column;max-width:100%;gap:4px}
+.union-msg-wrap.user-wrap{align-items:flex-end}
+.union-msg-wrap.bot-wrap{align-items:flex-start}
+.union-msg-meta{display:flex;align-items:center;gap:9px;color:#7e8ba7;font-size:10px;padding:0 4px}
+.union-copy{border:0;background:transparent;color:#7ecff0;font-size:10px;padding:0}
+.union-copy:hover{color:#fff}
+.union-ai-suggestions{padding:9px 12px}
+.union-ai-suggestions button{border:1px solid #ffffff18;background:#ffffff08;color:#cbd8ef;border-radius:999px;padding:7px 10px;font-size:11px;transition:.2s}
+.union-ai-suggestions button:hover{border-color:#00d9ff75;background:#00d9ff12}
+.union-ai-input-area{margin:8px 12px 5px;padding:6px;border:1px solid #ffffff20;border-radius:15px;background:#ffffff09}
+#unionAIInput{min-width:0}
+#unionAISend{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,#00bfe9,#7545e8)}
+.union-ai-note{text-align:center;padding:5px 8px 10px;color:#7f8ba5;font-size:9px}
+.union-typing{display:flex;gap:4px;align-items:center;padding:11px 13px;border:1px solid #ffffff12;background:#ffffff0c;border-radius:14px;width:max-content}
+.union-typing i{width:5px;height:5px;border-radius:50%;background:#83dfff;animation:unionDot 1s infinite ease-in-out}
+.union-typing i:nth-child(2){animation-delay:.15s}.union-typing i:nth-child(3){animation-delay:.3s}
+@keyframes unionDot{0%,60%,100%{opacity:.35;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}
+#siteProgress{position:fixed;top:0;left:0;height:3px;width:0;z-index:2000;background:linear-gradient(90deg,#00eaff,#8655ff,#ff42c6);box-shadow:0 0 12px #00eaff80}
+@media(max-width:700px){.navbar{width:calc(100% - 20px);top:9px}.nav-live-clock{margin-left:auto;margin-right:10px;padding:5px 8px}.nav-live-date{font-size:8px}.nav-live-time{font-size:11px}.hero{padding-top:120px}.section{padding-left:18px;padding-right:18px}#unionAIWindow{bottom:132px;height:min(620px,calc(100vh - 150px))}}
+@media(prefers-reduced-motion:reduce){.profile img,.social-card,.info,.about-img,.btn{transition:none!important}}
+
+
+/* ================= FINAL SITE POLISH ================= */
+.clock-box{display:none!important}
+.nav-live-clock{order:2;flex:0 0 auto;margin-left:auto;margin-right:14px;min-width:170px;padding:8px 13px;border:1px solid rgba(0,225,255,.2);border-radius:14px;background:linear-gradient(125deg,rgba(0,217,255,.10),rgba(130,75,255,.10));box-shadow:inset 0 1px 0 #ffffff0c,0 8px 24px #0002}
+.nav-live-time{font-size:14px;text-shadow:0 0 12px #00d9ff55}
+.nav-live-date{font-size:9px}
+.nav-links{order:3}
+.menu-btn{order:4}
+.navbar{gap:12px}
+footer{position:relative;overflow:hidden;padding:28px 18px 25px!important;text-align:center;border-top:1px solid #ffffff18;background:linear-gradient(120deg,rgba(4,10,26,.96),rgba(14,12,38,.96))}
+footer:before{content:"";position:absolute;top:0;left:15%;width:70%;height:1px;background:linear-gradient(90deg,transparent,#00d9ff,#9a63ff,#ff58c8,transparent);opacity:.8}
+footer p:first-child{font-size:13px;letter-spacing:.35px;color:#c5cde0}
+footer .footer-name{font-weight:900;color:#eafaff;text-shadow:0 0 12px #00d9ff55}
+footer p:last-child{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#7f8ba5}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.show{opacity:1;transform:translateY(0)}
+.section-title,.hero-content{animation:siteFadeUp .8s both}
+@keyframes siteFadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+#unionAIButton{animation:aiFloat 4s ease-in-out infinite}
+@keyframes aiFloat{0%,100%{box-shadow:0 8px 30px #00d9ff35}50%{box-shadow:0 10px 38px #8655ff65}}
+@media(max-width:700px){
+ .navbar{display:flex;flex-wrap:nowrap;gap:7px;padding:8px 10px}
+ .logo{font-size:17px;flex:0 0 auto}
+ .nav-live-clock{min-width:0;margin-left:auto;margin-right:2px;padding:5px 8px;gap:0}
+ .nav-live-time{font-size:11px}.nav-live-date{font-size:7px;letter-spacing:.6px}
+ .menu-btn{flex:0 0 auto}
+ .nav-links{order:5}
 }
-.bubble-menu { z-index:30; }
-footer p:first-child { color:#aeb4ca; letter-spacing:.2px; }
-footer .footer-name { text-shadow:0 0 14px #00eaff55; }
-#unionAIButton { animation:unionFloat 3.8s ease-in-out infinite; }
-@keyframes unionFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-5px)} }
-#unionAIButton:hover { animation-play-state:paused; }
-@media(max-width:850px) {
-  .navbar { gap:8px; }
-  .nav-live-clock { margin-left:auto; margin-right:4px; padding:3px 8px; }
-  .nav-live-time { font-size:12px; }
-  .nav-live-date { font-size:8px; letter-spacing:.65px; }
-}
-@media(max-width:420px) {
-  .navbar { width:calc(100% - 16px); padding:9px 10px; }
-  .logo { font-size:16px; }
-  .nav-live-clock { padding:2px 6px; }
-  .nav-live-time { font-size:11px; letter-spacing:0; }
-  .nav-live-date { max-width:120px; overflow:hidden; text-overflow:ellipsis; }
-  .menu-btn { padding:6px 9px; font-size:19px; }
-}
-@media(prefers-reduced-motion:reduce) {
-  #unionAIButton { animation:none; }
-}
+@media(prefers-reduced-motion:reduce){.reveal,.hero-content,.section-title,#unionAIButton{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
 </style>
 </head>
 
 <body>
+<div id="siteProgress" aria-hidden="true"></div>
 
 <div id="particles" aria-hidden="true">
   <i class="spark"></i>
@@ -985,10 +1033,6 @@ footer .footer-name { text-shadow:0 0 14px #00eaff55; }
       <a class="btn primary" href="#about">Explore My Website ↗</a>
       <a class="btn" href="#contact">Contact Me ✉</a>
     </div>
-      <div class="clock-date" id="clockDate">LOADING DATE</div>
-      <div class="clock-date">SRI LANKA STANDARD TIME</div>
-    </div>
-
   </div>
 
 </header>
@@ -1339,9 +1383,8 @@ footer .footer-name { text-shadow:0 0 14px #00eaff55; }
 <!-- FOOTER -->
 
 <footer>
-  <p>© 2026 <span class="footer-name">Yuwakshan</span>. All rights reserved by UNION CODE X</p>
-  <p style="margin-top:6px">Official Website</p>
-</footer>
+    <p>© <span id="year"></span> <span class="footer-name">Yuwakshan</span>. All rights reserved by UNION CODE X</p>
+  </footer>
 
 
 <!-- UNION AI FLOATING CHAT -->
@@ -1353,14 +1396,31 @@ footer .footer-name { text-shadow:0 0 14px #00eaff55; }
   <div class="union-ai-head">
     <div class="union-ai-brand">
       <div class="union-ai-logo">U</div>
-      <div><strong>UNION AI</strong><small>English assistant · Version 3</small></div>
+      <div><strong>UNION AI</strong><small>Multilingual assistant · Version 4</small></div>
     </div>
     <div class="union-ai-actions">
       <button id="unionAINew" type="button" title="Start a new chat" aria-label="Start a new chat">↻</button>
       <button id="unionAIClose" type="button" title="Close chat" aria-label="Close chat">×</button>
     </div>
   </div>
-  <div class="union-ai-topline">Ask about Yuwakshan, this website, or its social links.</div>
+  <div class="union-ai-topline">Multilingual assistant · Choose a language or use Auto detect.</div>
+  <div class="union-ai-language">
+    <label for="unionAILanguage">Reply language</label>
+    <select id="unionAILanguage" aria-label="Choose UNION AI reply language">
+      <option value="auto">Auto detect</option>
+      <option value="en">English</option>
+      <option value="ta">தமிழ் — Tamil</option>
+      <option value="si">සිංහල — Sinhala</option>
+      <option value="hi">हिन्दी — Hindi</option>
+      <option value="nl">Nederlands — Dutch</option>
+      <option value="es">Español — Spanish</option>
+      <option value="fr">Français — French</option>
+      <option value="de">Deutsch — German</option>
+      <option value="ar">العربية — Arabic</option>
+      <option value="zh">中文 — Chinese</option>
+      <option value="ja">日本語 — Japanese</option>
+    </select>
+  </div>
   <div id="unionAIMessages" aria-live="polite" aria-relevant="additions text"></div>
   <div class="union-ai-suggestions">
     <button type="button" data-union-prompt="Tell me about Yuwakshan">About Yuwakshan</button>
@@ -1369,10 +1429,10 @@ footer .footer-name { text-shadow:0 0 14px #00eaff55; }
     <button type="button" data-union-prompt="How can I contact Yuwakshan?">Contact</button>
   </div>
   <form class="union-ai-input-area" id="unionAIForm">
-    <input id="unionAIInput" type="text" placeholder="Ask UNION AI in English..." autocomplete="off" maxlength="600" aria-label="Message UNION AI">
+    <input id="unionAIInput" type="text" placeholder="Write in any supported language..." autocomplete="off" maxlength="600" aria-label="Message UNION AI">
     <button id="unionAISend" type="submit" aria-label="Send message">➤</button>
   </form>
-  <div class="union-ai-note">Test assistant · Replies are generated from built-in website information.</div>
+  <div class="union-ai-note">Offline multilingual test · Answers are limited to built-in knowledge.</div>
 </section>
 
 <button class="scroll-top" id="scrollTop"
@@ -1381,6 +1441,16 @@ footer .footer-name { text-shadow:0 0 14px #00eaff55; }
 <script>
 
 const $ = id => document.getElementById(id);
+
+/* Reading progress indicator */
+function updateSiteProgress(){
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const percent = max > 0 ? (window.scrollY / max) * 100 : 0;
+  $("siteProgress").style.width = percent + "%";
+}
+window.addEventListener("scroll", updateSiteProgress, {passive:true});
+window.addEventListener("resize", updateSiteProgress);
+updateSiteProgress();
 
 /* MOBILE MENU */
 
@@ -1531,8 +1601,8 @@ function updateSriLankaClock() {
     `${getPart("month").toUpperCase()} | ` +
     `${getPart("day")} | ${getPart("year")}`;
 
-  if ($("navClockTime")) $("navClockTime").textContent = time;
-  if ($("navClockDate")) $("navClockDate").textContent = date;
+  $("navClockTime").textContent = time;
+  $("navClockDate").textContent = date;
 
 }
 
@@ -1641,275 +1711,151 @@ if ("IntersectionObserver" in window) {
 
 
 
-/* ================= UNION AI VERSION 3 — SMART OFFLINE TEST ================= */
-const unionButton = $("unionAIButton");
-const unionWindow = $("unionAIWindow");
-const unionMessages = $("unionAIMessages");
-const unionInput = $("unionAIInput");
-const unionForm = $("unionAIForm");
-let unionReplyTimer = null;
-let unionHistory = [];
-let unionConversationContext = { topic: null, lastQuestion: "", lastAnswer: "" };
+/* ================= UNION AI VERSION 4 — MULTILINGUAL OFFLINE TEST ================= */
+const unionButton=$("unionAIButton"), unionWindow=$("unionAIWindow"),
+unionMessages=$("unionAIMessages"), unionInput=$("unionAIInput"),
+unionForm=$("unionAIForm"), unionLanguage=$("unionAILanguage");
+let unionReplyTimer=null, unionHistory=[], unionTopic=null;
 
 function toggleUnionChat(open){
-  const isOpen = typeof open === "boolean" ? open : !unionWindow.classList.contains("open");
-  unionWindow.classList.toggle("open", isOpen);
-  unionWindow.setAttribute("aria-hidden", String(!isOpen));
-  unionButton.setAttribute("aria-expanded", String(isOpen));
-  if(isOpen) setTimeout(() => unionInput.focus(), 120);
+  const yes=typeof open==="boolean"?open:!unionWindow.classList.contains("open");
+  unionWindow.classList.toggle("open",yes);
+  unionWindow.setAttribute("aria-hidden",String(!yes));
+  unionButton.setAttribute("aria-expanded",String(yes));
+  if(yes)setTimeout(()=>unionInput.focus(),100);
 }
-unionButton.addEventListener("click", () => toggleUnionChat());
-$("unionAIClose").addEventListener("click", () => toggleUnionChat(false));
+unionButton.addEventListener("click",()=>toggleUnionChat());
+$("unionAIClose").addEventListener("click",()=>toggleUnionChat(false));
 
-function currentSriLankaTime(){
-  return new Intl.DateTimeFormat("en-US", {
-    timeZone:"Asia/Colombo", hour:"2-digit", minute:"2-digit", second:"2-digit", hour12:true
-  }).format(new Date());
+function unionNow(){
+ return new Intl.DateTimeFormat("en-US",{timeZone:"Asia/Colombo",hour:"2-digit",minute:"2-digit",second:"2-digit",hour12:true}).format(new Date());
 }
-function addUnionMessage(message, who){
-  const wrap = document.createElement("div");
-  wrap.className = "union-msg-wrap " + (who === "user" ? "user-wrap" : "bot-wrap");
-  const bubble = document.createElement("div");
-  bubble.className = "union-msg " + who;
-  bubble.textContent = message;
-  wrap.appendChild(bubble);
-  const meta = document.createElement("div");
-  meta.className = "union-msg-meta";
-  const time = document.createElement("span");
-  time.textContent = currentSriLankaTime();
-  meta.appendChild(time);
-  if(who === "bot"){
-    const copy = document.createElement("button");
-    copy.className = "union-copy";
-    copy.type = "button";
-    copy.textContent = "Copy reply";
-    copy.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(message);
-        copy.textContent = "Copied";
-        setTimeout(() => copy.textContent = "Copy reply", 1300);
-      } catch(error) { copy.textContent = "Select text to copy"; }
-    });
-    meta.appendChild(copy);
-  }
-  wrap.appendChild(meta);
-  unionMessages.appendChild(wrap);
-  unionMessages.scrollTop = unionMessages.scrollHeight;
-  return wrap;
+function unionAddMessage(message,who){
+ const wrap=document.createElement("div");
+ wrap.className="union-msg-wrap "+(who==="user"?"user-wrap":"bot-wrap");
+ const bubble=document.createElement("div");bubble.className="union-msg "+who;bubble.textContent=message;wrap.appendChild(bubble);
+ const meta=document.createElement("div");meta.className="union-msg-meta";
+ const time=document.createElement("span");time.textContent=unionNow();meta.appendChild(time);
+ if(who==="bot"){
+  const copy=document.createElement("button");copy.type="button";copy.className="union-copy";copy.textContent="Copy";
+  copy.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(message);copy.textContent="Copied";setTimeout(()=>copy.textContent="Copy",1200)}catch(e){copy.textContent="Copy unavailable"}});
+  meta.appendChild(copy);
+ }
+ wrap.appendChild(meta);unionMessages.appendChild(wrap);unionMessages.scrollTop=unionMessages.scrollHeight;
 }
-function showUnionTyping(){
-  const typing = document.createElement("div");
-  typing.id = "unionAITyping";
-  typing.className = "union-typing";
-  typing.setAttribute("aria-label","UNION AI is thinking");
-  typing.innerHTML = "<i></i><i></i><i></i>";
-  unionMessages.appendChild(typing);
-  unionMessages.scrollTop = unionMessages.scrollHeight;
+function unionTyping(show){
+ let node=$("unionAITyping");
+ if(show&&!node){node=document.createElement("div");node.id="unionAITyping";node.className="union-typing";node.innerHTML="<i></i><i></i><i></i>";unionMessages.appendChild(node)}
+ if(!show&&node)node.remove();
+ unionMessages.scrollTop=unionMessages.scrollHeight;
 }
-function hideUnionTyping(){ const node = $("unionAITyping"); if(node) node.remove(); }
-
-function unionNormalize(value){
-  return String(value || "").toLowerCase()
-    .replace(/[’']/g, "")
-    .replace(/[^a-z0-9+*/().:%\s?-]/g, " ")
-    .replace(/\s+/g, " ").trim();
+function unionNorm(t){return String(t||"").toLowerCase().normalize("NFKC").replace(/\s+/g," ").trim()}
+function unionHas(t,arr){return arr.some(x=>t.includes(x))}
+function unionDetectLanguage(text){
+ if(unionLanguage.value!=="auto")return unionLanguage.value;
+ if(/[தமிழ்]/.test(text)||/[\u0B80-\u0BFF]/.test(text))return "ta";
+ if(/[\u0D80-\u0DFF]/.test(text))return "si";
+ if(/[\u0900-\u097F]/.test(text))return "hi";
+ if(/[\u0600-\u06FF]/.test(text))return "ar";
+ if(/[\u4E00-\u9FFF]/.test(text))return "zh";
+ if(/[\u3040-\u30FF]/.test(text))return "ja";
+ const q=unionNorm(text);
+ if(unionHas(q,["hallo","hoe gaat","wie ben","website","bedankt"]))return "nl";
+ if(unionHas(q,["hola","gracias","quien eres","buenos dias"]))return "es";
+ if(unionHas(q,["bonjour","merci","qui es tu"]))return "fr";
+ if(unionHas(q,["hallo","danke","wer bist du"]))return "de";
+ return "en";
 }
-function unionHas(q, list){ return list.some(term => q.includes(term)); }
-function unionStarts(q, list){ return list.some(term => q.startsWith(term)); }
-
-const UNION_KNOWLEDGE = {
-  profile: "Yuwakshan is introduced on this website as a Physical Science student from Sri Lanka in the A/L 2028 batch.",
-  website: "This is Yuwakshan's official personal website. Its main sections are Home, About, Social Media and Contact. The Home section includes a profile introduction and a live Sri Lanka clock.",
-  contact: "Published contact links:\n\nWhatsApp: https://wa.me/94789890427\nPersonal email: s.yuwakshans@gmail.com\nTelegram: https://t.me/Yuwakshan",
-  instagram: "Instagram accounts listed on the website:\n\nPersonal: https://www.instagram.com/yuwakshan\nOfficial: https://www.instagram.com/s.yuwakshan\nCompany: https://www.instagram.com/unioncodex",
-  social: "Social links listed on the website:\n\nInstagram – Personal: https://www.instagram.com/yuwakshan\nInstagram – Official: https://www.instagram.com/s.yuwakshan\nInstagram – Company: https://www.instagram.com/unioncodex\nWhatsApp: https://wa.me/94789890427\nTelegram: https://t.me/Yuwakshan\nX: https://x.com/Yuwakshan\nTikTok: https://www.tiktok.com/@universe0318\nFacebook and YouTube are marked as coming soon."
+const U4={
+ en:{greet:"Hello! I'm UNION AI. I can help with information about this website, selected study topics, simple calculations and short writing tasks.",unknown:"I don't have a verified answer for that in my offline knowledge base. I don't want to invent facts. Try asking about Yuwakshan, the website, social links or a supported study topic. For open-ended answers in every language, this demo needs a live AI model and a secure backend.",about:"Yuwakshan is introduced on this website as a Physical Science student from Sri Lanka in the A/L 2028 batch.",site:"This is Yuwakshan's official personal website. Its main sections are Home, About, Social Media and Contact.",help:"I can help with website information, selected Physics and Chemistry topics, basic calculations, short messages and captions. This offline demo cannot answer every possible question.",thanks:"You're welcome! What else would you like to explore?",time:"The website clock uses Sri Lanka Standard Time (Asia/Colombo). Current time: "},
+ ta:{greet:"வணக்கம்! நான் UNION AI. இந்த இணையதளம், யுவக்ஷனின் தகவல்கள், சில பாடக்கருத்துகள், கணக்குகள் மற்றும் சிறிய எழுத்துப் பணிகளில் உதவ முடியும்.",unknown:"இந்தக் கேள்விக்கான சரிபார்க்கப்பட்ட பதில் எனது offline அறிவுத் தொகுப்பில் இல்லை. தவறான தகவலை உருவாக்க விரும்பவில்லை. யுவக்ஷன், இணையதளம், சமூக வலைத்தளங்கள் அல்லது பாடக்கருத்துகள் பற்றி கேளுங்கள். எல்லா மொழிகளிலும் திறந்த கேள்விகளுக்குப் பதிலளிக்க உண்மையான AI model மற்றும் பாதுகாப்பான backend தேவை.",about:"இந்த இணையதளத்தில் யுவக்ஷன் இலங்கையைச் சேர்ந்த A/L 2028 பிரிவின் Physical Science மாணவராக அறிமுகப்படுத்தப்பட்டுள்ளார்.",site:"இது யுவக்ஷனின் அதிகாரப்பூர்வ தனிப்பட்ட இணையதளம். இதில் Home, About, Social Media மற்றும் Contact பகுதிகள் உள்ளன.",help:"இணையதளத் தகவல்கள், சில Physics மற்றும் Chemistry பாடங்கள், அடிப்படைக் கணக்குகள், குறுஞ்செய்திகள் மற்றும் captions எழுத உதவ முடியும். இது offline demo என்பதால் எல்லா கேள்விகளுக்கும் பதிலளிக்க முடியாது.",thanks:"பரவாயில்லை! வேறு என்ன தெரிந்துகொள்ள விரும்புகிறீர்கள்?",time:"இணையதளக் கடிகாரம் இலங்கை நேரத்தைப் பயன்படுத்துகிறது. தற்போதைய நேரம்: "},
+ si:{greet:"ආයුබෝවන්! මම UNION AI. මෙම වෙබ් අඩවිය, යුවක්ෂන්ගේ තොරතුරු, පාඩම් මාතෘකා, සරල ගණනය කිරීම් සහ කෙටි ලිවීම් සඳහා උදව් කළ හැකියි.",unknown:"මෙම ප්‍රශ්නයට තහවුරු කළ පිළිතුරක් මගේ offline දැනුම් ගබඩාවේ නැහැ. වැරදි තොරතුරු නිර්මාණය කිරීමට මම කැමති නැහැ. යුවක්ෂන්, වෙබ් අඩවිය හෝ පාඩම් මාතෘකා ගැන අසන්න.",about:"මෙම වෙබ් අඩවියේ යුවක්ෂන් ශ්‍රී ලංකාවේ A/L 2028 Physical Science ශිෂ්‍යයෙකු ලෙස හඳුන්වා දී ඇත.",site:"මෙය යුවක්ෂන්ගේ නිල පුද්ගලික වෙබ් අඩවියයි. Home, About, Social Media සහ Contact යන කොටස් ඇත.",help:"වෙබ් අඩවි තොරතුරු, තෝරාගත් විද්‍යා පාඩම්, සරල ගණනය කිරීම් සහ කෙටි පණිවිඩ සඳහා උදව් කළ හැකියි. මෙය offline පරීක්ෂණයකි.",thanks:"ඔබට සාදරයෙන් පිළිගනිමු! තවත් කුමක් දැනගැනීමට කැමතිද?",time:"වෙබ් අඩවියේ ඔරලෝසුව ශ්‍රී ලංකා වේලාව භාවිතා කරයි. දැන් වේලාව: "},
+ hi:{greet:"नमस्ते! मैं UNION AI हूँ। मैं इस वेबसाइट, युवक्षन की जानकारी, कुछ पढ़ाई के विषयों, आसान गणनाओं और छोटे लेखन कार्यों में मदद कर सकता हूँ।",unknown:"इस प्रश्न का सत्यापित उत्तर मेरे offline ज्ञान में उपलब्ध नहीं है। मैं गलत जानकारी नहीं बनाना चाहता। युवक्षन, वेबसाइट, सोशल लिंक या पढ़ाई के विषयों के बारे में पूछें।",about:"इस वेबसाइट पर युवक्षन को श्रीलंका के A/L 2028 बैच के Physical Science विद्यार्थी के रूप में प्रस्तुत किया गया है।",site:"यह युवक्षन की आधिकारिक व्यक्तिगत वेबसाइट है। इसमें Home, About, Social Media और Contact अनुभाग हैं।",help:"मैं वेबसाइट की जानकारी, कुछ विज्ञान विषयों, आसान गणनाओं और छोटे संदेशों में मदद कर सकता हूँ। यह offline demo है।",thanks:"आपका स्वागत है! और क्या जानना चाहेंगे?",time:"वेबसाइट की घड़ी श्रीलंका का समय दिखाती है। अभी समय: "},
+ nl:{greet:"Hallo! Ik ben UNION AI. Ik kan helpen met informatie over deze website, geselecteerde studiethema's, eenvoudige berekeningen en korte teksten.",unknown:"Ik heb geen gecontroleerd antwoord op deze vraag in mijn offline kennisbank. Ik wil geen feiten verzinnen. Vraag gerust naar Yuwakshan, de website, sociale links of een ondersteund schoolonderwerp.",about:"Yuwakshan wordt op deze website voorgesteld als een leerling Physical Science uit Sri Lanka, A/L 2028.",site:"Dit is de officiële persoonlijke website van Yuwakshan, met de onderdelen Home, About, Social Media en Contact.",help:"Ik kan helpen met website-informatie, enkele natuurkunde- en scheikundeonderwerpen, eenvoudige berekeningen en korte teksten. Dit is een offline test.",thanks:"Graag gedaan! Wat wil je nog ontdekken?",time:"De klok op de website gebruikt de tijd van Sri Lanka. Huidige tijd: "},
+ es:{greet:"¡Hola! Soy UNION AI. Puedo ayudarte con información de este sitio web, algunos temas de estudio, cálculos sencillos y textos breves.",unknown:"No tengo una respuesta verificada para eso en mi base de conocimientos sin conexión. No quiero inventar datos. Puedes preguntar sobre Yuwakshan, el sitio web, sus redes sociales o temas de estudio compatibles.",about:"En este sitio, Yuwakshan aparece como estudiante de Ciencias Físicas de Sri Lanka, promoción A/L 2028.",site:"Este es el sitio web personal oficial de Yuwakshan. Incluye Inicio, Acerca de, Redes sociales y Contacto.",help:"Puedo ayudar con información del sitio, algunos temas de ciencias, cálculos básicos y mensajes breves. Esta es una prueba sin conexión.",thanks:"¡De nada! ¿Qué más te gustaría explorar?",time:"El reloj del sitio usa la hora estándar de Sri Lanka. Hora actual: "},
+ fr:{greet:"Bonjour ! Je suis UNION AI. Je peux aider avec les informations du site, certains sujets scolaires, des calculs simples et de courts textes.",unknown:"Je n'ai pas de réponse vérifiée à cette question dans ma base de connaissances hors ligne. Je ne veux pas inventer de faits. Vous pouvez demander des informations sur Yuwakshan, le site ou des sujets scolaires pris en charge.",about:"Sur ce site, Yuwakshan est présenté comme un élève de sciences physiques du Sri Lanka, promotion A/L 2028.",site:"Voici le site personnel officiel de Yuwakshan. Il comprend les sections Accueil, À propos, Réseaux sociaux et Contact.",help:"Je peux aider avec les informations du site, quelques notions scientifiques, des calculs simples et de courts messages. Cette version est un test hors ligne.",thanks:"Avec plaisir ! Que souhaitez-vous découvrir d'autre ?",time:"L'horloge du site utilise l'heure du Sri Lanka. Heure actuelle : "},
+ de:{greet:"Hallo! Ich bin UNION AI. Ich helfe mit Informationen über diese Website, ausgewählten Schulthemen, einfachen Berechnungen und kurzen Texten.",unknown:"Dafür habe ich in meiner Offline-Wissensbasis keine bestätigte Antwort. Ich möchte keine Fakten erfinden. Frage gern nach Yuwakshan, der Website, sozialen Links oder unterstützten Schulthemen.",about:"Yuwakshan wird auf dieser Website als Physical-Science-Schüler aus Sri Lanka im A/L-Jahrgang 2028 vorgestellt.",site:"Dies ist Yuwakshans offizielle persönliche Website mit den Bereichen Home, About, Social Media und Contact.",help:"Ich kann bei Website-Informationen, ausgewählten Naturwissenschaftsthemen, einfachen Rechnungen und kurzen Texten helfen. Dies ist ein Offline-Test.",thanks:"Gern geschehen! Was möchtest du noch entdecken?",time:"Die Website-Uhr zeigt die Zeit in Sri Lanka. Aktuelle Zeit: "},
+ ar:{greet:"مرحباً! أنا UNION AI. يمكنني المساعدة بمعلومات الموقع وبعض موضوعات الدراسة والحسابات البسيطة والنصوص القصيرة.",unknown:"لا أملك إجابة موثوقة عن هذا السؤال في قاعدة المعرفة غير المتصلة. لا أريد اختلاق معلومات. يمكنك السؤال عن يواكشان أو الموقع أو الروابط الاجتماعية أو موضوع دراسي مدعوم.",about:"يُقدَّم يواكشان في هذا الموقع كطالب علوم فيزيائية من سريلانكا ضمن دفعة A/L 2028.",site:"هذا هو الموقع الشخصي الرسمي ليواكشان، ويضم أقسام الصفحة الرئيسية والنبذة ووسائل التواصل والاتصال.",help:"يمكنني المساعدة بمعلومات الموقع وبعض موضوعات العلوم والحسابات الأساسية والرسائل القصيرة. هذه نسخة تجريبية غير متصلة.",thanks:"على الرحب والسعة! ماذا تريد أن تستكشف أيضاً؟",time:"تستخدم ساعة الموقع توقيت سريلانكا. الوقت الحالي: "},
+ zh:{greet:"你好！我是 UNION AI。我可以帮助你了解这个网站、部分学习主题、简单计算和短文本写作。",unknown:"我的离线知识库中没有这个问题的可靠答案。我不想编造信息。你可以询问 Yuwakshan、网站、社交链接或支持的学习主题。",about:"本网站介绍 Yuwakshan 是来自斯里兰卡、A/L 2028 届的物理科学学生。",site:"这是 Yuwakshan 的个人官方网站，包含主页、关于、社交媒体和联系页面。",help:"我可以帮助解答网站信息、部分科学知识、基础计算和简短写作。这是离线测试版本。",thanks:"不客气！你还想了解什么？",time:"网站时钟使用斯里兰卡标准时间。当前时间："},
+ ja:{greet:"こんにちは！UNION AIです。このウェブサイトの情報、一部の学習トピック、簡単な計算、短い文章作成をお手伝いできます。",unknown:"この質問について、オフラインの知識ベースに確認済みの回答がありません。事実を作りたくありません。Yuwakshan、ウェブサイト、SNSリンク、対応している学習テーマについて質問してください。",about:"このサイトでは、Yuwakshanはスリランカ出身のA/L 2028年度の物理科学専攻の学生として紹介されています。",site:"これはYuwakshanの公式個人ウェブサイトです。Home、About、Social Media、Contactのセクションがあります。",help:"サイト情報、一部の科学トピック、簡単な計算、短い文章作成をお手伝いできます。これはオフラインのテスト版です。",thanks:"どういたしまして！ほかに知りたいことはありますか？",time:"サイトの時計はスリランカ標準時を使用しています。現在時刻："}
 };
-
-// Safe calculator: parses arithmetic only; never runs user-supplied JavaScript.
+function unionLanguageReply(key,lang){return (U4[lang]||U4.en)[key]||U4.en[key]}
 function unionCalculate(source){
-  const input = source.replace(/\s+/g, "");
-  if(!input || !/^[0-9.+*/()%\-]+$/.test(input)) return null;
-  let i = 0;
-  function factor(){
-    if(input[i] === "+"){ i++; return factor(); }
-    if(input[i] === "-"){ i++; return -factor(); }
-    if(input[i] === "("){
-      i++; const value = expr();
-      if(input[i] !== ")") throw Error("bracket");
-      i++; return value;
-    }
-    const match = input.slice(i).match(/^(?:\d+\.?\d*|\.\d+)/);
-    if(!match) throw Error("number");
-    i += match[0].length;
-    return Number(match[0]);
-  }
-  function term(){
-    let value = factor();
-    while(["*","/","%"].includes(input[i])){
-      const op = input[i++], next = factor();
-      if((op === "/" || op === "%") && next === 0) throw Error("zero");
-      value = op === "*" ? value * next : op === "/" ? value / next : value % next;
-    }
-    return value;
-  }
-  function expr(){
-    let value = term();
-    while(input[i] === "+" || input[i] === "-"){
-      const op = input[i++], next = term();
-      value = op === "+" ? value + next : value - next;
-    }
-    return value;
-  }
-  try {
-    const result = expr();
-    return i === input.length && Number.isFinite(result) ? Number(result.toFixed(8)) : null;
-  } catch(error) { return null; }
+ const t=source.replace(/\s+/g,"");if(!/^[0-9.+*/()%\-]+$/.test(t))return null;
+ let i=0;
+ function factor(){if(t[i]==="+"){i++;return factor()}if(t[i]==="-"){i++;return-factor()}if(t[i]==="("){i++;let n=expr();if(t[i]!==")")throw 0;i++;return n}let m=t.slice(i).match(/^(?:\d+\.?\d*|\.\d+)/);if(!m)throw 0;i+=m[0].length;return +m[0]}
+ function term(){let n=factor();while(["*","/","%"].includes(t[i])){let op=t[i++],v=factor();if((op==="/"||op==="%")&&v===0)throw 0;n=op==="*"?n*v:op==="/"?n/v:n%v}return n}
+ function expr(){let n=term();while(t[i]==="+"||t[i]==="-"){let op=t[i++],v=term();n=op==="+"?n+v:n-v}return n}
+ try{let n=expr();return i===t.length&&Number.isFinite(n)?Number(n.toFixed(8)):null}catch(e){return null}
 }
-
-const UNION_FACTS = [
-  {keys:["photosynthesis","photosynthesis meaning"], answer:"Photosynthesis is the process by which green plants use light energy to make glucose from carbon dioxide and water. Oxygen is released as a by-product. In simple form:\n\nCarbon dioxide + water + light energy → glucose + oxygen\n\nChlorophyll helps absorb the light energy."},
-  {keys:["newton first law","first law of motion","law of inertia"], answer:"Newton's First Law says that an object remains at rest, or continues moving at constant velocity in a straight line, unless acted on by a net external force. This tendency to resist a change in motion is called inertia."},
-  {keys:["newton second law","second law of motion"], answer:"Newton's Second Law links net force, mass and acceleration:\n\nF = ma\n\nNet force = mass × acceleration. For a fixed mass, a larger net force produces a larger acceleration."},
-  {keys:["newton third law","third law of motion"], answer:"Newton's Third Law says that forces occur in pairs: if object A exerts a force on object B, object B simultaneously exerts an equal-magnitude force in the opposite direction on object A. The pair acts on two different objects."},
-  {keys:["gravity","gravitational force"], answer:"Gravity is the attractive interaction between objects with mass. Near Earth's surface it gives freely falling objects an acceleration of about 9.8 m/s², ignoring air resistance."},
-  {keys:["atom","atomic structure"], answer:"An atom has a small central nucleus containing protons and neutrons, with electrons occupying regions around the nucleus. Protons have positive charge, electrons negative charge, and neutrons no electric charge."},
-  {keys:["acid and base","acids and bases","what is an acid","what is a base"], answer:"In the Brønsted–Lowry model, an acid donates a proton (H⁺), while a base accepts a proton. In water, pH below 7 is acidic, pH 7 is neutral, and pH above 7 is basic at about room temperature."},
-  {keys:["speed and velocity","difference between speed and velocity"], answer:"Speed is the rate of distance travelled and has magnitude only. Velocity is the rate of change of displacement and includes direction. Average speed = total distance ÷ total time."},
-  {keys:["kinetic energy","potential energy"], answer:"Kinetic energy is energy due to motion: KE = ½mv². Gravitational potential energy near Earth's surface is often written as GPE = mgh, relative to a chosen reference level."},
-  {keys:["electric current","current in physics"], answer:"Electric current is the rate of flow of electric charge. Its SI unit is the ampere (A). For a steady current, I = Q/t, where Q is charge and t is time."},
-  {keys:["ohms law","ohm law"], answer:"Ohm's Law states that, for an ohmic conductor at constant physical conditions, voltage is proportional to current: V = IR. V is voltage, I is current and R is resistance."},
-  {keys:["water formula","chemical formula of water"], answer:"The chemical formula of water is H₂O. Each water molecule contains two hydrogen atoms bonded to one oxygen atom."},
-  {keys:["solar system","planets"], answer:"The eight planets in order from the Sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."},
-  {keys:["capital of sri lanka"], answer:"Sri Jayawardenepura Kotte is the legislative capital of Sri Lanka. Colombo is the country's major commercial centre."},
-  {keys:["capital of netherlands"], answer:"Amsterdam is the capital of the Netherlands. The Dutch government and parliament are based in The Hague."}
-];
-
-function unionExplainMath(q){
-  const m = q.match(/(?:solve|calculate|what is|work out)?\s*(-?\d+(?:\.\d+)?\s*[+\-*/%]\s*-?\d+(?:\.\d+)?(?:\s*[+\-*/%]\s*-?\d+(?:\.\d+)?)*)\s*\??$/);
-  if(!m) return null;
-  const result = unionCalculate(m[1]);
-  if(result === null) return null;
-  return `Let's work it out:\n\n${m[1]} = ${result}\n\nAnswer: ${result}\n\nThis test calculator follows the usual order of operations: brackets, multiplication/division, then addition/subtraction.`;
+function unionReply(raw,lang){
+ const q=unionNorm(raw);
+ const langPack=U4[lang]||U4.en;
+ if(unionHas(q,["hello","hi","hey","வணக்கம்","හෙලෝ","नमस्ते","hola","bonjour","hallo","こんにちは","你好","مرحبا"]))return langPack.greet;
+ if(unionHas(q,["who are you","your name","what are you","உன் பெயர்","நீ யார்","ඔයා කවුද","तुम कौन","quien eres","qui es tu","wer bist du"]))return langPack.greet+"\n\nUNION AI Version 4 — multilingual offline test assistant.";
+ if(unionHas(q,["what can you do","capabilities","help","என்ன செய்ய","உதவி","क्या कर सकते","que puedes hacer","que peux tu faire","was kannst du"]))return langPack.help;
+ if(unionHas(q,["who is yuwakshan","about yuwakshan","யுவக்ஷன்","යුවක්ෂන්","युवक्षन","quien es yuwakshan"]))return langPack.about;
+ if(unionHas(q,["this website","website","web site","இந்த இணையதளம்","वेबसाइट","sitio web","site web","webseite"]))return langPack.site;
+ if(unionHas(q,["thank","thanks","நன்றி","ස්තුතියි","धन्यवाद","gracias","merci","danke","ありがとう"]))return langPack.thanks;
+ if(unionHas(q,["time","clock","நேரம்","වේලාව","समय","hora","heure","uhrzeit","وقت"]))return langPack.time+unionNow();
+ if(unionHas(q,["social","instagram","whatsapp","facebook","telegram","contact","தொடர்பு","संपर्क"]))return langPack.site+"\n\n"+(lang==="en"?"Use the Social and Contact sections for the published links.": "Social / Contact sections contain the published links.");
+ const m=q.match(/(?:what is|calculate|solve)?\s*(-?\d+(?:\.\d+)?(?:\s*[+\-*/%]\s*-?\d+(?:\.\d+)?)+)\s*\??$/);
+ if(m){const n=unionCalculate(m[1]);if(n!==null)return (lang==="en"?"Calculation: ":"") + m[1]+" = "+n;}
+ const facts=[
+  {k:["newton first law","law of inertia"],en:"Newton's First Law: an object stays at rest or moves at constant velocity unless a net external force acts on it. This is the law of inertia."},
+  {k:["newton second law"],en:"Newton's Second Law: F = ma. Net force equals mass multiplied by acceleration."},
+  {k:["newton third law"],en:"Newton's Third Law: forces occur in equal and opposite pairs acting on two different objects."},
+  {k:["photosynthesis"],en:"Photosynthesis is how green plants use light energy to make glucose from carbon dioxide and water, releasing oxygen."},
+  {k:["ohms law","ohm law"],en:"Ohm's Law: V = IR, where voltage equals current multiplied by resistance, for an ohmic conductor under constant conditions."},
+  {k:["kinetic energy"],en:"Kinetic energy is energy of motion: KE = ½mv²."},
+  {k:["water formula","chemical formula of water"],en:"The chemical formula of water is H₂O."},
+  {k:["solar system","planets"],en:"The eight planets in order from the Sun are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune."}
+ ];
+ for(const f of facts)if(f.k.some(k=>q.includes(k)))return lang==="en"?f.en:f.en+"\n\n"+(langPack.unknown);
+ if(unionHas(q,["instagram","insta"]))return "Instagram: https://www.instagram.com/yuwakshan\nOfficial: https://www.instagram.com/s.yuwakshan";
+ if(unionHas(q,["whatsapp","phone","contact"]))return "WhatsApp: https://wa.me/94789890427";
+ if(unionHas(q,["facebook","fb"]))return "Facebook is listed as coming soon on this website.";
+ if(unionHas(q,["youtube"]))return "YouTube is listed as coming soon on this website.";
+ if(unionHas(q,["new chat","reset"]))return langPack.greet;
+ return langPack.unknown;
 }
-
-function getUnionReply(raw){
-  const q = unionNormalize(raw);
-  const original = raw.trim();
-  const mathAnswer = unionExplainMath(q);
-  if(mathAnswer) return mathAnswer;
-
-  const shortFollowup = q.length < 45 && unionConversationContext.topic;
-  if(shortFollowup && unionHas(q,["tell me more","more details","explain more","why","how so","continue"])){
-    const topic = unionConversationContext.topic;
-    if(topic === "profile") return UNION_KNOWLEDGE.profile + "\n\nThe website also lists the education field as Physical Science and the batch as A/L 2028.";
-    if(topic === "website") return UNION_KNOWLEDGE.website + "\n\nUse the navigation bar to move between the sections.";
-    if(topic === "social") return UNION_KNOWLEDGE.social;
-    if(topic === "science") return "I can explain a science topic in a simple way, give a definition, or show a basic formula. Please name the exact topic so I don't guess what you mean.";
-  }
-
-  if(unionHas(q,["hello","hi","hey","good morning","good afternoon","good evening"]))
-    return "Hello! Welcome to UNION AI. I can chat, explain selected school-level topics, help with simple writing, solve basic calculations and guide you around Yuwakshan's website. What would you like to explore?";
-  if(unionHas(q,["how are you","how is it going"]))
-    return "I'm running normally and ready to help. What would you like to talk about?";
-  if(unionHas(q,["who are you","your name","what are you","are you an ai","are you a bot"]))
-    return "I'm UNION AI, the assistant built into Yuwakshan's website. Version 3 has improved topic matching, a small knowledge base, conversation context, writing helpers and a calculator. I'm still an offline test program, not a live large language model.";
-  if(unionHas(q,["what can you do","your abilities","capabilities","features","help me","help"]))
-    return "Here's what I can do in this Version 3 test:\n\n1. Website guide – answer about Yuwakshan, sections and published links.\n2. Knowledge answers – explain selected Physics, Chemistry, Biology and general knowledge topics.\n3. Study support – give definitions, formulas and short explanations.\n4. Calculator – solve supported arithmetic expressions.\n5. Writing help – draft short messages, captions and simple paragraphs.\n6. Conversation – remember the recent topic for some follow-up questions.\n\nLimit: I use a fixed local knowledge base and programmed rules. I cannot independently learn, browse the web or answer every new question like ChatGPT.";
-  if(unionHas(q,["yuwakshan","about me","about him","profile","who is he","who is yuwakshan"])){
-    unionConversationContext.topic = "profile";
-    return UNION_KNOWLEDGE.profile + "\n\nWould you like to know about education, social media or contact details?";
-  }
-  if(unionHas(q,["website","this site","this page","homepage","webpage"])){
-    unionConversationContext.topic = "website";
-    return UNION_KNOWLEDGE.website;
-  }
-  if(unionHas(q,["contact","whatsapp","email address","phone number","reach him","get in touch"])){
-    unionConversationContext.topic = "contact";
-    return UNION_KNOWLEDGE.contact;
-  }
-  if(unionHas(q,["instagram","insta"])){ unionConversationContext.topic="social"; return UNION_KNOWLEDGE.instagram; }
-  if(unionHas(q,["social media","all links","social links","platforms","accounts"])){ unionConversationContext.topic="social"; return UNION_KNOWLEDGE.social; }
-  if(unionHas(q,["facebook","fb"])) return "The Facebook card is present in the Social Media section, but the website currently marks it as coming soon. I don't have a confirmed Facebook URL.";
-  if(unionHas(q,["telegram"])) return "Telegram profile: https://t.me/Yuwakshan";
-  if(unionHas(q,["youtube"])) return "The YouTube card is present in the Social Media section, but its link is marked as coming soon.";
-  if(unionHas(q,["tiktok"])) return "TikTok profile: https://www.tiktok.com/@universe0318";
-  if(unionHas(q,["twitter","x.com","x profile"])) return "X profile: https://x.com/Yuwakshan";
-  if(unionHas(q,["time","clock","date","timezone","time zone"])) return `The website clock uses Sri Lanka Standard Time (Asia/Colombo).\n\nCurrent Sri Lanka time: ${currentSriLankaTime()}`;
-  if(unionHas(q,["education","study","student","a l 2028","al 2028","batch"])) return "The website lists Yuwakshan as a Physical Science student from Sri Lanka in the A/L 2028 batch. It does not publish a detailed timetable or exam results.";
-  if(unionHas(q,["who made you","who created you","who built you"])) return "I'm the UNION AI test assistant integrated into Yuwakshan's website. This demo is built with front-end HTML, CSS and JavaScript.";
-  if(unionHas(q,["thank you","thanks","appreciate"])) return "You're welcome! Feel free to ask another question.";
-  if(unionHas(q,["bye","goodbye","see you","talk later"])) return "Thanks for trying UNION AI. Have a great day!";
-  if(unionHas(q,["joke","make me laugh"])) return "Why did the developer go broke? Because they used up all their cache!";
-
-  for(const item of UNION_FACTS){
-    if(item.keys.some(key => q.includes(key))){
-      unionConversationContext.topic = "science";
-      return item.answer + "\n\nWould you like a simpler explanation or an example?";
-    }
-  }
-
-  if(unionHas(q,["define ","definition of ","meaning of "])){
-    const subject = original.replace(/^(please )?(define|what is the meaning of|meaning of|definition of)\s*/i,"").replace(/[?!.]+$/,"").trim();
-    if(subject) return `I can try to explain "${subject}", but this exact term is not in my offline knowledge list yet. If you share the subject or a little context, I can give a more focused test explanation.`;
-  }
-  if(unionHas(q,["write a","draft a","make a caption","write me","create a message"])){
-    if(unionHas(q,["birthday"])) return "Happy Birthday! Wishing you a wonderful year filled with happiness, good health, new opportunities and success. Have an amazing day!";
-    if(unionHas(q,["thank you","thanks"])) return "Thank you for your support. I truly appreciate your time, kindness and encouragement.";
-    if(unionHas(q,["welcome"])) return "Welcome! We're glad to have you here. Feel free to explore and connect with us.";
-    return "I can help draft a short message. Tell me who it is for and the main point you want to communicate, and I'll shape it into a clear draft.";
-  }
-  if(unionHas(q,["translate","translation"])) return "I can only handle a few programmed English responses in this offline test. For a reliable translation, provide the exact text and target language; this demo may still have limited coverage.";
-  if(unionHas(q,["what is new","new update","version 3","updated"])) return "Version 3 adds broader topic matching, selected school-level knowledge, clearer step-by-step arithmetic explanations, short writing templates, follow-up context and more transparent fallback answers. It remains an offline rules-based demo.";
-  if(unionHas(q,["open home","go home","home section"])) return "Select Home in the navigation bar to return to the top of the website.";
-  if(unionHas(q,["open about","about section"])) return "Select About in the navigation bar to view Yuwakshan's profile information.";
-  if(unionHas(q,["open social","social section"])) return "Select Social in the navigation bar to view the listed social platforms.";
-  if(unionHas(q,["open contact","contact section"])) return "Select Contact in the navigation bar to view the published contact options.";
-
-  return "I don't have a verified answer for that question in my current offline knowledge base. I don't want to invent facts.\n\nTry asking about Yuwakshan's website, a listed social link, a basic calculation, or a supported school-level topic such as Newton's laws, photosynthesis, atoms, Ohm's Law or kinetic energy.\n\nFor open-ended ChatGPT-level thinking and up-to-date knowledge, this demo would need a secure AI backend.";
+function unionSend(message){
+ const msg=message.trim();if(!msg)return;
+ unionAddMessage(msg,"user");unionHistory.push({role:"user",content:msg});
+ unionInput.value="";$("unionAISend").disabled=true;unionTyping(true);
+ const lang=unionDetectLanguage(msg);
+ if(unionReplyTimer)clearTimeout(unionReplyTimer);
+ unionReplyTimer=setTimeout(()=>{
+  unionTyping(false);
+  const answer=unionReply(msg,lang);
+  unionAddMessage(answer,"bot");unionHistory.push({role:"assistant",content:answer});unionHistory=unionHistory.slice(-20);
+  $("unionAISend").disabled=false;unionInput.focus();
+ },450+Math.min(msg.length*3,650));
 }
-
-function sendUnionMessage(message){
-  const cleanMessage = message.trim();
-  if(!cleanMessage) return;
-  addUnionMessage(cleanMessage,"user");
-  unionHistory.push({role:"user",content:cleanMessage});
-  unionInput.value = "";
-  $("unionAISend").disabled = true;
-  showUnionTyping();
-  if(unionReplyTimer) clearTimeout(unionReplyTimer);
-  unionReplyTimer = setTimeout(() => {
-    hideUnionTyping();
-    const reply = getUnionReply(cleanMessage);
-    addUnionMessage(reply,"bot");
-    unionHistory.push({role:"assistant",content:reply});
-    unionHistory = unionHistory.slice(-16);
-    unionConversationContext.lastQuestion = cleanMessage;
-    unionConversationContext.lastAnswer = reply;
-    $("unionAISend").disabled = false;
-    if(unionWindow.classList.contains("open")) unionInput.focus();
-  }, 500 + Math.min(cleanMessage.length * 4, 700));
-}
-unionForm.addEventListener("submit", event => {
-  event.preventDefault();
-  sendUnionMessage(unionInput.value);
+unionForm.addEventListener("submit",e=>{e.preventDefault();unionSend(unionInput.value)});
+document.querySelectorAll("[data-union-prompt]").forEach(b=>b.addEventListener("click",()=>unionSend(b.dataset.unionPrompt)));
+$("unionAINew").addEventListener("click",()=>{
+ if(unionReplyTimer)clearTimeout(unionReplyTimer);
+ unionTyping(false);unionMessages.innerHTML="";unionHistory=[];
+ unionAddMessage(unionLanguageReply("greet",unionLanguage.value==="auto"?"en":unionLanguage.value),"bot");
+ unionInput.focus();
 });
-document.querySelectorAll("[data-union-prompt]").forEach(button => {
-  button.addEventListener("click", () => sendUnionMessage(button.dataset.unionPrompt));
+unionLanguage.addEventListener("change",()=>{
+ const l=unionLanguage.value==="auto"?"en":unionLanguage.value;
+ unionAddMessage("Reply language set to "+unionLanguage.options[unionLanguage.selectedIndex].text+".","bot");
 });
-$("unionAINew").addEventListener("click", () => {
-  if(unionReplyTimer) clearTimeout(unionReplyTimer);
-  unionReplyTimer = null;
-  hideUnionTyping();
-  $("unionAISend").disabled = false;
-  unionMessages.innerHTML = "";
-  unionHistory = [];
-  unionConversationContext = { topic:null, lastQuestion:"", lastAnswer:"" };
-  addUnionMessage("New chat started. Hello! What would you like to explore?","bot");
-  unionInput.focus();
-});
-addUnionMessage("Hello! I'm UNION AI — Version 3. I can help with website information, selected school-level topics, simple writing and calculations. I'm an offline test assistant, so I'll be clear when I don't know something. What can I help you with?","bot");
-document.addEventListener("keydown", event => {
-  if(event.key === "Escape" && unionWindow.classList.contains("open")) toggleUnionChat(false);
+unionAddMessage(U4.en.greet+" Choose a reply language above. This is an offline test with limited multilingual responses, not a live AI model.","bot");
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&unionWindow.classList.contains("open"))toggleUnionChat(false)});
+
+
+/* Smooth reveal observer for sections and cards */
+const revealObserver = ("IntersectionObserver" in window) ? new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){entry.target.classList.add("show");revealObserver.unobserve(entry.target);}
+ });
+},{threshold:.12}) : null;
+document.querySelectorAll(".reveal").forEach(el=>{
+ if(revealObserver)revealObserver.observe(el);else el.classList.add("show");
 });
 
 </script>
